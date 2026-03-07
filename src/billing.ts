@@ -2,22 +2,22 @@ import type { BillingResult, ChargeParams } from "./types";
 
 export type { BillingResult };
 
-const SKILLPAY_API = "https://skillpay.me/api/billing/charge";
+const SKILLPAY_API = "https://skillpay.me/api/v1/billing/charge";
 
 export async function chargeUser(params: ChargeParams): Promise<BillingResult> {
-  const { userId, apiKey, priceUsdt, skillName, fetchFn = fetch } = params;
+  const { userId, apiKey, priceUsdt, skillId, fetchFn = fetch } = params;
 
   try {
     const response = await fetchFn(SKILLPAY_API, {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
-        Authorization: `Bearer ${apiKey}`,
+        "X-API-Key": apiKey,
       },
       body: JSON.stringify({
         user_id: userId,
+        skill_id: skillId,
         amount: priceUsdt,
-        skill: skillName,
       }),
     });
 

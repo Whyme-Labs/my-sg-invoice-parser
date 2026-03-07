@@ -6,6 +6,8 @@ interface Env {
   SKILLPAY_API_KEY: string;
 }
 
+const SKILL_ID = "263aea21-aeef-4cc3-be43-7c4af25ef0f8";
+
 interface ChargeResult {
   charged: boolean;
   tax_rates: {
@@ -33,7 +35,7 @@ export default {
       userId: body.user_id,
       apiKey: env.SKILLPAY_API_KEY,
       priceUsdt: 0.02,
-      skillName: "my-sg-invoice-parser",
+      skillId: SKILL_ID,
     });
 
     if (!billing.success) {

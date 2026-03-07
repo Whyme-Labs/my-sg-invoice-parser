@@ -5,24 +5,24 @@ describe("chargeUser", () => {
   it("returns success when billing API approves", async () => {
     const mockFetch = vi.fn().mockResolvedValue({
       ok: true,
-      json: () => Promise.resolve({ success: true }),
+      json: () => Promise.resolve({ success: true, balance: 1.5 }),
     });
 
     const result = await chargeUser({
       userId: "user-123",
       apiKey: "sk-test-key",
       priceUsdt: 0.02,
-      skillName: "test-skill",
+      skillId: "abc-123",
       fetchFn: mockFetch,
     });
 
     expect(result.success).toBe(true);
     expect(mockFetch).toHaveBeenCalledWith(
-      "https://skillpay.me/api/billing/charge",
+      "https://skillpay.me/api/v1/billing/charge",
       expect.objectContaining({
         method: "POST",
         headers: expect.objectContaining({
-          Authorization: "Bearer sk-test-key",
+          "X-API-Key": "sk-test-key",
         }),
       })
     );
@@ -42,7 +42,7 @@ describe("chargeUser", () => {
       userId: "user-456",
       apiKey: "sk-test-key",
       priceUsdt: 0.05,
-      skillName: "test-skill",
+      skillId: "abc-123",
       fetchFn: mockFetch,
     });
 
@@ -57,7 +57,7 @@ describe("chargeUser", () => {
       userId: "user-789",
       apiKey: "sk-test-key",
       priceUsdt: 0.02,
-      skillName: "test-skill",
+      skillId: "abc-123",
       fetchFn: mockFetch,
     });
 
