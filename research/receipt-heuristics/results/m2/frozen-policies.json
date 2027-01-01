@@ -1,0 +1,51 @@
+{
+  "psm6": [
+    "single",
+    "psm6",
+    0,
+    0,
+    0
+  ],
+  "psm11": [
+    "single",
+    "psm11",
+    0,
+    0,
+    0
+  ],
+  "contrast4": [
+    "single",
+    "contrast4",
+    0,
+    0,
+    0
+  ],
+  "fixed_two": [
+    "always",
+    "contrast4",
+    0,
+    0.1,
+    0.65
+  ],
+  "adaptive_budget_1_5": [
+    "confidence",
+    "contrast4",
+    0.75,
+    0.1,
+    0.65
+  ],
+  "adaptive_budget_1_75": [
+    "confidence",
+    "contrast4",
+    0.75,
+    0.1,
+    0.65
+  ],
+  "all_three_unselected": [
+    "all",
+    "psm6",
+    0,
+    0.05,
+    0
+  ]
+}

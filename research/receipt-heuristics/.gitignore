@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.parquet
+*.zip
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+*.pdf
+private-cache.json
+data/
+sroie-data/
+cord-data/
+local-output/
