@@ -1,0 +1,181 @@
+{
+  "calls": {
+    "extra_count": 103,
+    "extra_failed": 0,
+    "mean_base_seconds": 1.8953547964162378,
+    "mean_extra_seconds": 1.1814351386879025
+  },
+  "header": {
+    "base_accepted": 39,
+    "base_correct": 4,
+    "base_reach": 13,
+    "crop_accepted": 41,
+    "crop_correct": 4,
+    "crop_reach": 17,
+    "n": 41,
+    "regressions": 0,
+    "rescues": 0
+  },
+  "limitations": "Original labels not independently verified printed, local research only; fixed CORD dev selection, alternate modes and merchant header diagnostic not promoted. Overlapping OCR views are not independent evidence.",
+  "metrics": {
+    "base": {
+      "accepted": 40,
+      "base_reach": 25,
+      "correct": 16,
+      "f1": 0.3950617283950617,
+      "n": 41,
+      "regressions": 0,
+      "rescues": 0,
+      "union_reach": 27,
+      "wrong": 24
+    },
+    "margin": {
+      "accepted": 40,
+      "base_reach": 25,
+      "correct": 15,
+      "f1": 0.37037037037037035,
+      "n": 41,
+      "regressions": 1,
+      "rescues": 0,
+      "union_reach": 27,
+      "wrong": 25
+    },
+    "union": {
+      "accepted": 40,
+      "base_reach": 25,
+      "correct": 15,
+      "f1": 0.37037037037037035,
+      "n": 41,
+      "regressions": 1,
+      "rescues": 0,
+      "union_reach": 27,
+      "wrong": 25
+    },
+    "weak72": {
+      "accepted": 40,
+      "base_reach": 25,
+      "correct": 15,
+      "f1": 0.37037037037037035,
+      "n": 41,
+      "regressions": 1,
+      "rescues": 0,
+      "union_reach": 27,
+      "wrong": 25
+    },
+    "weak80": {
+      "accepted": 40,
+      "base_reach": 25,
+      "correct": 15,
+      "f1": 0.37037037037037035,
+      "n": 41,
+      "regressions": 1,
+      "rescues": 0,
+      "union_reach": 27,
+      "wrong": 25
+    }
+  },
+  "paired_bootstrap_delta95": {
+    "base": [
+      0.0,
+      0.0
+    ],
+    "margin": [
+      -0.07499999999999998,
+      0.0
+    ],
+    "union": [
+      -0.07499999999999998,
+      0.0
+    ],
+    "weak72": [
+      -0.07499999999999998,
+      0.0
+    ],
+    "weak80": [
+      -0.07499999999999998,
+      0.0
+    ]
+  },
+  "policy": {
+    "dev": {
+      "base": {
+        "accepted": 24,
+        "base_reach": 13,
+        "correct": 9,
+        "f1": 0.375,
+        "n": 24,
+        "regressions": 0,
+        "rescues": 0,
+        "union_reach": 14,
+        "wrong": 15
+      },
+      "margin": {
+        "accepted": 24,
+        "base_reach": 13,
+        "correct": 9,
+        "f1": 0.375,
+        "n": 24,
+        "regressions": 0,
+        "rescues": 0,
+        "union_reach": 14,
+        "wrong": 15
+      },
+      "union": {
+        "accepted": 24,
+        "base_reach": 13,
+        "correct": 9,
+        "f1": 0.375,
+        "n": 24,
+        "regressions": 0,
+        "rescues": 0,
+        "union_reach": 14,
+        "wrong": 15
+      },
+      "weak72": {
+        "accepted": 24,
+        "base_reach": 13,
+        "correct": 9,
+        "f1": 0.375,
+        "n": 24,
+        "regressions": 0,
+        "rescues": 0,
+        "union_reach": 14,
+        "wrong": 15
+      },
+      "weak80": {
+        "accepted": 24,
+        "base_reach": 13,
+        "correct": 9,
+        "f1": 0.375,
+        "n": 24,
+        "regressions": 0,
+        "rescues": 0,
+        "union_reach": 14,
+        "wrong": 15
+      }
+    },
+    "dev_n": 24,
+    "dev_sha": "19650b140699de673b3f4ac28a0a0fa32753a8eb02818c5a629ab3b05ea69dab",
+    "selected": "base"
+  },
+  "quarantine": 7,
+  "scored": 41,
+  "seal": {
+    "excluded": 84,
+    "prior_m15": "79acc5a6d8915d008fdf5a1a3e330db655b950b6a752c1cb5a24e6b4887e679e",
+    "prior_m16": "e8e61d7d76f0e6fefd0b775bbd6a232070fd12ade060982c58f6c887fb6c1727",
+    "remaining_after": 1608,
+    "seed": "receiptbench-m17-2027-01-02",
+    "selected": 48,
+    "selection": "4d260aa950792c1df9ea8db0a08217308566c6aa50f6e8de540c5aef7cb64363",
+    "types": {
+      "bus": 7,
+      "hotel": 7,
+      "other": 7,
+      "plane": 7,
+      "ship": 7,
+      "taxi": 7,
+      "train": 6
+    }
+  }
+}
