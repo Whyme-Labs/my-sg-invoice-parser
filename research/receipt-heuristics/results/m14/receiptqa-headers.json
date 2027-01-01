@@ -1,0 +1,188 @@
+{
+  "metrics": {
+    "crop_selective": {
+      "exact_records": 0,
+      "fields": {
+        "date": {
+          "accepted": 20,
+          "correct": 19,
+          "f1": 0.6666666666666666,
+          "labeled": 37,
+          "reach": 32,
+          "unlabeled_output": 0,
+          "wrong_present": 1
+        },
+        "merchant": {
+          "accepted": 6,
+          "correct": 1,
+          "f1": 0.0425531914893617,
+          "labeled": 41,
+          "reach": 14,
+          "unlabeled_output": 0,
+          "wrong_present": 5
+        },
+        "receipt_id": {
+          "accepted": 8,
+          "correct": 8,
+          "f1": 0.5,
+          "labeled": 24,
+          "reach": 11,
+          "unlabeled_output": 0,
+          "wrong_present": 0
+        }
+      },
+      "macro_f1": 0.4030732860520094,
+      "n": 41
+    },
+    "m7_header": {
+      "exact_records": 1,
+      "fields": {
+        "date": {
+          "accepted": 33,
+          "correct": 29,
+          "f1": 0.8285714285714286,
+          "labeled": 37,
+          "reach": 32,
+          "unlabeled_output": 0,
+          "wrong_present": 4
+        },
+        "merchant": {
+          "accepted": 41,
+          "correct": 1,
+          "f1": 0.024390243902439025,
+          "labeled": 41,
+          "reach": 8,
+          "unlabeled_output": 0,
+          "wrong_present": 40
+        },
+        "receipt_id": {
+          "accepted": 15,
+          "correct": 6,
+          "f1": 0.3076923076923077,
+          "labeled": 24,
+          "reach": 9,
+          "unlabeled_output": 2,
+          "wrong_present": 7
+        }
+      },
+      "macro_f1": 0.3868846600553918,
+      "n": 41
+    },
+    "mean_ocr_seconds_by_view": {
+      "block": 5.857176549309467,
+      "crop": 2.652123265785901,
+      "sparse": 5.7914806919044555
+    },
+    "ocr_failure_count": 0,
+    "paired": {
+      "date": {
+        "regressions": 0,
+        "rescues": 1
+      },
+      "merchant": {
+        "regressions": 1,
+        "rescues": 2
+      },
+      "receipt_id": {
+        "regressions": 0,
+        "rescues": 3
+      }
+    },
+    "paired_bootstrap_delta_95": [
+      0.00407122792689113,
+      0.12071158967677659
+    ],
+    "quarantined": 1,
+    "selected": 42,
+    "structural_same_ocr": {
+      "exact_records": 2,
+      "fields": {
+        "date": {
+          "accepted": 33,
+          "correct": 30,
+          "f1": 0.8571428571428571,
+          "labeled": 37,
+          "reach": 32,
+          "unlabeled_output": 0,
+          "wrong_present": 3
+        },
+        "merchant": {
+          "accepted": 41,
+          "correct": 3,
+          "f1": 0.07317073170731707,
+          "labeled": 41,
+          "reach": 11,
+          "unlabeled_output": 0,
+          "wrong_present": 38
+        },
+        "receipt_id": {
+          "accepted": 16,
+          "correct": 8,
+          "f1": 0.4,
+          "labeled": 24,
+          "reach": 10,
+          "unlabeled_output": 2,
+          "wrong_present": 6
+        }
+      },
+      "macro_f1": 0.44343786295005805,
+      "n": 41
+    },
+    "structural_with_crop": {
+      "exact_records": 1,
+      "fields": {
+        "date": {
+          "accepted": 34,
+          "correct": 30,
+          "f1": 0.8450704225352113,
+          "labeled": 37,
+          "reach": 32,
+          "unlabeled_output": 0,
+          "wrong_present": 4
+        },
+        "merchant": {
+          "accepted": 41,
+          "correct": 2,
+          "f1": 0.04878048780487805,
+          "labeled": 41,
+          "reach": 14,
+          "unlabeled_output": 0,
+          "wrong_present": 39
+        },
+        "receipt_id": {
+          "accepted": 17,
+          "correct": 9,
+          "f1": 0.43902439024390244,
+          "labeled": 24,
+          "reach": 11,
+          "unlabeled_output": 2,
+          "wrong_present": 6
+        }
+      },
+      "macro_f1": 0.4442917668613306,
+      "n": 41
+    }
+  },
+  "seal": {
+    "labels": "9495c7258b6418b9b93fe2025da2100fdd562260e0dc8652ce1b7ddea2c19090",
+    "n": 42,
+    "prior_groups": 106,
+    "seed": "receipt-m14-header-acquisition-2027-01-02",
+    "selection": "b0778207a73ddfe08732de0c78fac0a66b9a805525442d6ce9c593e2c4cf1996",
+    "source": {
+      "test_images.zip": "b4b94fc28950a4a890744bd70d2a91bc6af1a0c4f2db815ec615f90996cfc20b",
+      "test_label.zip": "01783b1ab41381504079a9e92e9932820e09c8b63015f7636b6b3b4ec3cb3f13"
+    },
+    "source_label_audit": {
+      "date:na": 87,
+      "date:unparsed": 116,
+      "date:valid": 318,
+      "merchant:na": 29,
+      "merchant:unparsed": 0,
+      "merchant:valid": 492,
+      "receipt_id:na": 149,
+      "receipt_id:unparsed": 15,
+      "receipt_id:valid": 357
+    }
+  }
+}
