@@ -1,0 +1,327 @@
+{
+  "learned_full": {
+    "linear": {
+      "accepted": 40,
+      "correct": 14,
+      "f1": 0.345679012345679,
+      "n": 41,
+      "reach": 28,
+      "upper95": 0.7744675481092778,
+      "wrong": 26
+    },
+    "pair": {
+      "accepted": 40,
+      "correct": 8,
+      "f1": 0.19753086419753085,
+      "n": 41,
+      "reach": 28,
+      "upper95": 0.896393944572199,
+      "wrong": 32
+    },
+    "tree": {
+      "accepted": 40,
+      "correct": 4,
+      "f1": 0.09876543209876543,
+      "n": 41,
+      "reach": 28,
+      "upper95": 0.9651151461234829,
+      "wrong": 36
+    }
+  },
+  "learned_selected": {
+    "linear": {
+      "accepted": 9,
+      "correct": 6,
+      "f1": 0.24,
+      "n": 41,
+      "reach": 28,
+      "upper95": 0.6550586340562967,
+      "wrong": 3
+    },
+    "pair": {
+      "accepted": 25,
+      "correct": 5,
+      "f1": 0.15151515151515152,
+      "n": 41,
+      "reach": 28,
+      "upper95": 0.9177091001387535,
+      "wrong": 20
+    },
+    "tree": {
+      "accepted": 25,
+      "correct": 3,
+      "f1": 0.09090909090909091,
+      "n": 41,
+      "reach": 28,
+      "upper95": 0.9664804050104953,
+      "wrong": 22
+    }
+  },
+  "limitations": "Actual OCR CORD train/dev only, no target-source training, fixed prior family quarantine. Original labels not independently verified printed; calibration gates insufficient for release. Pair score relative, not probability of correctness.",
+  "m15": {
+    "aggregate": {
+      "baseline": {
+        "exact_records": 1,
+        "macro_f1": 0.2912145048146117
+      },
+      "selective": {
+        "exact_records": 1,
+        "macro_f1": 0.17810602501870312
+      },
+      "structural": {
+        "exact_records": 2,
+        "macro_f1": 0.36331291450006814
+      }
+    },
+    "detail": {
+      "block_emitted": 203,
+      "block_exact": 16,
+      "gold": 430,
+      "union_reach": 17
+    },
+    "limitations": "Exact header normalization and same-row content/amount candidates; no proof of printed label or full line-item binding. Selective fixed not calibrated; privacy screen narrow; no source training.",
+    "mean_ocr_seconds": {
+      "block": 1.0318190669795513,
+      "sparse": 1.5208715394992396
+    },
+    "metrics": {
+      "baseline": {
+        "date": {
+          "accepted": 26,
+          "correct": 20,
+          "f1": 0.5970149253731343,
+          "n": 41,
+          "reach_union": 26,
+          "wrong": 6
+        },
+        "seller": {
+          "accepted": 41,
+          "correct": 2,
+          "f1": 0.04878048780487805,
+          "n": 41,
+          "reach_union": 12,
+          "wrong": 39
+        },
+        "total": {
+          "accepted": 38,
+          "correct": 9,
+          "f1": 0.22784810126582278,
+          "n": 41,
+          "reach_union": 28,
+          "wrong": 29
+        }
+      },
+      "selective": {
+        "date": {
+          "accepted": 5,
+          "correct": 5,
+          "f1": 0.21739130434782608,
+          "n": 41,
+          "reach_union": 26,
+          "wrong": 0
+        },
+        "seller": {
+          "accepted": 8,
+          "correct": 2,
+          "f1": 0.08163265306122448,
+          "n": 41,
+          "reach_union": 12,
+          "wrong": 6
+        },
+        "total": {
+          "accepted": 10,
+          "correct": 6,
+          "f1": 0.23529411764705882,
+          "n": 41,
+          "reach_union": 28,
+          "wrong": 4
+        }
+      },
+      "structural": {
+        "date": {
+          "accepted": 26,
+          "correct": 20,
+          "f1": 0.5970149253731343,
+          "n": 41,
+          "reach_union": 26,
+          "wrong": 6
+        },
+        "seller": {
+          "accepted": 41,
+          "correct": 3,
+          "f1": 0.07317073170731707,
+          "n": 41,
+          "reach_union": 12,
+          "wrong": 38
+        },
+        "total": {
+          "accepted": 40,
+          "correct": 17,
+          "f1": 0.41975308641975306,
+          "n": 41,
+          "reach_union": 28,
+          "wrong": 23
+        }
+      }
+    },
+    "ocr_failures": 0,
+    "quarantined": 7,
+    "selected": 48,
+    "structural_paired_bootstrap_95": [
+      0.01000625390869292,
+      0.13720766837298004
+    ]
+  },
+  "paired_diagnostic": {
+    "delta_95": [
+      -0.2222222222222222,
+      0.07407407407407407
+    ],
+    "regressions": 6,
+    "rescues": 3
+  },
+  "prior_m7_linear_diagnostic": {
+    "cut": 0.75,
+    "full": {
+      "accepted": 40,
+      "correct": 10,
+      "error_upper95": 0.857630117142979,
+      "f1": 0.24691358024691357,
+      "missing_present": 1,
+      "present": 41,
+      "reach": 28,
+      "unlabeled_output": 0,
+      "wrong_present": 30
+    },
+    "selected": {
+      "accepted": 9,
+      "correct": 5,
+      "error_upper95": 0.7486323725918227,
+      "f1": 0.2,
+      "missing_present": 32,
+      "present": 41,
+      "reach": 28,
+      "unlabeled_output": 0,
+      "wrong_present": 4
+    }
+  },
+  "quarantine": 7,
+  "scored": 41,
+  "seal": {
+    "eligible_before": 1704,
+    "excluded_prior": 36,
+    "prior_seal": "79acc5a6d8915d008fdf5a1a3e330db655b950b6a752c1cb5a24e6b4887e679e",
+    "remaining_after": 1656,
+    "seed": "receiptbench-m16-2027-01-02",
+    "selected": 48,
+    "selection": "e8e61d7d76f0e6fefd0b775bbd6a232070fd12ade060982c58f6c887fb6c1727",
+    "types": {
+      "bus": 6,
+      "hotel": 6,
+      "metro": 5,
+      "other": 7,
+      "plane": 6,
+      "ship": 6,
+      "taxi": 6,
+      "train": 6
+    }
+  },
+  "train_policy": {
+    "dev": {
+      "linear": {
+        "full": {
+          "accepted": 24,
+          "correct": 11,
+          "f1": 0.4583333333333333,
+          "n": 24,
+          "reach": 13,
+          "upper95": 0.7176444734271238,
+          "wrong": 13
+        },
+        "selected": {
+          "accepted": 9,
+          "correct": 9,
+          "f1": 0.5454545454545454,
+          "n": 24,
+          "reach": 13,
+          "upper95": 0.28312883556311347,
+          "wrong": 0
+        }
+      },
+      "pair": {
+        "full": {
+          "accepted": 24,
+          "correct": 11,
+          "f1": 0.4583333333333333,
+          "n": 24,
+          "reach": 13,
+          "upper95": 0.7176444734271238,
+          "wrong": 13
+        },
+        "selected": {
+          "accepted": 14,
+          "correct": 10,
+          "f1": 0.5263157894736842,
+          "n": 24,
+          "reach": 13,
+          "upper95": 0.5400054465239322,
+          "wrong": 4
+        }
+      },
+      "tree": {
+        "full": {
+          "accepted": 24,
+          "correct": 11,
+          "f1": 0.4583333333333333,
+          "n": 24,
+          "reach": 13,
+          "upper95": 0.7176444734271238,
+          "wrong": 13
+        },
+        "selected": {
+          "accepted": 15,
+          "correct": 9,
+          "f1": 0.46153846153846156,
+          "n": 24,
+          "reach": 13,
+          "upper95": 0.640434789782346,
+          "wrong": 6
+        }
+      }
+    },
+    "dev_cache_sha": "20c7708f8e298c2d6ebe72cc5bbfc65f3e8c7640e01608788a111052af7e6a65",
+    "policies": {
+      "linear": [
+        0.8,
+        0.04
+      ],
+      "pair": [
+        0.9,
+        0.0
+      ],
+      "tree": [
+        0.0,
+        0.04
+      ]
+    },
+    "selected": "linear",
+    "train": {
+      "linear": {
+        "candidates": 471,
+        "feature_count": 26,
+        "positive": 29
+      },
+      "pair": {
+        "candidates": 471,
+        "feature_count": 26,
+        "positive": 29
+      },
+      "tree": {
+        "candidates": 471,
+        "feature_count": 26,
+        "positive": 29
+      }
+    },
+    "train_cache_sha": "61fcfbc3c71d83998dde2c7d49a35031e89ab9bda5fb12708bfe88752cf9c772"
+  }
+}
