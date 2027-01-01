@@ -1,0 +1,194 @@
+{
+  "raw_single_all": [
+    "raw",
+    "none",
+    null,
+    0.2,
+    0.05,
+    0.0
+  ],
+  "join_single_all": [
+    "join",
+    "none",
+    null,
+    0.2,
+    0.05,
+    0.0
+  ],
+  "substitute_single_all": [
+    "substitute",
+    "none",
+    null,
+    0.2,
+    0.05,
+    0.0
+  ],
+  "both_single_all": [
+    "both",
+    "none",
+    null,
+    0.2,
+    0.05,
+    0.0
+  ],
+  "raw_whole_fixed_all": [
+    "raw",
+    "whole",
+    null,
+    0.2,
+    0.05,
+    0.0
+  ],
+  "raw_whole_selective_all": [
+    "raw",
+    "whole",
+    0.75,
+    0.2,
+    0.05,
+    0.0
+  ],
+  "raw_label_fixed_all": [
+    "raw",
+    "label",
+    null,
+    0.2,
+    0.05,
+    0.0
+  ],
+  "raw_label_selective_all": [
+    "raw",
+    "label",
+    0.75,
+    0.2,
+    0.05,
+    0.0
+  ],
+  "both_whole_fixed_all": [
+    "both",
+    "whole",
+    null,
+    0.2,
+    0.05,
+    0.0
+  ],
+  "both_whole_selective_all": [
+    "both",
+    "whole",
+    0.75,
+    0.2,
+    0.05,
+    0.0
+  ],
+  "both_label_fixed_all": [
+    "both",
+    "label",
+    null,
+    0.2,
+    0.05,
+    0.0
+  ],
+  "both_label_selective_all": [
+    "both",
+    "label",
+    0.75,
+    0.2,
+    0.05,
+    0.0
+  ],
+  "raw_single_cut": [
+    "raw",
+    "none",
+    null,
+    0.2,
+    0.05,
+    0.65
+  ],
+  "join_single_cut": [
+    "join",
+    "none",
+    null,
+    0.2,
+    0.05,
+    0.65
+  ],
+  "substitute_single_cut": [
+    "substitute",
+    "none",
+    null,
+    0.2,
+    0.05,
+    0.65
+  ],
+  "both_single_cut": [
+    "both",
+    "none",
+    null,
+    0.2,
+    0.05,
+    0.65
+  ],
+  "raw_whole_fixed_cut": [
+    "raw",
+    "whole",
+    null,
+    0.2,
+    0.05,
+    0.65
+  ],
+  "raw_whole_selective_cut": [
+    "raw",
+    "whole",
+    0.75,
+    0.2,
+    0.05,
+    0.65
+  ],
+  "raw_label_fixed_cut": [
+    "raw",
+    "label",
+    null,
+    0.2,
+    0.05,
+    0.65
+  ],
+  "raw_label_selective_cut": [
+    "raw",
+    "label",
+    0.75,
+    0.2,
+    0.05,
+    0.65
+  ],
+  "both_whole_fixed_cut": [
+    "both",
+    "whole",
+    null,
+    0.2,
+    0.05,
+    0.65
+  ],
+  "both_whole_selective_cut": [
+    "both",
+    "whole",
+    0.75,
+    0.2,
+    0.05,
+    0.65
+  ],
+  "both_label_fixed_cut": [
+    "both",
+    "label",
+    null,
+    0.2,
+    0.05,
+    0.65
+  ],
+  "both_label_selective_cut": [
+    "both",
+    "label",
+    0.75,
+    0.2,
+    0.05,
+    0.65
+  ]
+}

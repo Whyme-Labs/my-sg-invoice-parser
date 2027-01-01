@@ -9,8 +9,9 @@ This research directory is deliberately separate from the existing OpenClaw skil
 | [M0](results/m0/README.md) | CORD-v2 reference boxes | Total F1 94.51%; annotated tax F1 90.41%; not actual OCR. |
 | [M1](results/m1/README.md) | 80 distinct SROIE merchant families | Reference 77/80, raw OCR 47/80; candidate reachability 58/80. |
 | [M2](results/m2/README.md) | 44 new held merchant families | Reference 43/44, raw OCR 29/44. Selective reread raises reachability 33→36 using 59 calls vs 88 fixed; exact 28/44, 8 wrong, 8 abstain. |
+| [M3](results/m3/README.md) | Last 29 unseen SROIE groups | Fixed whole-image reread 24/29 vs 21/29 single, 3 rescues, no regressions. Numeric joins recover one candidate, not final output. |
 
-No result is suitable for automatic accounting. M0–M2 use different held samples; do not compare them as a longitudinal accuracy series. Existing parser remains the production path; M3 will focus on numeric candidate recovery.
+No result is suitable for automatic accounting. M0–M3 use different held samples; do not compare them as a longitudinal accuracy series. Existing parser remains the production path; M3 exhausts independent SROIE family samples; move to new source-diverse OCR evaluation.
 
 ## Run
 
@@ -18,7 +19,7 @@ Use Python 3.12 with NumPy, scikit-learn, SciPy, PyArrow, Pillow and local Tesse
 
 ```sh
 python predict.py sample.json
-python test.py && python test-sroie.py && python test_m2.py
+python test.py && python test-sroie.py && python test_m2.py && python test_m3.py
 # Optional dataset experiments (downloads ~1.4 GB total; choose local scratch outside repository):
 sh fetch-cord.sh /path/to/cord
 sh fetch-sroie.sh /path/to/sroie
@@ -28,6 +29,8 @@ OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 OMP_THREAD_LIMIT=1 python m2.py /path/t
 python m2.py /path/to/sroie /tmp/m2-local replay > /tmp/m2-replay.json
 python matched.py /tmp/m2-local > /tmp/m2-matched.json
 python diagnostics.py /path/to/sroie /tmp/m2-local > /tmp/m2-diagnostics.json
+OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 OMP_THREAD_LIMIT=1 python m3.py /path/to/sroie /tmp/m3-local > /tmp/m3-new.json
+python m3.py /path/to/sroie /tmp/m3-local replay > /tmp/m3-replay.json
 ```
 
 Results directories are original aggregate milestone evidence. Timing varies by machine; compare substantive metrics, not wall-clock JSON hashes across different OCR runs. M2 private-cache.json must stay local. Only code, fictional examples, and aggregate statistics may be added here.
