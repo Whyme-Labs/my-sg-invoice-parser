@@ -1,0 +1,16 @@
+{
+  "all_union": 35,
+  "dev_rows": 16,
+  "digit_words": 134,
+  "present": 59,
+  "primary": 27,
+  "primary_candidates": 74,
+  "raw_words": 579,
+  "repair_candidates": 1,
+  "repair_union": 28,
+  "seal": "82c7d7507363cc3f81d8f54d330c8ad45c87d99eb1a1214fdf5623d14df10415",
+  "selection": "first 16 frozen dev hash-order; post-hoc only",
+  "sparse_candidates": 38,
+  "sparse_union": 34,
+  "unparseable_digit_words": 30
+}

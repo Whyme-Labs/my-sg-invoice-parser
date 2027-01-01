@@ -1,0 +1,150 @@
+{
+  "dev": {
+    "alternate": 39,
+    "fields": {
+      "cashprice": {
+        "alternate": 7,
+        "missing_one_digit_substitution": 5,
+        "missing_ratio10": 0,
+        "missing_ratio100": 0,
+        "missing_ratio1000": 0,
+        "present": 22,
+        "primary": 8,
+        "reference": 22,
+        "union": 11
+      },
+      "changeprice": {
+        "alternate": 11,
+        "missing_one_digit_substitution": 2,
+        "missing_ratio10": 1,
+        "missing_ratio100": 0,
+        "missing_ratio1000": 1,
+        "present": 24,
+        "primary": 13,
+        "reference": 24,
+        "union": 17
+      },
+      "subtotal_price": {
+        "alternate": 8,
+        "missing_one_digit_substitution": 3,
+        "missing_ratio10": 0,
+        "missing_ratio100": 0,
+        "missing_ratio1000": 0,
+        "present": 22,
+        "primary": 12,
+        "reference": 22,
+        "union": 13
+      },
+      "tax_price": {
+        "alternate": 4,
+        "missing_one_digit_substitution": 1,
+        "missing_ratio10": 0,
+        "missing_ratio100": 0,
+        "missing_ratio1000": 0,
+        "present": 14,
+        "primary": 6,
+        "reference": 14,
+        "union": 6
+      },
+      "total_price": {
+        "alternate": 9,
+        "missing_one_digit_substitution": 4,
+        "missing_ratio10": 0,
+        "missing_ratio100": 0,
+        "missing_ratio1000": 0,
+        "present": 31,
+        "primary": 12,
+        "reference": 31,
+        "union": 16
+      }
+    },
+    "mean_distinct_candidates": {
+      "contrast4": 3.65625,
+      "psm6": 4.28125,
+      "reference": 6.5
+    },
+    "missing_one_digit_substitution": 15,
+    "missing_ratio10": 1,
+    "missing_ratio100": 0,
+    "missing_ratio1000": 1,
+    "n": 32,
+    "present": 113,
+    "primary": 51,
+    "reference": 113,
+    "union": 63
+  },
+  "test": {
+    "alternate": 44,
+    "fields": {
+      "cashprice": {
+        "alternate": 10,
+        "missing_one_digit_substitution": 1,
+        "missing_ratio10": 1,
+        "missing_ratio100": 1,
+        "missing_ratio1000": 2,
+        "present": 33,
+        "primary": 11,
+        "reference": 33,
+        "union": 13
+      },
+      "changeprice": {
+        "alternate": 7,
+        "missing_one_digit_substitution": 0,
+        "missing_ratio10": 0,
+        "missing_ratio100": 0,
+        "missing_ratio1000": 0,
+        "present": 27,
+        "primary": 7,
+        "reference": 27,
+        "union": 11
+      },
+      "subtotal_price": {
+        "alternate": 10,
+        "missing_one_digit_substitution": 0,
+        "missing_ratio10": 0,
+        "missing_ratio100": 0,
+        "missing_ratio1000": 0,
+        "present": 29,
+        "primary": 14,
+        "reference": 29,
+        "union": 15
+      },
+      "tax_price": {
+        "alternate": 4,
+        "missing_one_digit_substitution": 0,
+        "missing_ratio10": 0,
+        "missing_ratio100": 0,
+        "missing_ratio1000": 1,
+        "present": 21,
+        "primary": 5,
+        "reference": 21,
+        "union": 7
+      },
+      "total_price": {
+        "alternate": 13,
+        "missing_one_digit_substitution": 2,
+        "missing_ratio10": 0,
+        "missing_ratio100": 0,
+        "missing_ratio1000": 2,
+        "present": 44,
+        "primary": 15,
+        "reference": 44,
+        "union": 18
+      }
+    },
+    "mean_distinct_candidates": {
+      "contrast4": 1.9791666666666667,
+      "psm6": 3.875,
+      "reference": 5.854166666666667
+    },
+    "missing_one_digit_substitution": 3,
+    "missing_ratio10": 1,
+    "missing_ratio100": 1,
+    "missing_ratio1000": 5,
+    "n": 48,
+    "present": 154,
+    "primary": 52,
+    "reference": 154,
+    "union": 64
+  }
+}
