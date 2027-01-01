@@ -1,0 +1,742 @@
+{
+  "note": "Geometry-aligned held token roles are a subset proxy, excluding unmatched OCR; annotation transcription is curated, not actual image or a named visual model. No held tuning.",
+  "reference_transcription": {
+    "('block', 'hand', 0.0, False)": {
+      "config": [
+        "block",
+        "hand",
+        0.0,
+        false
+      ],
+      "metrics": {
+        "fields": {
+          "name": {
+            "correct": 67,
+            "f1": 0.6320754716981132,
+            "gold": 98,
+            "missed": 31,
+            "output_without_any_field_label": 0,
+            "precision": 0.5877192982456141,
+            "pred": 114,
+            "recall": 0.6836734693877551,
+            "unmatched_when_field_labeled": 47,
+            "wrong_or_unlabeled": 47
+          },
+          "price": {
+            "correct": 79,
+            "f1": 0.7452830188679245,
+            "gold": 98,
+            "missed": 19,
+            "output_without_any_field_label": 0,
+            "precision": 0.6929824561403509,
+            "pred": 114,
+            "recall": 0.8061224489795918,
+            "unmatched_when_field_labeled": 35,
+            "wrong_or_unlabeled": 35
+          },
+          "qty": {
+            "correct": 52,
+            "f1": 0.7482014388489209,
+            "gold": 80,
+            "missed": 28,
+            "output_without_any_field_label": 3,
+            "precision": 0.8813559322033898,
+            "pred": 59,
+            "recall": 0.65,
+            "unmatched_when_field_labeled": 4,
+            "wrong_or_unlabeled": 7
+          },
+          "unit": {
+            "correct": 8,
+            "f1": 0.41025641025641024,
+            "gold": 30,
+            "missed": 22,
+            "output_without_any_field_label": 1,
+            "precision": 0.8888888888888888,
+            "pred": 9,
+            "recall": 0.26666666666666666,
+            "unmatched_when_field_labeled": 0,
+            "wrong_or_unlabeled": 1
+          }
+        },
+        "macro_f1": 0.6339540849178422,
+        "record": {
+          "accepted_records": 37,
+          "error_upper95": 0.9076795523079999,
+          "exact_record": 7,
+          "n": 40,
+          "wrong_record": 30
+        },
+        "tuple_metrics": {
+          "correct_pairs": 60,
+          "correct_tuples": 55,
+          "full_tuple_f1": 0.5188679245283019,
+          "gold_pairs": 98,
+          "gold_tuples": 98,
+          "pair_f1": 0.5660377358490566,
+          "pred_pairs": 114,
+          "pred_tuples": 114
+        }
+      }
+    },
+    "('sparse', 'linear', 0.45, True)": {
+      "config": [
+        "sparse",
+        "linear",
+        0.45,
+        true
+      ],
+      "metrics": {
+        "fields": {
+          "name": {
+            "correct": 81,
+            "f1": 0.8181818181818182,
+            "gold": 98,
+            "missed": 17,
+            "output_without_any_field_label": 0,
+            "precision": 0.81,
+            "pred": 100,
+            "recall": 0.826530612244898,
+            "unmatched_when_field_labeled": 19,
+            "wrong_or_unlabeled": 19
+          },
+          "price": {
+            "correct": 92,
+            "f1": 0.9484536082474226,
+            "gold": 98,
+            "missed": 6,
+            "output_without_any_field_label": 0,
+            "precision": 0.9583333333333334,
+            "pred": 96,
+            "recall": 0.9387755102040817,
+            "unmatched_when_field_labeled": 4,
+            "wrong_or_unlabeled": 4
+          },
+          "qty": {
+            "correct": 74,
+            "f1": 0.9487179487179487,
+            "gold": 80,
+            "missed": 6,
+            "output_without_any_field_label": 0,
+            "precision": 0.9736842105263158,
+            "pred": 76,
+            "recall": 0.925,
+            "unmatched_when_field_labeled": 2,
+            "wrong_or_unlabeled": 2
+          },
+          "unit": {
+            "correct": 21,
+            "f1": 0.7636363636363637,
+            "gold": 30,
+            "missed": 9,
+            "output_without_any_field_label": 1,
+            "precision": 0.84,
+            "pred": 25,
+            "recall": 0.7,
+            "unmatched_when_field_labeled": 3,
+            "wrong_or_unlabeled": 4
+          }
+        },
+        "macro_f1": 0.8697474346958882,
+        "record": {
+          "accepted_records": 38,
+          "error_upper95": 0.5925207686022367,
+          "exact_record": 21,
+          "n": 40,
+          "wrong_record": 17
+        },
+        "tuple_metrics": {
+          "correct_pairs": 76,
+          "correct_tuples": 68,
+          "full_tuple_f1": 0.6868686868686869,
+          "gold_pairs": 98,
+          "gold_tuples": 98,
+          "pair_f1": 0.7835051546391752,
+          "pred_pairs": 96,
+          "pred_tuples": 100
+        }
+      }
+    },
+    "('sparse', 'linear', {'name': 0.35, 'price': 0.65, 'qty': 0.65, 'unit': 0.45}, True)": {
+      "config": [
+        "sparse",
+        "linear",
+        {
+          "name": 0.35,
+          "price": 0.65,
+          "qty": 0.65,
+          "unit": 0.45
+        },
+        true
+      ],
+      "metrics": {
+        "fields": {
+          "name": {
+            "correct": 83,
+            "f1": 0.8258706467661692,
+            "gold": 98,
+            "missed": 15,
+            "output_without_any_field_label": 0,
+            "precision": 0.8058252427184466,
+            "pred": 103,
+            "recall": 0.8469387755102041,
+            "unmatched_when_field_labeled": 20,
+            "wrong_or_unlabeled": 20
+          },
+          "price": {
+            "correct": 95,
+            "f1": 0.9644670050761421,
+            "gold": 98,
+            "missed": 3,
+            "output_without_any_field_label": 0,
+            "precision": 0.9595959595959596,
+            "pred": 99,
+            "recall": 0.9693877551020408,
+            "unmatched_when_field_labeled": 4,
+            "wrong_or_unlabeled": 4
+          },
+          "qty": {
+            "correct": 75,
+            "f1": 0.9554140127388535,
+            "gold": 80,
+            "missed": 5,
+            "output_without_any_field_label": 0,
+            "precision": 0.974025974025974,
+            "pred": 77,
+            "recall": 0.9375,
+            "unmatched_when_field_labeled": 2,
+            "wrong_or_unlabeled": 2
+          },
+          "unit": {
+            "correct": 21,
+            "f1": 0.7636363636363637,
+            "gold": 30,
+            "missed": 9,
+            "output_without_any_field_label": 1,
+            "precision": 0.84,
+            "pred": 25,
+            "recall": 0.7,
+            "unmatched_when_field_labeled": 3,
+            "wrong_or_unlabeled": 4
+          }
+        },
+        "macro_f1": 0.8773470070543821,
+        "record": {
+          "accepted_records": 39,
+          "error_upper95": 0.5794188252390415,
+          "exact_record": 22,
+          "n": 40,
+          "wrong_record": 17
+        },
+        "tuple_metrics": {
+          "correct_pairs": 78,
+          "correct_tuples": 70,
+          "full_tuple_f1": 0.6965174129353234,
+          "gold_pairs": 98,
+          "gold_tuples": 98,
+          "pair_f1": 0.7918781725888325,
+          "pred_pairs": 99,
+          "pred_tuples": 103
+        }
+      }
+    },
+    "('sparse', 'mix', 0.45, True)": {
+      "config": [
+        "sparse",
+        "mix",
+        0.45,
+        true
+      ],
+      "metrics": {
+        "fields": {
+          "name": {
+            "correct": 79,
+            "f1": 0.8020304568527918,
+            "gold": 98,
+            "missed": 19,
+            "output_without_any_field_label": 0,
+            "precision": 0.797979797979798,
+            "pred": 99,
+            "recall": 0.8061224489795918,
+            "unmatched_when_field_labeled": 20,
+            "wrong_or_unlabeled": 20
+          },
+          "price": {
+            "correct": 93,
+            "f1": 0.9538461538461539,
+            "gold": 98,
+            "missed": 5,
+            "output_without_any_field_label": 0,
+            "precision": 0.9587628865979382,
+            "pred": 97,
+            "recall": 0.9489795918367347,
+            "unmatched_when_field_labeled": 4,
+            "wrong_or_unlabeled": 4
+          },
+          "qty": {
+            "correct": 68,
+            "f1": 0.9066666666666666,
+            "gold": 80,
+            "missed": 12,
+            "output_without_any_field_label": 0,
+            "precision": 0.9714285714285714,
+            "pred": 70,
+            "recall": 0.85,
+            "unmatched_when_field_labeled": 2,
+            "wrong_or_unlabeled": 2
+          },
+          "unit": {
+            "correct": 24,
+            "f1": 0.8888888888888888,
+            "gold": 30,
+            "missed": 6,
+            "output_without_any_field_label": 0,
+            "precision": 1.0,
+            "pred": 24,
+            "recall": 0.8,
+            "unmatched_when_field_labeled": 0,
+            "wrong_or_unlabeled": 0
+          }
+        },
+        "macro_f1": 0.8878580415636254,
+        "record": {
+          "accepted_records": 39,
+          "error_upper95": 0.6041942588026951,
+          "exact_record": 21,
+          "n": 40,
+          "wrong_record": 18
+        },
+        "tuple_metrics": {
+          "correct_pairs": 76,
+          "correct_tuples": 67,
+          "full_tuple_f1": 0.6802030456852792,
+          "gold_pairs": 98,
+          "gold_tuples": 98,
+          "pair_f1": 0.7794871794871795,
+          "pred_pairs": 97,
+          "pred_tuples": 99
+        }
+      }
+    },
+    "('sparse', 'tree', 0.45, True)": {
+      "config": [
+        "sparse",
+        "tree",
+        0.45,
+        true
+      ],
+      "metrics": {
+        "fields": {
+          "name": {
+            "correct": 71,
+            "f1": 0.7395833333333334,
+            "gold": 98,
+            "missed": 27,
+            "output_without_any_field_label": 0,
+            "precision": 0.7553191489361702,
+            "pred": 94,
+            "recall": 0.7244897959183674,
+            "unmatched_when_field_labeled": 23,
+            "wrong_or_unlabeled": 23
+          },
+          "price": {
+            "correct": 89,
+            "f1": 0.9319371727748691,
+            "gold": 98,
+            "missed": 9,
+            "output_without_any_field_label": 0,
+            "precision": 0.956989247311828,
+            "pred": 93,
+            "recall": 0.9081632653061225,
+            "unmatched_when_field_labeled": 4,
+            "wrong_or_unlabeled": 4
+          },
+          "qty": {
+            "correct": 60,
+            "f1": 0.851063829787234,
+            "gold": 80,
+            "missed": 20,
+            "output_without_any_field_label": 0,
+            "precision": 0.9836065573770492,
+            "pred": 61,
+            "recall": 0.75,
+            "unmatched_when_field_labeled": 1,
+            "wrong_or_unlabeled": 1
+          },
+          "unit": {
+            "correct": 19,
+            "f1": 0.7450980392156863,
+            "gold": 30,
+            "missed": 11,
+            "output_without_any_field_label": 2,
+            "precision": 0.9047619047619048,
+            "pred": 21,
+            "recall": 0.6333333333333333,
+            "unmatched_when_field_labeled": 0,
+            "wrong_or_unlabeled": 2
+          }
+        },
+        "macro_f1": 0.8169205937777807,
+        "record": {
+          "accepted_records": 37,
+          "error_upper95": 0.631904615131739,
+          "exact_record": 19,
+          "n": 40,
+          "wrong_record": 18
+        },
+        "tuple_metrics": {
+          "correct_pairs": 68,
+          "correct_tuples": 59,
+          "full_tuple_f1": 0.6145833333333334,
+          "gold_pairs": 98,
+          "gold_tuples": 98,
+          "pair_f1": 0.7120418848167539,
+          "pred_pairs": 93,
+          "pred_tuples": 94
+        }
+      }
+    }
+  },
+  "token_roles": {
+    "block": {
+      "audit": {
+        "aligned": 530,
+        "tokens": 1140
+      },
+      "models": {
+        "linear": {
+          "confusion": {
+            "name:name": 127,
+            "name:other": 8,
+            "name:qty": 5,
+            "name:unit": 2,
+            "other:name": 14,
+            "other:other": 242,
+            "other:price": 12,
+            "other:qty": 3,
+            "other:unit": 3,
+            "price:name": 6,
+            "price:other": 4,
+            "price:price": 53,
+            "price:unit": 2,
+            "qty:name": 3,
+            "qty:other": 2,
+            "qty:qty": 26,
+            "qty:unit": 3,
+            "unit:other": 2,
+            "unit:price": 1,
+            "unit:qty": 1,
+            "unit:unit": 11
+          },
+          "fields": {
+            "name": {
+              "correct": 127,
+              "f1": 0.8698630136986302,
+              "gold": 142,
+              "pred": 150
+            },
+            "other": {
+              "correct": 242,
+              "f1": 0.9097744360902256,
+              "gold": 274,
+              "pred": 258
+            },
+            "price": {
+              "correct": 53,
+              "f1": 0.8091603053435115,
+              "gold": 65,
+              "pred": 66
+            },
+            "qty": {
+              "correct": 26,
+              "f1": 0.7536231884057971,
+              "gold": 34,
+              "pred": 35
+            },
+            "unit": {
+              "correct": 11,
+              "f1": 0.6111111111111112,
+              "gold": 15,
+              "pred": 21
+            }
+          }
+        },
+        "mix": {
+          "confusion": {
+            "name:name": 128,
+            "name:other": 10,
+            "name:price": 1,
+            "name:qty": 3,
+            "other:name": 8,
+            "other:other": 260,
+            "other:price": 4,
+            "other:qty": 2,
+            "price:name": 1,
+            "price:other": 8,
+            "price:price": 56,
+            "qty:other": 4,
+            "qty:qty": 29,
+            "qty:unit": 1,
+            "unit:other": 3,
+            "unit:unit": 12
+          },
+          "fields": {
+            "name": {
+              "correct": 128,
+              "f1": 0.9175627240143369,
+              "gold": 142,
+              "pred": 137
+            },
+            "other": {
+              "correct": 260,
+              "f1": 0.9302325581395349,
+              "gold": 274,
+              "pred": 285
+            },
+            "price": {
+              "correct": 56,
+              "f1": 0.8888888888888888,
+              "gold": 65,
+              "pred": 61
+            },
+            "qty": {
+              "correct": 29,
+              "f1": 0.8529411764705882,
+              "gold": 34,
+              "pred": 34
+            },
+            "unit": {
+              "correct": 12,
+              "f1": 0.8571428571428571,
+              "gold": 15,
+              "pred": 13
+            }
+          }
+        },
+        "tree": {
+          "confusion": {
+            "name:name": 126,
+            "name:other": 13,
+            "name:price": 1,
+            "name:qty": 2,
+            "other:name": 7,
+            "other:other": 261,
+            "other:price": 5,
+            "other:qty": 1,
+            "price:other": 9,
+            "price:price": 56,
+            "qty:other": 5,
+            "qty:qty": 29,
+            "unit:other": 3,
+            "unit:price": 2,
+            "unit:unit": 10
+          },
+          "fields": {
+            "name": {
+              "correct": 126,
+              "f1": 0.9163636363636364,
+              "gold": 142,
+              "pred": 133
+            },
+            "other": {
+              "correct": 261,
+              "f1": 0.9238938053097345,
+              "gold": 274,
+              "pred": 291
+            },
+            "price": {
+              "correct": 56,
+              "f1": 0.8682170542635659,
+              "gold": 65,
+              "pred": 64
+            },
+            "qty": {
+              "correct": 29,
+              "f1": 0.8787878787878788,
+              "gold": 34,
+              "pred": 32
+            },
+            "unit": {
+              "correct": 10,
+              "f1": 0.8,
+              "gold": 15,
+              "pred": 10
+            }
+          }
+        }
+      }
+    },
+    "sparse": {
+      "audit": {
+        "aligned": 585,
+        "tokens": 1320
+      },
+      "models": {
+        "linear": {
+          "confusion": {
+            "name:name": 154,
+            "name:other": 19,
+            "name:qty": 5,
+            "name:unit": 2,
+            "other:name": 21,
+            "other:other": 248,
+            "other:price": 17,
+            "other:qty": 2,
+            "other:unit": 3,
+            "price:name": 5,
+            "price:other": 12,
+            "price:price": 53,
+            "price:unit": 2,
+            "qty:name": 1,
+            "qty:other": 1,
+            "qty:qty": 24,
+            "unit:name": 2,
+            "unit:other": 4,
+            "unit:price": 1,
+            "unit:unit": 9
+          },
+          "fields": {
+            "name": {
+              "correct": 154,
+              "f1": 0.8484848484848485,
+              "gold": 180,
+              "pred": 183
+            },
+            "other": {
+              "correct": 248,
+              "f1": 0.8626086956521739,
+              "gold": 291,
+              "pred": 284
+            },
+            "price": {
+              "correct": 53,
+              "f1": 0.7412587412587412,
+              "gold": 72,
+              "pred": 71
+            },
+            "qty": {
+              "correct": 24,
+              "f1": 0.8421052631578947,
+              "gold": 26,
+              "pred": 31
+            },
+            "unit": {
+              "correct": 9,
+              "f1": 0.5625,
+              "gold": 16,
+              "pred": 16
+            }
+          }
+        },
+        "mix": {
+          "confusion": {
+            "name:name": 155,
+            "name:other": 16,
+            "name:price": 2,
+            "name:qty": 4,
+            "name:unit": 3,
+            "other:name": 15,
+            "other:other": 262,
+            "other:price": 14,
+            "price:name": 1,
+            "price:other": 16,
+            "price:price": 55,
+            "qty:name": 1,
+            "qty:other": 2,
+            "qty:qty": 23,
+            "unit:name": 1,
+            "unit:other": 5,
+            "unit:unit": 10
+          },
+          "fields": {
+            "name": {
+              "correct": 155,
+              "f1": 0.8781869688385269,
+              "gold": 180,
+              "pred": 173
+            },
+            "other": {
+              "correct": 262,
+              "f1": 0.8851351351351351,
+              "gold": 291,
+              "pred": 301
+            },
+            "price": {
+              "correct": 55,
+              "f1": 0.7692307692307693,
+              "gold": 72,
+              "pred": 71
+            },
+            "qty": {
+              "correct": 23,
+              "f1": 0.8679245283018868,
+              "gold": 26,
+              "pred": 27
+            },
+            "unit": {
+              "correct": 10,
+              "f1": 0.6896551724137931,
+              "gold": 16,
+              "pred": 13
+            }
+          }
+        },
+        "tree": {
+          "confusion": {
+            "name:name": 152,
+            "name:other": 18,
+            "name:price": 2,
+            "name:qty": 4,
+            "name:unit": 4,
+            "other:name": 15,
+            "other:other": 260,
+            "other:price": 15,
+            "other:qty": 1,
+            "price:name": 1,
+            "price:other": 17,
+            "price:price": 52,
+            "price:qty": 2,
+            "qty:name": 1,
+            "qty:other": 4,
+            "qty:qty": 21,
+            "unit:name": 2,
+            "unit:other": 5,
+            "unit:unit": 9
+          },
+          "fields": {
+            "name": {
+              "correct": 152,
+              "f1": 0.8660968660968661,
+              "gold": 180,
+              "pred": 171
+            },
+            "other": {
+              "correct": 260,
+              "f1": 0.8739495798319328,
+              "gold": 291,
+              "pred": 304
+            },
+            "price": {
+              "correct": 52,
+              "f1": 0.7375886524822695,
+              "gold": 72,
+              "pred": 69
+            },
+            "qty": {
+              "correct": 21,
+              "f1": 0.7777777777777778,
+              "gold": 26,
+              "pred": 28
+            },
+            "unit": {
+              "correct": 9,
+              "f1": 0.6206896551724138,
+              "gold": 16,
+              "pred": 13
+            }
+          }
+        }
+      }
+    }
+  }
+}
