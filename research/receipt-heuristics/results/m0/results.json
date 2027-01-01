@@ -1,0 +1,386 @@
+{
+  "hashes": {
+    "test": "51c65f1788faff392abe2a0b55b023eb23e9be551c509138eaa3a832514224e7",
+    "train": "da3994eee1bf9bd3c57f0d53a72c3a6812c8696c5ba26245987949ddf73483cc",
+    "validation": "0d0f6dac11fdcc549de2746aa9f53136a3bc22a2a1aff2b0b847f7622ad60c15"
+  },
+  "quarantined": 14,
+  "results": {
+    "cashprice": {
+      "handwritten": {
+        "accepted": 55,
+        "candidate_reachable": 60,
+        "correct": 49,
+        "error_upper95": 0.20400104369637223,
+        "f1": 0.8521739130434782,
+        "missing": 8,
+        "precision": 0.8909090909090909,
+        "present": 60,
+        "recall": 0.8166666666666667,
+        "wrong": 6
+      },
+      "lexical": {
+        "dev": {
+          "accepted": 55,
+          "candidate_reachable": 60,
+          "correct": 51,
+          "error_upper95": 0.15874747980677806,
+          "f1": 0.8869565217391304,
+          "missing": 6,
+          "precision": 0.9272727272727272,
+          "present": 60,
+          "recall": 0.85,
+          "wrong": 4
+        },
+        "features": 1211,
+        "selected": 0.8,
+        "test": {
+          "accepted": 56,
+          "candidate_reachable": 60,
+          "correct": 52,
+          "error_upper95": 0.15604543653726935,
+          "f1": 0.896551724137931,
+          "missing": 6,
+          "precision": 0.9285714285714286,
+          "present": 60,
+          "recall": 0.8666666666666667,
+          "wrong": 4
+        },
+        "train_pairs": 1889,
+        "train_positive": 194
+      },
+      "structural": {
+        "dev": {
+          "accepted": 57,
+          "candidate_reachable": 60,
+          "correct": 53,
+          "error_upper95": 0.1534336909272906,
+          "f1": 0.905982905982906,
+          "missing": 7,
+          "precision": 0.9298245614035088,
+          "present": 60,
+          "recall": 0.8833333333333333,
+          "wrong": 4
+        },
+        "features": 3548,
+        "selected": 0.9,
+        "test": {
+          "accepted": 53,
+          "candidate_reachable": 60,
+          "correct": 50,
+          "error_upper95": 0.13984873235230535,
+          "f1": 0.8849557522123894,
+          "missing": 9,
+          "precision": 0.9433962264150944,
+          "present": 60,
+          "recall": 0.8333333333333334,
+          "wrong": 3
+        },
+        "train_pairs": 1889,
+        "train_positive": 194
+      }
+    },
+    "changeprice": {
+      "handwritten": {
+        "accepted": 38,
+        "candidate_reachable": 52,
+        "correct": 35,
+        "error_upper95": 0.19158811127255088,
+        "f1": 0.7777777777777778,
+        "missing": 14,
+        "precision": 0.9210526315789473,
+        "present": 52,
+        "recall": 0.6730769230769231,
+        "wrong": 3
+      },
+      "lexical": {
+        "dev": {
+          "accepted": 58,
+          "candidate_reachable": 59,
+          "correct": 52,
+          "error_upper95": 0.19399900692178826,
+          "f1": 0.8888888888888888,
+          "missing": 4,
+          "precision": 0.896551724137931,
+          "present": 59,
+          "recall": 0.8813559322033898,
+          "wrong": 6
+        },
+        "features": 1211,
+        "selected": 0.8,
+        "test": {
+          "accepted": 48,
+          "candidate_reachable": 52,
+          "correct": 42,
+          "error_upper95": 0.23188172593102926,
+          "f1": 0.84,
+          "missing": 5,
+          "precision": 0.875,
+          "present": 52,
+          "recall": 0.8076923076923077,
+          "wrong": 6
+        },
+        "train_pairs": 1889,
+        "train_positive": 151
+      },
+      "structural": {
+        "dev": {
+          "accepted": 59,
+          "candidate_reachable": 59,
+          "correct": 57,
+          "error_upper95": 0.102889162709954,
+          "f1": 0.9661016949152542,
+          "missing": 2,
+          "precision": 0.9661016949152542,
+          "present": 59,
+          "recall": 0.9661016949152542,
+          "wrong": 2
+        },
+        "features": 3548,
+        "selected": 0.5,
+        "test": {
+          "accepted": 55,
+          "candidate_reachable": 52,
+          "correct": 51,
+          "error_upper95": 0.15874747980677806,
+          "f1": 0.9532710280373832,
+          "missing": 1,
+          "precision": 0.9272727272727272,
+          "present": 52,
+          "recall": 0.9807692307692307,
+          "wrong": 4
+        },
+        "train_pairs": 1889,
+        "train_positive": 151
+      }
+    },
+    "subtotal_price": {
+      "handwritten": {
+        "accepted": 49,
+        "candidate_reachable": 61,
+        "correct": 48,
+        "error_upper95": 0.0931924714342012,
+        "f1": 0.8727272727272727,
+        "missing": 13,
+        "precision": 0.9795918367346939,
+        "present": 61,
+        "recall": 0.7868852459016393,
+        "wrong": 1
+      },
+      "lexical": {
+        "dev": {
+          "accepted": 61,
+          "candidate_reachable": 63,
+          "correct": 53,
+          "error_upper95": 0.22421272857305313,
+          "f1": 0.848,
+          "missing": 6,
+          "precision": 0.8688524590163934,
+          "present": 64,
+          "recall": 0.828125,
+          "wrong": 8
+        },
+        "features": 1211,
+        "selected": 0.7,
+        "test": {
+          "accepted": 61,
+          "candidate_reachable": 61,
+          "correct": 54,
+          "error_upper95": 0.2047597741868332,
+          "f1": 0.8852459016393442,
+          "missing": 5,
+          "precision": 0.8852459016393442,
+          "present": 61,
+          "recall": 0.8852459016393442,
+          "wrong": 7
+        },
+        "train_pairs": 1889,
+        "train_positive": 304
+      },
+      "structural": {
+        "dev": {
+          "accepted": 52,
+          "candidate_reachable": 63,
+          "correct": 49,
+          "error_upper95": 0.14241400520397396,
+          "f1": 0.8448275862068966,
+          "missing": 14,
+          "precision": 0.9423076923076923,
+          "present": 64,
+          "recall": 0.765625,
+          "wrong": 3
+        },
+        "features": 3548,
+        "selected": 0.9,
+        "test": {
+          "accepted": 51,
+          "candidate_reachable": 61,
+          "correct": 49,
+          "error_upper95": 0.11834909903946435,
+          "f1": 0.875,
+          "missing": 12,
+          "precision": 0.9607843137254902,
+          "present": 61,
+          "recall": 0.8032786885245902,
+          "wrong": 2
+        },
+        "train_pairs": 1889,
+        "train_positive": 304
+      }
+    },
+    "tax_price": {
+      "handwritten": {
+        "accepted": 18,
+        "candidate_reachable": 38,
+        "correct": 16,
+        "error_upper95": 0.31026273969821105,
+        "f1": 0.5714285714285714,
+        "missing": 21,
+        "precision": 0.8888888888888888,
+        "present": 38,
+        "recall": 0.42105263157894735,
+        "wrong": 2
+      },
+      "lexical": {
+        "dev": {
+          "accepted": 44,
+          "candidate_reachable": 44,
+          "correct": 34,
+          "error_upper95": 0.35494879804208085,
+          "f1": 0.7640449438202247,
+          "missing": 1,
+          "precision": 0.7727272727272727,
+          "present": 45,
+          "recall": 0.7555555555555555,
+          "wrong": 10
+        },
+        "features": 1211,
+        "selected": 0.9,
+        "test": {
+          "accepted": 35,
+          "candidate_reachable": 38,
+          "correct": 31,
+          "error_upper95": 0.2427220681974498,
+          "f1": 0.8493150684931506,
+          "missing": 4,
+          "precision": 0.8857142857142857,
+          "present": 38,
+          "recall": 0.8157894736842105,
+          "wrong": 4
+        },
+        "train_pairs": 1889,
+        "train_positive": 85
+      },
+      "structural": {
+        "dev": {
+          "accepted": 45,
+          "candidate_reachable": 44,
+          "correct": 41,
+          "error_upper95": 0.19197631701164247,
+          "f1": 0.9111111111111111,
+          "missing": 0,
+          "precision": 0.9111111111111111,
+          "present": 45,
+          "recall": 0.9111111111111111,
+          "wrong": 4
+        },
+        "features": 3548,
+        "selected": 0.8,
+        "test": {
+          "accepted": 35,
+          "candidate_reachable": 38,
+          "correct": 33,
+          "error_upper95": 0.16915162947175352,
+          "f1": 0.9041095890410958,
+          "missing": 4,
+          "precision": 0.9428571428571428,
+          "present": 38,
+          "recall": 0.868421052631579,
+          "wrong": 2
+        },
+        "train_pairs": 1889,
+        "train_positive": 85
+      }
+    },
+    "total_price": {
+      "handwritten": {
+        "accepted": 95,
+        "candidate_reachable": 88,
+        "correct": 78,
+        "error_upper95": 0.2562420309959807,
+        "f1": 0.8524590163934426,
+        "missing": 0,
+        "precision": 0.8210526315789474,
+        "present": 88,
+        "recall": 0.8863636363636364,
+        "wrong": 17
+      },
+      "lexical": {
+        "dev": {
+          "accepted": 87,
+          "candidate_reachable": 92,
+          "correct": 73,
+          "error_upper95": 0.2400718175531783,
+          "f1": 0.8156424581005587,
+          "missing": 7,
+          "precision": 0.8390804597701149,
+          "present": 92,
+          "recall": 0.7934782608695652,
+          "wrong": 14
+        },
+        "features": 1211,
+        "selected": 0.8,
+        "test": {
+          "accepted": 75,
+          "candidate_reachable": 88,
+          "correct": 67,
+          "error_upper95": 0.1842393458020883,
+          "f1": 0.8220858895705522,
+          "missing": 16,
+          "precision": 0.8933333333333333,
+          "present": 88,
+          "recall": 0.7613636363636364,
+          "wrong": 8
+        },
+        "train_pairs": 1889,
+        "train_positive": 393
+      },
+      "structural": {
+        "dev": {
+          "accepted": 96,
+          "candidate_reachable": 92,
+          "correct": 88,
+          "error_upper95": 0.14533832298105148,
+          "f1": 0.9361702127659575,
+          "missing": 0,
+          "precision": 0.9166666666666666,
+          "present": 92,
+          "recall": 0.9565217391304348,
+          "wrong": 8
+        },
+        "features": 3548,
+        "selected": 0.6,
+        "test": {
+          "accepted": 94,
+          "candidate_reachable": 88,
+          "correct": 86,
+          "error_upper95": 0.14832181163381103,
+          "f1": 0.945054945054945,
+          "missing": 1,
+          "precision": 0.9148936170212766,
+          "present": 88,
+          "recall": 0.9772727272727273,
+          "wrong": 8
+        },
+        "train_pairs": 1889,
+        "train_positive": 393
+      }
+    }
+  },
+  "source_pin": "7f0115a4b758a71d6473b8d085751692da2fef98",
+  "splits": {
+    "test": 95,
+    "train": 195,
+    "validation": 96
+  }
+}

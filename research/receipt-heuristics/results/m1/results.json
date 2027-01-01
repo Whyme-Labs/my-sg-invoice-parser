@@ -1,0 +1,170 @@
+{
+  "adaptive": {
+    "accepted": 80,
+    "changed_prediction": 8,
+    "correct": 48,
+    "error_upper95": 0.49802245374748244,
+    "f1": 0.6,
+    "missing": 0,
+    "precision": 0.6,
+    "present": 80,
+    "recall": 0.6,
+    "regressed": 0,
+    "rescued": 1,
+    "wrong": 32,
+    "wrong_accepted": 32
+  },
+  "alternate_failures": 0,
+  "audit": {
+    "train_same_family_as_test": 423
+  },
+  "authority": false,
+  "cord_transfer_threshold": 0.6,
+  "hashes": {
+    "test": "04f8f31b45944cc6e6459a7a95c851a721fc93ffec0a5c29ece9ded734a684c2",
+    "train": "b18c16b4d8481e5e4537a1700e4616907fe4acd92d6362a7e430b0e866213887"
+  },
+  "milestone": 1,
+  "ocr_failures": 0,
+  "rechecks": 36,
+  "results": {
+    "ocr": {
+      "cord_transfer": {
+        "accepted": 45,
+        "candidate_reachable": 58,
+        "correct": 21,
+        "error_upper95": 0.662054559618664,
+        "f1": 0.336,
+        "missing": 35,
+        "precision": 0.4666666666666667,
+        "present": 80,
+        "ranking_given_candidate": 0.3620689655172414,
+        "recall": 0.2625,
+        "wrong": 24,
+        "wrong_accepted": 24
+      },
+      "handwritten": {
+        "accepted": 80,
+        "candidate_reachable": 58,
+        "correct": 37,
+        "error_upper95": 0.6331529179982929,
+        "f1": 0.4625,
+        "missing": 0,
+        "precision": 0.4625,
+        "present": 80,
+        "ranking_given_candidate": 0.6379310344827587,
+        "recall": 0.4625,
+        "wrong": 43,
+        "wrong_accepted": 43
+      },
+      "sroie_lexical": {
+        "accepted": 67,
+        "candidate_reachable": 58,
+        "correct": 43,
+        "error_upper95": 0.46539681978356257,
+        "f1": 0.5850340136054422,
+        "missing": 13,
+        "precision": 0.6417910447761194,
+        "present": 80,
+        "ranking_given_candidate": 0.7413793103448276,
+        "recall": 0.5375,
+        "wrong": 24,
+        "wrong_accepted": 24
+      },
+      "sroie_structural": {
+        "accepted": 80,
+        "candidate_reachable": 58,
+        "correct": 47,
+        "error_upper95": 0.5105923034282775,
+        "f1": 0.5875,
+        "missing": 0,
+        "precision": 0.5875,
+        "present": 80,
+        "ranking_given_candidate": 0.8103448275862069,
+        "recall": 0.5875,
+        "wrong": 33,
+        "wrong_accepted": 33
+      }
+    },
+    "reference": {
+      "cord_transfer": {
+        "accepted": 60,
+        "candidate_reachable": 80,
+        "correct": 47,
+        "error_upper95": 0.322242795758427,
+        "f1": 0.6714285714285714,
+        "missing": 20,
+        "precision": 0.7833333333333333,
+        "present": 80,
+        "ranking_given_candidate": 0.5875,
+        "recall": 0.5875,
+        "wrong": 13,
+        "wrong_accepted": 13
+      },
+      "handwritten": {
+        "accepted": 80,
+        "candidate_reachable": 80,
+        "correct": 67,
+        "error_upper95": 0.24588983226552474,
+        "f1": 0.8375,
+        "missing": 0,
+        "precision": 0.8375,
+        "present": 80,
+        "ranking_given_candidate": 0.8375,
+        "recall": 0.8375,
+        "wrong": 13,
+        "wrong_accepted": 13
+      },
+      "sroie_lexical": {
+        "accepted": 79,
+        "candidate_reachable": 80,
+        "correct": 68,
+        "error_upper95": 0.21993660228374648,
+        "f1": 0.8553459119496856,
+        "missing": 1,
+        "precision": 0.8607594936708861,
+        "present": 80,
+        "ranking_given_candidate": 0.85,
+        "recall": 0.85,
+        "wrong": 11,
+        "wrong_accepted": 11
+      },
+      "sroie_structural": {
+        "accepted": 80,
+        "candidate_reachable": 80,
+        "correct": 77,
+        "error_upper95": 0.09407454652521369,
+        "f1": 0.9625,
+        "missing": 0,
+        "precision": 0.9625,
+        "present": 80,
+        "ranking_given_candidate": 0.9625,
+        "recall": 0.9625,
+        "wrong": 3,
+        "wrong_accepted": 3
+      }
+    }
+  },
+  "runtime_llm_tokens": 0,
+  "sample_count": 80,
+  "sample_digest": "18cc7f318bbe7d7ea67e57ba724d5cbde2fe50281e721c655d1699bc876b6740",
+  "source_pin": "bffe40c26759f3376ec2b3ae9031dbba54cd587c",
+  "split_counts": {
+    "dev": {
+      "families": 34,
+      "rows": 39
+    },
+    "test": {
+      "families": 153,
+      "rows": 361
+    },
+    "train": {
+      "families": 123,
+      "rows": 164
+    }
+  },
+  "sroie_thresholds": {
+    "lexical": 0.8,
+    "structural": 0.0
+  }
+}
