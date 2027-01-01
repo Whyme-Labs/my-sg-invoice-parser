@@ -1,0 +1,82 @@
+{
+  "excluded": 6,
+  "metrics": {
+    "base": {
+      "accepted": 47,
+      "conditional_correct": 0.23076923076923078,
+      "correct": 3,
+      "f1": 0.061855670103092786,
+      "n": 50,
+      "reach": 13,
+      "wrong": 44
+    },
+    "coherent": {
+      "accepted": 47,
+      "conditional_correct": 0.2727272727272727,
+      "correct": 3,
+      "f1": 0.061855670103092786,
+      "n": 50,
+      "reach": 11,
+      "wrong": 44
+    },
+    "union": {
+      "accepted": 47,
+      "conditional_correct": 0.35714285714285715,
+      "correct": 5,
+      "f1": 0.10309278350515463,
+      "n": 50,
+      "reach": 14,
+      "wrong": 42
+    },
+    "union_selective": {
+      "accepted": 31,
+      "conditional_correct": 0.2857142857142857,
+      "correct": 4,
+      "f1": 0.09876543209876543,
+      "n": 50,
+      "reach": 14,
+      "wrong": 27
+    }
+  },
+  "paired": {
+    "coherent": {
+      "regression": 1,
+      "rescue": 1
+    },
+    "union": {
+      "regression": 0,
+      "rescue": 2
+    },
+    "union_selective": {
+      "regression": 0,
+      "rescue": 1
+    }
+  },
+  "scored": 50,
+  "seal": {
+    "prior_excluded": 172,
+    "quarantine": {
+      "cross_receiptqa": 62,
+      "cross_sroie": 418,
+      "decode_failures": 21,
+      "direct_cross_visual_rows": 239,
+      "eligible_components": 1652,
+      "exact_pairs": 657,
+      "label_groups": 3993,
+      "near_pairs": 1731,
+      "quarantined_components": 196,
+      "quarantined_rows": 1627,
+      "visual_label_groups": 3792
+    },
+    "remaining": 1424,
+    "selection": "904a0e4fe4c07b2de547d0fccd7c36854d16be93257c7c3b6f692c36004cc61c",
+    "types": {
+      "bus": 10,
+      "hotel": 11,
+      "other": 21,
+      "plane": 1,
+      "taxi": 10,
+      "train": 3
+    }
+  }
+}
