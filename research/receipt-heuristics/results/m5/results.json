@@ -1,0 +1,1240 @@
+{
+  "seal": {
+    "label_hash": {
+      "dev": "680685147188ca4fb9111c9584854503a4cd97630670e844ba226d52fcc59a5d",
+      "held": "688dfa438c032551cab1aab027884c51d5c84c5120ad1b028d9156e03a47941f"
+    },
+    "sample_rows": {
+      "dev": 24,
+      "held": 45
+    },
+    "sample_templates": {
+      "dev": 12,
+      "held": 38,
+      "official_test": 7
+    },
+    "seed": "receipt-m5-layout-transfer-2027-01-01",
+    "selection_hash": {
+      "dev": "0e9db8c0f5239a5588e1b8447a37d349a4b14178d405a8025dea62cb4c3e68c0",
+      "held": "3df88d0fc3316601a989903c82740f3477dd9640b59c468f2f1521fd82640be8"
+    },
+    "source_instances_per_template": 200,
+    "source_pin": "6dbea252c59b06c0b9fa3f19391e7bac0ab7a482",
+    "source_sha": {
+      "test": "eb94671386e613fb812ef7e146b8eec0cef7ea3e14c1b2d041f84d59f30a4954",
+      "train": "26672c2216cbb9821b391798301bceeeaa3cc570d5ebb1f195f98e602647cd83"
+    },
+    "source_templates": 50,
+    "split_templates": {
+      "test": 7,
+      "train": 43
+    }
+  },
+  "source_label_present": {
+    "dev": {
+      "subtotal_price": 0,
+      "tax_price": 9,
+      "total_price": 20
+    },
+    "held": {
+      "subtotal_price": 0,
+      "tax_price": 14,
+      "total_price": 36
+    },
+    "official": {
+      "subtotal_price": 0,
+      "tax_price": 3,
+      "total_price": 12
+    }
+  },
+  "tag1_regions": {
+    "dev": 20,
+    "held": 36,
+    "official": 12
+  },
+  "variants": {
+    "adaptive": {
+      "cuts": {
+        "subtotal_price": 0.98,
+        "tax_price": 0.95,
+        "total_price": 0.6
+      },
+      "dev": {
+        "calls": 37,
+        "failed": 0,
+        "fields": {
+          "subtotal_price": {
+            "accepted": 2,
+            "accepted_error_upper95": 1.0,
+            "correct": 0,
+            "f1": 0.0,
+            "missing_present": 0,
+            "precision": 0.0,
+            "present": 0,
+            "reachable": 0,
+            "recall": 0.0,
+            "unlabeled_output": 2,
+            "wrong_present": 0
+          },
+          "tax_price": {
+            "accepted": 11,
+            "accepted_error_upper95": 0.6501884654280824,
+            "correct": 7,
+            "f1": 0.7,
+            "missing_present": 1,
+            "precision": 0.6363636363636364,
+            "present": 9,
+            "reachable": 8,
+            "recall": 0.7777777777777778,
+            "unlabeled_output": 3,
+            "wrong_present": 1
+          },
+          "total_price": {
+            "accepted": 19,
+            "accepted_error_upper95": 0.581935525185808,
+            "correct": 12,
+            "f1": 0.6153846153846154,
+            "missing_present": 2,
+            "precision": 0.631578947368421,
+            "present": 20,
+            "reachable": 15,
+            "recall": 0.6,
+            "unlabeled_output": 1,
+            "wrong_present": 6
+          }
+        },
+        "macro_f1": 0.43846153846153846,
+        "mean_calls": 1.5416666666666667,
+        "mean_seconds": 1.1773101302500777,
+        "n": 24,
+        "p95_seconds": 1.835234564650386,
+        "present_record_exact": 14,
+        "record_exact": 10
+      },
+      "held": {
+        "calls": 72,
+        "failed": 0,
+        "fields": {
+          "subtotal_price": {
+            "accepted": 2,
+            "accepted_error_upper95": 1.0,
+            "correct": 0,
+            "f1": 0.0,
+            "missing_present": 0,
+            "precision": 0.0,
+            "present": 0,
+            "reachable": 0,
+            "recall": 0.0,
+            "unlabeled_output": 2,
+            "wrong_present": 0
+          },
+          "tax_price": {
+            "accepted": 12,
+            "accepted_error_upper95": 0.5273266035603434,
+            "correct": 9,
+            "f1": 0.6923076923076923,
+            "missing_present": 5,
+            "precision": 0.75,
+            "present": 14,
+            "reachable": 10,
+            "recall": 0.6428571428571429,
+            "unlabeled_output": 3,
+            "wrong_present": 0
+          },
+          "total_price": {
+            "accepted": 28,
+            "accepted_error_upper95": 0.4937889719191345,
+            "correct": 19,
+            "f1": 0.59375,
+            "missing_present": 9,
+            "precision": 0.6785714285714286,
+            "present": 36,
+            "reachable": 30,
+            "recall": 0.5277777777777778,
+            "unlabeled_output": 1,
+            "wrong_present": 8
+          }
+        },
+        "macro_f1": 0.4286858974358974,
+        "mean_calls": 1.6,
+        "mean_seconds": 1.2453950754888763,
+        "n": 45,
+        "p95_seconds": 2.106958744399799,
+        "present_record_exact": 27,
+        "record_exact": 22
+      },
+      "official": {
+        "calls": 22,
+        "failed": 0,
+        "fields": {
+          "subtotal_price": {
+            "accepted": 0,
+            "accepted_error_upper95": 1.0,
+            "correct": 0,
+            "f1": 0.0,
+            "missing_present": 0,
+            "precision": 0.0,
+            "present": 0,
+            "reachable": 0,
+            "recall": 0.0,
+            "unlabeled_output": 0,
+            "wrong_present": 0
+          },
+          "tax_price": {
+            "accepted": 5,
+            "accepted_error_upper95": 0.8107446225622291,
+            "correct": 3,
+            "f1": 0.75,
+            "missing_present": 0,
+            "precision": 0.6,
+            "present": 3,
+            "reachable": 3,
+            "recall": 1.0,
+            "unlabeled_output": 2,
+            "wrong_present": 0
+          },
+          "total_price": {
+            "accepted": 9,
+            "accepted_error_upper95": 0.28312883556311347,
+            "correct": 9,
+            "f1": 0.8571428571428571,
+            "missing_present": 3,
+            "precision": 1.0,
+            "present": 12,
+            "reachable": 12,
+            "recall": 0.75,
+            "unlabeled_output": 0,
+            "wrong_present": 0
+          }
+        },
+        "macro_f1": 0.5357142857142857,
+        "mean_calls": 1.5714285714285714,
+        "mean_seconds": 1.2338185692857289,
+        "n": 14,
+        "p95_seconds": 1.969680105249904,
+        "present_record_exact": 11,
+        "record_exact": 9
+      },
+      "policy": [
+        "adaptive_upscale",
+        0.3,
+        0.05,
+        true
+      ]
+    },
+    "crop": {
+      "cuts": {
+        "subtotal_price": 0.98,
+        "tax_price": 0.7,
+        "total_price": 0.9
+      },
+      "dev": {
+        "calls": 51,
+        "failed": 0,
+        "fields": {
+          "subtotal_price": {
+            "accepted": 2,
+            "accepted_error_upper95": 1.0,
+            "correct": 0,
+            "f1": 0.0,
+            "missing_present": 0,
+            "precision": 0.0,
+            "present": 0,
+            "reachable": 0,
+            "recall": 0.0,
+            "unlabeled_output": 2,
+            "wrong_present": 0
+          },
+          "tax_price": {
+            "accepted": 10,
+            "accepted_error_upper95": 0.7775588989918706,
+            "correct": 5,
+            "f1": 0.5263157894736842,
+            "missing_present": 3,
+            "precision": 0.5,
+            "present": 9,
+            "reachable": 6,
+            "recall": 0.5555555555555556,
+            "unlabeled_output": 4,
+            "wrong_present": 1
+          },
+          "total_price": {
+            "accepted": 15,
+            "accepted_error_upper95": 0.36344176554140206,
+            "correct": 13,
+            "f1": 0.7428571428571429,
+            "missing_present": 5,
+            "precision": 0.8666666666666667,
+            "present": 20,
+            "reachable": 16,
+            "recall": 0.65,
+            "unlabeled_output": 0,
+            "wrong_present": 2
+          }
+        },
+        "macro_f1": 0.42305764411027563,
+        "mean_calls": 2.125,
+        "mean_seconds": 1.0875431437083876,
+        "n": 24,
+        "p95_seconds": 1.9186554898499244,
+        "present_record_exact": 14,
+        "record_exact": 10
+      },
+      "held": {
+        "calls": 93,
+        "failed": 0,
+        "fields": {
+          "subtotal_price": {
+            "accepted": 3,
+            "accepted_error_upper95": 1.0,
+            "correct": 0,
+            "f1": 0.0,
+            "missing_present": 0,
+            "precision": 0.0,
+            "present": 0,
+            "reachable": 0,
+            "recall": 0.0,
+            "unlabeled_output": 3,
+            "wrong_present": 0
+          },
+          "tax_price": {
+            "accepted": 11,
+            "accepted_error_upper95": 0.5643741882892295,
+            "correct": 8,
+            "f1": 0.64,
+            "missing_present": 5,
+            "precision": 0.7272727272727273,
+            "present": 14,
+            "reachable": 9,
+            "recall": 0.5714285714285714,
+            "unlabeled_output": 2,
+            "wrong_present": 1
+          },
+          "total_price": {
+            "accepted": 28,
+            "accepted_error_upper95": 0.25416973645091434,
+            "correct": 25,
+            "f1": 0.78125,
+            "missing_present": 9,
+            "precision": 0.8928571428571429,
+            "present": 36,
+            "reachable": 31,
+            "recall": 0.6944444444444444,
+            "unlabeled_output": 1,
+            "wrong_present": 2
+          }
+        },
+        "macro_f1": 0.47375000000000006,
+        "mean_calls": 2.066666666666667,
+        "mean_seconds": 1.0132110959555778,
+        "n": 45,
+        "p95_seconds": 1.530959098399671,
+        "present_record_exact": 31,
+        "record_exact": 26
+      },
+      "official": {
+        "calls": 30,
+        "failed": 0,
+        "fields": {
+          "subtotal_price": {
+            "accepted": 2,
+            "accepted_error_upper95": 1.0,
+            "correct": 0,
+            "f1": 0.0,
+            "missing_present": 0,
+            "precision": 0.0,
+            "present": 0,
+            "reachable": 0,
+            "recall": 0.0,
+            "unlabeled_output": 2,
+            "wrong_present": 0
+          },
+          "tax_price": {
+            "accepted": 4,
+            "accepted_error_upper95": 0.7513953742698181,
+            "correct": 3,
+            "f1": 0.8571428571428571,
+            "missing_present": 0,
+            "precision": 0.75,
+            "present": 3,
+            "reachable": 3,
+            "recall": 1.0,
+            "unlabeled_output": 1,
+            "wrong_present": 0
+          },
+          "total_price": {
+            "accepted": 8,
+            "accepted_error_upper95": 0.3123439780663678,
+            "correct": 8,
+            "f1": 0.8,
+            "missing_present": 4,
+            "precision": 1.0,
+            "present": 12,
+            "reachable": 10,
+            "recall": 0.6666666666666666,
+            "unlabeled_output": 0,
+            "wrong_present": 0
+          }
+        },
+        "macro_f1": 0.5523809523809523,
+        "mean_calls": 2.142857142857143,
+        "mean_seconds": 1.0750461753572316,
+        "n": 14,
+        "p95_seconds": 1.3961722239002028,
+        "present_record_exact": 10,
+        "record_exact": 7
+      },
+      "policy": [
+        "crop",
+        0.0,
+        0.05,
+        true
+      ]
+    },
+    "extended": {
+      "cuts": {
+        "subtotal_price": 0.98,
+        "tax_price": 0.7,
+        "total_price": 0.6
+      },
+      "dev": {
+        "calls": 24,
+        "failed": 0,
+        "fields": {
+          "subtotal_price": {
+            "accepted": 0,
+            "accepted_error_upper95": 1.0,
+            "correct": 0,
+            "f1": 0.0,
+            "missing_present": 0,
+            "precision": 0.0,
+            "present": 0,
+            "reachable": 0,
+            "recall": 0.0,
+            "unlabeled_output": 0,
+            "wrong_present": 0
+          },
+          "tax_price": {
+            "accepted": 10,
+            "accepted_error_upper95": 0.7775588989918706,
+            "correct": 5,
+            "f1": 0.5263157894736842,
+            "missing_present": 3,
+            "precision": 0.5,
+            "present": 9,
+            "reachable": 5,
+            "recall": 0.5555555555555556,
+            "unlabeled_output": 4,
+            "wrong_present": 1
+          },
+          "total_price": {
+            "accepted": 16,
+            "accepted_error_upper95": 0.7733084315337126,
+            "correct": 7,
+            "f1": 0.3888888888888889,
+            "missing_present": 5,
+            "precision": 0.4375,
+            "present": 20,
+            "reachable": 11,
+            "recall": 0.35,
+            "unlabeled_output": 1,
+            "wrong_present": 8
+          }
+        },
+        "macro_f1": 0.3050682261208577,
+        "mean_calls": 1.0,
+        "mean_seconds": 0.7213697829167245,
+        "n": 24,
+        "p95_seconds": 1.1394879715502835,
+        "present_record_exact": 8,
+        "record_exact": 6
+      },
+      "held": {
+        "calls": 45,
+        "failed": 0,
+        "fields": {
+          "subtotal_price": {
+            "accepted": 0,
+            "accepted_error_upper95": 1.0,
+            "correct": 0,
+            "f1": 0.0,
+            "missing_present": 0,
+            "precision": 0.0,
+            "present": 0,
+            "reachable": 0,
+            "recall": 0.0,
+            "unlabeled_output": 0,
+            "wrong_present": 0
+          },
+          "tax_price": {
+            "accepted": 11,
+            "accepted_error_upper95": 0.5643741882892295,
+            "correct": 8,
+            "f1": 0.64,
+            "missing_present": 5,
+            "precision": 0.7272727272727273,
+            "present": 14,
+            "reachable": 9,
+            "recall": 0.5714285714285714,
+            "unlabeled_output": 2,
+            "wrong_present": 1
+          },
+          "total_price": {
+            "accepted": 23,
+            "accepted_error_upper95": 0.5831548221488951,
+            "correct": 14,
+            "f1": 0.4745762711864407,
+            "missing_present": 14,
+            "precision": 0.6086956521739131,
+            "present": 36,
+            "reachable": 22,
+            "recall": 0.3888888888888889,
+            "unlabeled_output": 1,
+            "wrong_present": 8
+          }
+        },
+        "macro_f1": 0.37152542372881353,
+        "mean_calls": 1.0,
+        "mean_seconds": 0.70749629740002,
+        "n": 45,
+        "p95_seconds": 1.0758219838000513,
+        "present_record_exact": 22,
+        "record_exact": 20
+      },
+      "official": {
+        "calls": 14,
+        "failed": 0,
+        "fields": {
+          "subtotal_price": {
+            "accepted": 0,
+            "accepted_error_upper95": 1.0,
+            "correct": 0,
+            "f1": 0.0,
+            "missing_present": 0,
+            "precision": 0.0,
+            "present": 0,
+            "reachable": 0,
+            "recall": 0.0,
+            "unlabeled_output": 0,
+            "wrong_present": 0
+          },
+          "tax_price": {
+            "accepted": 4,
+            "accepted_error_upper95": 0.7513953742698181,
+            "correct": 3,
+            "f1": 0.8571428571428571,
+            "missing_present": 0,
+            "precision": 0.75,
+            "present": 3,
+            "reachable": 3,
+            "recall": 1.0,
+            "unlabeled_output": 1,
+            "wrong_present": 0
+          },
+          "total_price": {
+            "accepted": 7,
+            "accepted_error_upper95": 0.34816365513116077,
+            "correct": 7,
+            "f1": 0.7368421052631579,
+            "missing_present": 5,
+            "precision": 1.0,
+            "present": 12,
+            "reachable": 10,
+            "recall": 0.5833333333333334,
+            "unlabeled_output": 0,
+            "wrong_present": 0
+          }
+        },
+        "macro_f1": 0.531328320802005,
+        "mean_calls": 1.0,
+        "mean_seconds": 0.7721894592857877,
+        "n": 14,
+        "p95_seconds": 1.0827313178999929,
+        "present_record_exact": 9,
+        "record_exact": 8
+      },
+      "policy": [
+        "single",
+        0.0,
+        0.0,
+        true
+      ]
+    },
+    "hand": {
+      "cuts": {
+        "subtotal_price": 0.5,
+        "tax_price": 0.5,
+        "total_price": 0.5
+      },
+      "dev": {
+        "calls": 24,
+        "failed": 0,
+        "fields": {
+          "subtotal_price": {
+            "accepted": 10,
+            "accepted_error_upper95": 1.0,
+            "correct": 0,
+            "f1": 0.0,
+            "missing_present": 0,
+            "precision": 0.0,
+            "present": 0,
+            "reachable": 0,
+            "recall": 0.0,
+            "unlabeled_output": 10,
+            "wrong_present": 0
+          },
+          "tax_price": {
+            "accepted": 11,
+            "accepted_error_upper95": 0.8004238501161631,
+            "correct": 5,
+            "f1": 0.5,
+            "missing_present": 3,
+            "precision": 0.45454545454545453,
+            "present": 9,
+            "reachable": 5,
+            "recall": 0.5555555555555556,
+            "unlabeled_output": 5,
+            "wrong_present": 1
+          },
+          "total_price": {
+            "accepted": 24,
+            "accepted_error_upper95": 0.8220393747159949,
+            "correct": 8,
+            "f1": 0.36363636363636365,
+            "missing_present": 0,
+            "precision": 0.3333333333333333,
+            "present": 20,
+            "reachable": 11,
+            "recall": 0.4,
+            "unlabeled_output": 4,
+            "wrong_present": 12
+          }
+        },
+        "macro_f1": 0.2878787878787879,
+        "mean_calls": 1.0,
+        "mean_seconds": 0.7213697829167245,
+        "n": 24,
+        "p95_seconds": 1.1394879715502835,
+        "present_record_exact": 9,
+        "record_exact": 2
+      },
+      "held": {
+        "calls": 45,
+        "failed": 0,
+        "fields": {
+          "subtotal_price": {
+            "accepted": 19,
+            "accepted_error_upper95": 1.0,
+            "correct": 0,
+            "f1": 0.0,
+            "missing_present": 0,
+            "precision": 0.0,
+            "present": 0,
+            "reachable": 0,
+            "recall": 0.0,
+            "unlabeled_output": 19,
+            "wrong_present": 0
+          },
+          "tax_price": {
+            "accepted": 12,
+            "accepted_error_upper95": 0.6091376982290366,
+            "correct": 8,
+            "f1": 0.6153846153846154,
+            "missing_present": 5,
+            "precision": 0.6666666666666666,
+            "present": 14,
+            "reachable": 9,
+            "recall": 0.5714285714285714,
+            "unlabeled_output": 3,
+            "wrong_present": 1
+          },
+          "total_price": {
+            "accepted": 44,
+            "accepted_error_upper95": 0.7568944037233193,
+            "correct": 16,
+            "f1": 0.4,
+            "missing_present": 1,
+            "precision": 0.36363636363636365,
+            "present": 36,
+            "reachable": 22,
+            "recall": 0.4444444444444444,
+            "unlabeled_output": 9,
+            "wrong_present": 19
+          }
+        },
+        "macro_f1": 0.3384615384615384,
+        "mean_calls": 1.0,
+        "mean_seconds": 0.70749629740002,
+        "n": 45,
+        "p95_seconds": 1.0758219838000513,
+        "present_record_exact": 24,
+        "record_exact": 10
+      },
+      "official": {
+        "calls": 14,
+        "failed": 0,
+        "fields": {
+          "subtotal_price": {
+            "accepted": 6,
+            "accepted_error_upper95": 1.0,
+            "correct": 0,
+            "f1": 0.0,
+            "missing_present": 0,
+            "precision": 0.0,
+            "present": 0,
+            "reachable": 0,
+            "recall": 0.0,
+            "unlabeled_output": 6,
+            "wrong_present": 0
+          },
+          "tax_price": {
+            "accepted": 4,
+            "accepted_error_upper95": 0.7513953742698181,
+            "correct": 3,
+            "f1": 0.8571428571428571,
+            "missing_present": 0,
+            "precision": 0.75,
+            "present": 3,
+            "reachable": 3,
+            "recall": 1.0,
+            "unlabeled_output": 1,
+            "wrong_present": 0
+          },
+          "total_price": {
+            "accepted": 13,
+            "accepted_error_upper95": 0.645200718980387,
+            "correct": 8,
+            "f1": 0.64,
+            "missing_present": 1,
+            "precision": 0.6153846153846154,
+            "present": 12,
+            "reachable": 10,
+            "recall": 0.6666666666666666,
+            "unlabeled_output": 2,
+            "wrong_present": 3
+          }
+        },
+        "macro_f1": 0.499047619047619,
+        "mean_calls": 1.0,
+        "mean_seconds": 0.7721894592857877,
+        "n": 14,
+        "p95_seconds": 1.0827313178999929,
+        "present_record_exact": 10,
+        "record_exact": 5
+      },
+      "policy": [
+        "hand",
+        0.0,
+        0.0,
+        false
+      ]
+    },
+    "raw": {
+      "cuts": {
+        "subtotal_price": 0.98,
+        "tax_price": 0.7,
+        "total_price": 0.6
+      },
+      "dev": {
+        "calls": 24,
+        "failed": 0,
+        "fields": {
+          "subtotal_price": {
+            "accepted": 0,
+            "accepted_error_upper95": 1.0,
+            "correct": 0,
+            "f1": 0.0,
+            "missing_present": 0,
+            "precision": 0.0,
+            "present": 0,
+            "reachable": 0,
+            "recall": 0.0,
+            "unlabeled_output": 0,
+            "wrong_present": 0
+          },
+          "tax_price": {
+            "accepted": 10,
+            "accepted_error_upper95": 0.7775588989918706,
+            "correct": 5,
+            "f1": 0.5263157894736842,
+            "missing_present": 3,
+            "precision": 0.5,
+            "present": 9,
+            "reachable": 5,
+            "recall": 0.5555555555555556,
+            "unlabeled_output": 4,
+            "wrong_present": 1
+          },
+          "total_price": {
+            "accepted": 16,
+            "accepted_error_upper95": 0.7733084315337126,
+            "correct": 7,
+            "f1": 0.3888888888888889,
+            "missing_present": 5,
+            "precision": 0.4375,
+            "present": 20,
+            "reachable": 11,
+            "recall": 0.35,
+            "unlabeled_output": 1,
+            "wrong_present": 8
+          }
+        },
+        "macro_f1": 0.3050682261208577,
+        "mean_calls": 1.0,
+        "mean_seconds": 0.7213697829167245,
+        "n": 24,
+        "p95_seconds": 1.1394879715502835,
+        "present_record_exact": 8,
+        "record_exact": 6
+      },
+      "held": {
+        "calls": 45,
+        "failed": 0,
+        "fields": {
+          "subtotal_price": {
+            "accepted": 0,
+            "accepted_error_upper95": 1.0,
+            "correct": 0,
+            "f1": 0.0,
+            "missing_present": 0,
+            "precision": 0.0,
+            "present": 0,
+            "reachable": 0,
+            "recall": 0.0,
+            "unlabeled_output": 0,
+            "wrong_present": 0
+          },
+          "tax_price": {
+            "accepted": 11,
+            "accepted_error_upper95": 0.5643741882892295,
+            "correct": 8,
+            "f1": 0.64,
+            "missing_present": 5,
+            "precision": 0.7272727272727273,
+            "present": 14,
+            "reachable": 9,
+            "recall": 0.5714285714285714,
+            "unlabeled_output": 2,
+            "wrong_present": 1
+          },
+          "total_price": {
+            "accepted": 23,
+            "accepted_error_upper95": 0.5831548221488951,
+            "correct": 14,
+            "f1": 0.4745762711864407,
+            "missing_present": 14,
+            "precision": 0.6086956521739131,
+            "present": 36,
+            "reachable": 22,
+            "recall": 0.3888888888888889,
+            "unlabeled_output": 1,
+            "wrong_present": 8
+          }
+        },
+        "macro_f1": 0.37152542372881353,
+        "mean_calls": 1.0,
+        "mean_seconds": 0.70749629740002,
+        "n": 45,
+        "p95_seconds": 1.0758219838000513,
+        "present_record_exact": 22,
+        "record_exact": 20
+      },
+      "official": {
+        "calls": 14,
+        "failed": 0,
+        "fields": {
+          "subtotal_price": {
+            "accepted": 0,
+            "accepted_error_upper95": 1.0,
+            "correct": 0,
+            "f1": 0.0,
+            "missing_present": 0,
+            "precision": 0.0,
+            "present": 0,
+            "reachable": 0,
+            "recall": 0.0,
+            "unlabeled_output": 0,
+            "wrong_present": 0
+          },
+          "tax_price": {
+            "accepted": 4,
+            "accepted_error_upper95": 0.7513953742698181,
+            "correct": 3,
+            "f1": 0.8571428571428571,
+            "missing_present": 0,
+            "precision": 0.75,
+            "present": 3,
+            "reachable": 3,
+            "recall": 1.0,
+            "unlabeled_output": 1,
+            "wrong_present": 0
+          },
+          "total_price": {
+            "accepted": 7,
+            "accepted_error_upper95": 0.34816365513116077,
+            "correct": 7,
+            "f1": 0.7368421052631579,
+            "missing_present": 5,
+            "precision": 1.0,
+            "present": 12,
+            "reachable": 10,
+            "recall": 0.5833333333333334,
+            "unlabeled_output": 0,
+            "wrong_present": 0
+          }
+        },
+        "macro_f1": 0.531328320802005,
+        "mean_calls": 1.0,
+        "mean_seconds": 0.7721894592857877,
+        "n": 14,
+        "p95_seconds": 1.0827313178999929,
+        "present_record_exact": 9,
+        "record_exact": 8
+      },
+      "policy": [
+        "single",
+        0.0,
+        0.0,
+        false
+      ]
+    },
+    "sparse": {
+      "cuts": {
+        "subtotal_price": 0.98,
+        "tax_price": 0.9,
+        "total_price": 0.7
+      },
+      "dev": {
+        "calls": 48,
+        "failed": 0,
+        "fields": {
+          "subtotal_price": {
+            "accepted": 0,
+            "accepted_error_upper95": 1.0,
+            "correct": 0,
+            "f1": 0.0,
+            "missing_present": 0,
+            "precision": 0.0,
+            "present": 0,
+            "reachable": 0,
+            "recall": 0.0,
+            "unlabeled_output": 0,
+            "wrong_present": 0
+          },
+          "tax_price": {
+            "accepted": 12,
+            "accepted_error_upper95": 0.6847622092755479,
+            "correct": 7,
+            "f1": 0.6666666666666666,
+            "missing_present": 2,
+            "precision": 0.5833333333333334,
+            "present": 9,
+            "reachable": 9,
+            "recall": 0.7777777777777778,
+            "unlabeled_output": 5,
+            "wrong_present": 0
+          },
+          "total_price": {
+            "accepted": 17,
+            "accepted_error_upper95": 0.521917693113631,
+            "correct": 12,
+            "f1": 0.6486486486486487,
+            "missing_present": 3,
+            "precision": 0.7058823529411765,
+            "present": 20,
+            "reachable": 19,
+            "recall": 0.6,
+            "unlabeled_output": 0,
+            "wrong_present": 5
+          }
+        },
+        "macro_f1": 0.4384384384384384,
+        "mean_calls": 2.0,
+        "mean_seconds": 1.4809160883333636,
+        "n": 24,
+        "p95_seconds": 2.017218032450023,
+        "present_record_exact": 15,
+        "record_exact": 12
+      },
+      "held": {
+        "calls": 90,
+        "failed": 0,
+        "fields": {
+          "subtotal_price": {
+            "accepted": 0,
+            "accepted_error_upper95": 1.0,
+            "correct": 0,
+            "f1": 0.0,
+            "missing_present": 0,
+            "precision": 0.0,
+            "present": 0,
+            "reachable": 0,
+            "recall": 0.0,
+            "unlabeled_output": 0,
+            "wrong_present": 0
+          },
+          "tax_price": {
+            "accepted": 14,
+            "accepted_error_upper95": 0.5400054465239322,
+            "correct": 10,
+            "f1": 0.7142857142857143,
+            "missing_present": 3,
+            "precision": 0.7142857142857143,
+            "present": 14,
+            "reachable": 13,
+            "recall": 0.7142857142857143,
+            "unlabeled_output": 3,
+            "wrong_present": 1
+          },
+          "total_price": {
+            "accepted": 22,
+            "accepted_error_upper95": 0.5154567426084287,
+            "correct": 15,
+            "f1": 0.5172413793103449,
+            "missing_present": 15,
+            "precision": 0.6818181818181818,
+            "present": 36,
+            "reachable": 35,
+            "recall": 0.4166666666666667,
+            "unlabeled_output": 1,
+            "wrong_present": 6
+          }
+        },
+        "macro_f1": 0.41050903119868637,
+        "mean_calls": 2.0,
+        "mean_seconds": 1.4417491112000285,
+        "n": 45,
+        "p95_seconds": 2.0331206793996897,
+        "present_record_exact": 24,
+        "record_exact": 22
+      },
+      "official": {
+        "calls": 28,
+        "failed": 0,
+        "fields": {
+          "subtotal_price": {
+            "accepted": 0,
+            "accepted_error_upper95": 1.0,
+            "correct": 0,
+            "f1": 0.0,
+            "missing_present": 0,
+            "precision": 0.0,
+            "present": 0,
+            "reachable": 0,
+            "recall": 0.0,
+            "unlabeled_output": 0,
+            "wrong_present": 0
+          },
+          "tax_price": {
+            "accepted": 4,
+            "accepted_error_upper95": 0.7513953742698181,
+            "correct": 3,
+            "f1": 0.8571428571428571,
+            "missing_present": 0,
+            "precision": 0.75,
+            "present": 3,
+            "reachable": 3,
+            "recall": 1.0,
+            "unlabeled_output": 1,
+            "wrong_present": 0
+          },
+          "total_price": {
+            "accepted": 8,
+            "accepted_error_upper95": 0.3123439780663678,
+            "correct": 8,
+            "f1": 0.8,
+            "missing_present": 4,
+            "precision": 1.0,
+            "present": 12,
+            "reachable": 12,
+            "recall": 0.6666666666666666,
+            "unlabeled_output": 0,
+            "wrong_present": 0
+          }
+        },
+        "macro_f1": 0.5523809523809523,
+        "mean_calls": 2.0,
+        "mean_seconds": 1.5036191308572273,
+        "n": 14,
+        "p95_seconds": 1.8850858414500862,
+        "present_record_exact": 10,
+        "record_exact": 9
+      },
+      "policy": [
+        "sparse",
+        0.0,
+        0.0,
+        true
+      ]
+    },
+    "upscale": {
+      "cuts": {
+        "subtotal_price": 0.98,
+        "tax_price": 0.9,
+        "total_price": 0.7
+      },
+      "dev": {
+        "calls": 48,
+        "failed": 0,
+        "fields": {
+          "subtotal_price": {
+            "accepted": 0,
+            "accepted_error_upper95": 1.0,
+            "correct": 0,
+            "f1": 0.0,
+            "missing_present": 0,
+            "precision": 0.0,
+            "present": 0,
+            "reachable": 0,
+            "recall": 0.0,
+            "unlabeled_output": 0,
+            "wrong_present": 0
+          },
+          "tax_price": {
+            "accepted": 14,
+            "accepted_error_upper95": 0.6095851324700832,
+            "correct": 9,
+            "f1": 0.782608695652174,
+            "missing_present": 0,
+            "precision": 0.6428571428571429,
+            "present": 9,
+            "reachable": 9,
+            "recall": 1.0,
+            "unlabeled_output": 5,
+            "wrong_present": 0
+          },
+          "total_price": {
+            "accepted": 18,
+            "accepted_error_upper95": 0.4978282494544407,
+            "correct": 13,
+            "f1": 0.6842105263157895,
+            "missing_present": 2,
+            "precision": 0.7222222222222222,
+            "present": 20,
+            "reachable": 20,
+            "recall": 0.65,
+            "unlabeled_output": 0,
+            "wrong_present": 5
+          }
+        },
+        "macro_f1": 0.48893974065598783,
+        "mean_calls": 2.0,
+        "mean_seconds": 1.6506971895833733,
+        "n": 24,
+        "p95_seconds": 2.5451503425997766,
+        "present_record_exact": 17,
+        "record_exact": 14
+      },
+      "held": {
+        "calls": 90,
+        "failed": 0,
+        "fields": {
+          "subtotal_price": {
+            "accepted": 0,
+            "accepted_error_upper95": 1.0,
+            "correct": 0,
+            "f1": 0.0,
+            "missing_present": 0,
+            "precision": 0.0,
+            "present": 0,
+            "reachable": 0,
+            "recall": 0.0,
+            "unlabeled_output": 0,
+            "wrong_present": 0
+          },
+          "tax_price": {
+            "accepted": 16,
+            "accepted_error_upper95": 0.4843964210936691,
+            "correct": 12,
+            "f1": 0.8,
+            "missing_present": 2,
+            "precision": 0.75,
+            "present": 14,
+            "reachable": 13,
+            "recall": 0.8571428571428571,
+            "unlabeled_output": 4,
+            "wrong_present": 0
+          },
+          "total_price": {
+            "accepted": 24,
+            "accepted_error_upper95": 0.4787279058719694,
+            "correct": 17,
+            "f1": 0.5666666666666667,
+            "missing_present": 13,
+            "precision": 0.7083333333333334,
+            "present": 36,
+            "reachable": 36,
+            "recall": 0.4722222222222222,
+            "unlabeled_output": 1,
+            "wrong_present": 6
+          }
+        },
+        "macro_f1": 0.45555555555555555,
+        "mean_calls": 2.0,
+        "mean_seconds": 1.61351165497776,
+        "n": 45,
+        "p95_seconds": 2.1556347307997386,
+        "present_record_exact": 26,
+        "record_exact": 22
+      },
+      "official": {
+        "calls": 28,
+        "failed": 0,
+        "fields": {
+          "subtotal_price": {
+            "accepted": 0,
+            "accepted_error_upper95": 1.0,
+            "correct": 0,
+            "f1": 0.0,
+            "missing_present": 0,
+            "precision": 0.0,
+            "present": 0,
+            "reachable": 0,
+            "recall": 0.0,
+            "unlabeled_output": 0,
+            "wrong_present": 0
+          },
+          "tax_price": {
+            "accepted": 5,
+            "accepted_error_upper95": 0.8107446225622291,
+            "correct": 3,
+            "f1": 0.75,
+            "missing_present": 0,
+            "precision": 0.6,
+            "present": 3,
+            "reachable": 3,
+            "recall": 1.0,
+            "unlabeled_output": 2,
+            "wrong_present": 0
+          },
+          "total_price": {
+            "accepted": 8,
+            "accepted_error_upper95": 0.3123439780663678,
+            "correct": 8,
+            "f1": 0.8,
+            "missing_present": 4,
+            "precision": 1.0,
+            "present": 12,
+            "reachable": 12,
+            "recall": 0.6666666666666666,
+            "unlabeled_output": 0,
+            "wrong_present": 0
+          }
+        },
+        "macro_f1": 0.5166666666666667,
+        "mean_calls": 2.0,
+        "mean_seconds": 1.5890967967857574,
+        "n": 14,
+        "p95_seconds": 2.0615089993001674,
+        "present_record_exact": 10,
+        "record_exact": 8
+      },
+      "policy": [
+        "upscale",
+        0.0,
+        0.0,
+        true
+      ]
+    }
+  }
+}
