@@ -1,0 +1,56 @@
+{
+  "header_fields": {
+    "date": {
+      "accepted": 14,
+      "correct": 12,
+      "f1": 0.8,
+      "labeled": 16,
+      "reach": 12,
+      "unlabeled_output": 2,
+      "wrong_present": 0
+    },
+    "merchant": {
+      "accepted": 24,
+      "correct": 1,
+      "f1": 0.041666666666666664,
+      "labeled": 24,
+      "reach": 5,
+      "unlabeled_output": 0,
+      "wrong_present": 23
+    },
+    "receipt_id": {
+      "accepted": 9,
+      "correct": 5,
+      "f1": 0.47619047619047616,
+      "labeled": 12,
+      "reach": 6,
+      "unlabeled_output": 1,
+      "wrong_present": 3
+    }
+  },
+  "limitations": "heuristic diagnostic only; header candidates from same actual bilingual OCR, no field training or reference-model comparison",
+  "n": 24,
+  "normalization": "case/punctuation-insensitive merchant, strict numeric/alphanumeric receipt ID incl leading zeros, ordered numeric date components, no ambiguous calendar-order conversion",
+  "source_question_audit": {
+    "date:na": 87,
+    "date:unparsed": 116,
+    "date:valid": 318,
+    "merchant:na": 29,
+    "merchant:unparsed": 0,
+    "merchant:valid": 492,
+    "receipt_id:na": 149,
+    "receipt_id:unparsed": 15,
+    "receipt_id:valid": 357
+  },
+  "transfer_seal": {
+    "excluded_groups": 48,
+    "labels": "05315f8202ad0dcbecb86dccea0f4651b0c133397563ef7b110cd6fed0ae5c16",
+    "n": 24,
+    "selection": "0d1ae245991e1954c8c14f390cfab4bff858045a06d272890d2d92fb25af7299",
+    "source_pin": "90a07f0f99a266585c601cf5bf938dbc8bc61dc2",
+    "source_sha": {
+      "test_images.zip": "b4b94fc28950a4a890744bd70d2a91bc6af1a0c4f2db815ec615f90996cfc20b",
+      "test_label.zip": "01783b1ab41381504079a9e92e9932820e09c8b63015f7636b6b3b4ec3cb3f13"
+    }
+  }
+}
