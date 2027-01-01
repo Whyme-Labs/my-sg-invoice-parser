@@ -1,0 +1,75 @@
+{
+  "failed": [
+    0,
+    0
+  ],
+  "mean_seconds": [
+    0.25003077468336415,
+    0.2408066803833208
+  ],
+  "metrics": {
+    "Item_Quantity_Item_Weight": {
+      "either_exact": 13,
+      "n": 20,
+      "raw_exact": 8,
+      "raw_missing": 12,
+      "regressions": 3,
+      "rescues": 5,
+      "scaled_exact": 10,
+      "scaled_missing": 10
+    },
+    "Item_Total_Price": {
+      "either_exact": 4,
+      "n": 20,
+      "raw_exact": 1,
+      "raw_missing": 19,
+      "regressions": 0,
+      "rescues": 3,
+      "scaled_exact": 4,
+      "scaled_missing": 16
+    },
+    "Item_Unit_Price": {
+      "either_exact": 9,
+      "n": 20,
+      "raw_exact": 5,
+      "raw_missing": 13,
+      "regressions": 1,
+      "rescues": 4,
+      "scaled_exact": 8,
+      "scaled_missing": 10
+    },
+    "all": {
+      "either_exact": 26,
+      "n": 60,
+      "raw_exact": 14,
+      "raw_missing": 44,
+      "regressions": 4,
+      "rescues": 12,
+      "scaled_exact": 22,
+      "scaled_missing": 36
+    }
+  },
+  "seal": {
+    "audit": {
+      "Item_Quantity_Item_Weight:all": 144,
+      "Item_Quantity_Item_Weight:excluded": 81,
+      "Item_Total_Price:all": 139,
+      "Item_Total_Price:excluded": 40,
+      "Item_Unit_Price:all": 125,
+      "Item_Unit_Price:excluded": 72
+    },
+    "eligible_parent_groups": 186,
+    "fields": {
+      "Item_Quantity_Item_Weight": 63,
+      "Item_Total_Price": 99,
+      "Item_Unit_Price": 53
+    },
+    "items_csv_sha": "8a4bb592f698a39eb4c6cee534fee27e4b6e4a1d7f78a393cc089e15dc4d7780",
+    "labels": "474fb890c7d500ac31bf48d7be1010c8ceb6093ab8e7f4bd098eaa90c1d919df",
+    "n": 60,
+    "parent_groups": 60,
+    "seed": "receipt-m10-korie-regions-v1",
+    "selection": "ab55e7d74cce5d1f0f01e3e99fc5a1249e10bcd3a9074f74ee2afa001e1190d3",
+    "source_sha": "71d2f56214d090f9adcbd3eed7142a450abcee786e49bdf70d13dac72c9d9a54"
+  }
+}
