@@ -1,0 +1,50 @@
+{
+  "archive_entries": 312,
+  "class_codes": {
+    "0": 684,
+    "1": 660,
+    "10": 154,
+    "12": 126,
+    "13": 146,
+    "14": 147,
+    "15": 138,
+    "16": 517,
+    "2": 677,
+    "3": 634,
+    "4": 688,
+    "5": 146,
+    "6": 145,
+    "7": 77,
+    "8": 124,
+    "9": 156
+  },
+  "crop_source_sha": "71d2f56214d090f9adcbd3eed7142a450abcee786e49bdf70d13dac72c9d9a54",
+  "csv_groups": 359,
+  "csv_rows": 578,
+  "detection_source_sha": "9ee798ddaea26a1727eba6956d78154c01fdd00242994ae1110fd7e979fbf66b",
+  "images": 156,
+  "invalid_box_rows": 0,
+  "items_source_sha": "8a4bb592f698a39eb4c6cee534fee27e4b6e4a1d7f78a393cc089e15dc4d7780",
+  "join_label_counts": {
+    "Item_Name": 107,
+    "Number of units": 102,
+    "Price": 102,
+    "Total Price": 106
+  },
+  "joined_groups": 68,
+  "joined_rows": 107,
+  "label_files": 156,
+  "m10_crop_parent_overlap": 5,
+  "paired": 156,
+  "raw_image_privacy_review_complete": false,
+  "remaining_exact_parent_groups": 63,
+  "remaining_join_rows": 98,
+  "semantic_class_map_verified": false,
+  "types": {
+    ".jpeg": 25,
+    ".png": 131,
+    ".txt": 156
+  },
+  "unpaired": 0,
+  "yolo_style_rows": 5219
+}
