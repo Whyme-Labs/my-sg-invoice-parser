@@ -1,0 +1,34 @@
+{
+  "cord_rows": 1000,
+  "results": {
+    "prediction_expected_90": {
+      "consistent_expected_per_receipt": 30,
+      "distinct_receipt_ids": 30,
+      "distinct_receipt_name_match": 17,
+      "distinct_receipt_tuple_match": 15,
+      "has_name": 90,
+      "multi_name_sig_match": 45,
+      "multi_named": 81,
+      "multi_tuple_sig_match": 39,
+      "name_sig_match": 51,
+      "parsed": 90,
+      "rows": 90,
+      "three_row_receipt_groups": 30,
+      "tuple_sig_match": 45,
+      "unique_name_sig_match": 39
+    },
+    "train_text_800": {
+      "contact_like_input": 3,
+      "has_name": 792,
+      "multi_name_sig_match": 451,
+      "multi_named": 451,
+      "multi_tuple_sig_match": 374,
+      "name_sig_match": 792,
+      "parsed": 800,
+      "rows": 800,
+      "tuple_sig_match": 656,
+      "unique_name_sig_match": 553
+    }
+  },
+  "source_sha": "04cdad4178a42459c3a60187cfb3cddd58dfb1c4a6c7d9136cda73cd6b66de25"
+}
