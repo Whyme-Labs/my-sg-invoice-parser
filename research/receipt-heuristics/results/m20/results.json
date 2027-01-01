@@ -1,0 +1,188 @@
+{
+  "audit": {
+    "components": 36,
+    "cross_fingerprint": 0,
+    "cross_label": 0,
+    "label_privacy_or_decode": 0,
+    "ocr_privacy_pattern": 6,
+    "scored": 30
+  },
+  "calls": {
+    "crop_calls": 60,
+    "crop_fails": 0,
+    "crop_seconds": 12.925586162011314,
+    "eng_calls": 60,
+    "eng_fails": 0,
+    "eng_seconds": 70.5166884580176,
+    "tur_calls": 60,
+    "tur_fails": 0,
+    "tur_seconds": 67.59675638405315
+  },
+  "metrics": {
+    "eng_box_oracle": {
+      "company": {
+        "accepted": 12,
+        "correct": 1,
+        "f1": 0.047619047619047616,
+        "n": 30,
+        "reach": 1,
+        "wrong": 11
+      },
+      "total_amount": {
+        "accepted": 12,
+        "correct": 7,
+        "f1": 0.34146341463414637,
+        "n": 29,
+        "reach": 7,
+        "wrong": 5
+      }
+    },
+    "eng_locale": {
+      "company": {
+        "accepted": 27,
+        "correct": 1,
+        "f1": 0.03508771929824561,
+        "n": 30,
+        "reach": 1,
+        "wrong": 26
+      },
+      "total_amount": {
+        "accepted": 22,
+        "correct": 9,
+        "f1": 0.35294117647058826,
+        "n": 29,
+        "reach": 10,
+        "wrong": 13
+      }
+    },
+    "eng_prior": {
+      "company": {
+        "accepted": 27,
+        "correct": 1,
+        "f1": 0.03508771929824561,
+        "n": 30,
+        "reach": 1,
+        "wrong": 26
+      },
+      "total_amount": {
+        "accepted": 24,
+        "correct": 0,
+        "f1": 0.0,
+        "n": 29,
+        "reach": 1,
+        "wrong": 24
+      }
+    },
+    "tur_box_oracle": {
+      "company": {
+        "accepted": 12,
+        "correct": 1,
+        "f1": 0.047619047619047616,
+        "n": 30,
+        "reach": 3,
+        "wrong": 11
+      },
+      "total_amount": {
+        "accepted": 11,
+        "correct": 8,
+        "f1": 0.4,
+        "n": 29,
+        "reach": 10,
+        "wrong": 3
+      }
+    },
+    "tur_crop_oracle": {
+      "company": {
+        "accepted": 28,
+        "correct": 9,
+        "f1": 0.3103448275862069,
+        "n": 30,
+        "reach": 9,
+        "wrong": 19
+      },
+      "total_amount": {
+        "accepted": 17,
+        "correct": 11,
+        "f1": 0.4782608695652174,
+        "n": 29,
+        "reach": 11,
+        "wrong": 6
+      }
+    },
+    "tur_locale": {
+      "company": {
+        "accepted": 28,
+        "correct": 1,
+        "f1": 0.034482758620689655,
+        "n": 30,
+        "reach": 3,
+        "wrong": 27
+      },
+      "total_amount": {
+        "accepted": 23,
+        "correct": 10,
+        "f1": 0.38461538461538464,
+        "n": 29,
+        "reach": 14,
+        "wrong": 13
+      }
+    }
+  },
+  "paired": {
+    "company": {
+      "crop_correct_when_full_wrong": 8,
+      "crop_reachable_when_full_missed": 6,
+      "language_locale_regress": 0,
+      "language_locale_rescue": 0
+    },
+    "total_amount": {
+      "crop_correct_when_full_wrong": 6,
+      "crop_reachable_when_full_missed": 5,
+      "language_locale_regress": 0,
+      "language_locale_rescue": 10
+    }
+  },
+  "seal": {
+    "audit": {
+      "cross_split_exact_image_blobs": 1,
+      "label_count": 1068,
+      "original_count": 1068,
+      "test": {
+        "annotations": 2797,
+        "categories": {
+          "0": 213,
+          "1": 213,
+          "2": 213,
+          "3": 214,
+          "4": 505,
+          "5": 502,
+          "6": 511,
+          "7": 212,
+          "8": 214
+        },
+        "image_bytes": 294713274,
+        "images": 214
+      },
+      "train": {
+        "annotations": 11493,
+        "categories": {
+          "0": 848,
+          "1": 853,
+          "2": 853,
+          "3": 844,
+          "4": 2140,
+          "5": 2119,
+          "6": 2140,
+          "7": 846,
+          "8": 850
+        },
+        "image_bytes": 1177948858,
+        "images": 854
+      }
+    },
+    "eligible": 187,
+    "pin": "f88a3cbf8c04be5e86460b7f19c5e11fa14df305",
+    "selected": 48,
+    "selection": "6292390386d956c00da79d638be202ce6b96d2040ccdc78f713c9be1178d6016"
+  }
+}
