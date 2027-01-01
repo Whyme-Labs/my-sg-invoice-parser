@@ -1,0 +1,153 @@
+{
+  "results": {
+    "aggregate": {
+      "baseline": {
+        "exact_records": 0,
+        "macro_f1": 0.32057438794726933
+      },
+      "selective": {
+        "exact_records": 0,
+        "macro_f1": 0.20101351351351351
+      },
+      "structural": {
+        "exact_records": 1,
+        "macro_f1": 0.3413370998116761
+      }
+    },
+    "detail": {
+      "block_emitted": 174,
+      "block_exact": 22,
+      "gold": 64,
+      "union_reach": 23
+    },
+    "limitations": "Exact header normalization and same-row content/amount candidates; no proof of printed label or full line-item binding. Selective fixed not calibrated; privacy screen narrow; no source training.",
+    "mean_ocr_seconds": {
+      "block": 1.1908765375277046,
+      "sparse": 1.2505163318330434
+    },
+    "metrics": {
+      "baseline": {
+        "date": {
+          "accepted": 18,
+          "correct": 15,
+          "f1": 0.625,
+          "n": 30,
+          "reach_union": 16,
+          "wrong": 3
+        },
+        "seller": {
+          "accepted": 30,
+          "correct": 4,
+          "f1": 0.13333333333333333,
+          "n": 30,
+          "reach_union": 9,
+          "wrong": 26
+        },
+        "total": {
+          "accepted": 29,
+          "correct": 6,
+          "f1": 0.2033898305084746,
+          "n": 30,
+          "reach_union": 18,
+          "wrong": 23
+        }
+      },
+      "selective": {
+        "date": {
+          "accepted": 7,
+          "correct": 4,
+          "f1": 0.21621621621621623,
+          "n": 30,
+          "reach_union": 16,
+          "wrong": 3
+        },
+        "seller": {
+          "accepted": 2,
+          "correct": 1,
+          "f1": 0.0625,
+          "n": 30,
+          "reach_union": 9,
+          "wrong": 1
+        },
+        "total": {
+          "accepted": 7,
+          "correct": 6,
+          "f1": 0.32432432432432434,
+          "n": 30,
+          "reach_union": 18,
+          "wrong": 1
+        }
+      },
+      "structural": {
+        "date": {
+          "accepted": 18,
+          "correct": 14,
+          "f1": 0.5833333333333334,
+          "n": 30,
+          "reach_union": 16,
+          "wrong": 4
+        },
+        "seller": {
+          "accepted": 29,
+          "correct": 2,
+          "f1": 0.06779661016949153,
+          "n": 30,
+          "reach_union": 9,
+          "wrong": 27
+        },
+        "total": {
+          "accepted": 29,
+          "correct": 11,
+          "f1": 0.3728813559322034,
+          "n": 30,
+          "reach_union": 18,
+          "wrong": 18
+        }
+      }
+    },
+    "ocr_failures": 0,
+    "quarantined": 6,
+    "selected": 36,
+    "structural_paired_bootstrap_95": [
+      -0.04545454545454547,
+      0.08760828625235412
+    ]
+  },
+  "seal": {
+    "audit": {
+      "cross_receiptqa": 62,
+      "decode_failures": 21,
+      "direct_cross_visual_rows": 62,
+      "eligible_components": 1740,
+      "exact_pairs": 657,
+      "label_groups": 3993,
+      "near_pairs": 1313,
+      "quarantined_components": 99,
+      "quarantined_rows": 1435,
+      "visual_label_groups": 3792
+    },
+    "previous_images": {
+      "cord": 1000,
+      "korie": 156,
+      "receiptqa": 524
+    },
+    "seed": "receiptbench-m15-2027-01-02",
+    "selected": 36,
+    "selection": "79acc5a6d8915d008fdf5a1a3e330db655b950b6a752c1cb5a24e6b4887e679e",
+    "source_count": 10630,
+    "source_sha": [
+      "5461ca86983ffbbafdd8480eea4cf773c734fa9ee84f3c5929eb88260790f6dd",
+      "3eddfd938e114ca6a65a29d578d6b44d166ed0c694fba68568a540f87c0499c4"
+    ],
+    "types": {
+      "bus": 5,
+      "hotel": 5,
+      "metro": 5,
+      "other": 5,
+      "plane": 4,
+      "ship": 4,
+      "taxi": 4,
+      "train": 4
+    }
+  }
+}
