@@ -1,0 +1,1887 @@
+{
+  "acquisition": {
+    "crop_failures": 0,
+    "crops": 137,
+    "deskewed": 24,
+    "failed_views": 0,
+    "replaced": 57,
+    "selected": {
+      "contrast": 20,
+      "sparse": 20
+    }
+  },
+  "mean_seconds": {
+    "block": 0.732382324800119,
+    "contrast": 0.626906524125161,
+    "reread": 1.015934431274991,
+    "sparse": 0.8372796944001039
+  },
+  "paired": {
+    "contrast": {
+      "name": {
+        "regressed_count": 12,
+        "rescued_count": 12
+      },
+      "price": {
+        "regressed_count": 10,
+        "rescued_count": 13
+      },
+      "qty": {
+        "regressed_count": 12,
+        "rescued_count": 11
+      },
+      "unit": {
+        "regressed_count": 3,
+        "rescued_count": 3
+      }
+    },
+    "contrast:0": {
+      "name": {
+        "regressed_count": 1,
+        "rescued_count": 7
+      },
+      "price": {
+        "regressed_count": 2,
+        "rescued_count": 10
+      },
+      "qty": {
+        "regressed_count": 3,
+        "rescued_count": 8
+      },
+      "unit": {
+        "regressed_count": 0,
+        "rescued_count": 3
+      }
+    },
+    "reread": {
+      "name": {
+        "regressed_count": 18,
+        "rescued_count": 9
+      },
+      "price": {
+        "regressed_count": 8,
+        "rescued_count": 13
+      },
+      "qty": {
+        "regressed_count": 12,
+        "rescued_count": 12
+      },
+      "unit": {
+        "regressed_count": 0,
+        "rescued_count": 4
+      }
+    }
+  },
+  "policy": {
+    "champion": "contrast:0",
+    "cuts": {
+      "name": 0.35,
+      "price": 0.65,
+      "qty": 0.65,
+      "unit": 0.45
+    },
+    "dev_scores": {
+      "block": {
+        "fields": {
+          "name": {
+            "correct": 17,
+            "f1": 0.39080459770114945,
+            "gold": 59,
+            "missed": 42,
+            "output_without_any_field_label": 0,
+            "precision": 0.6071428571428571,
+            "pred": 28,
+            "recall": 0.288135593220339,
+            "unmatched_when_field_labeled": 11,
+            "wrong_or_unlabeled": 11
+          },
+          "price": {
+            "correct": 20,
+            "f1": 0.4878048780487805,
+            "gold": 60,
+            "missed": 40,
+            "output_without_any_field_label": 0,
+            "precision": 0.9090909090909091,
+            "pred": 22,
+            "recall": 0.3333333333333333,
+            "unmatched_when_field_labeled": 2,
+            "wrong_or_unlabeled": 2
+          },
+          "qty": {
+            "correct": 17,
+            "f1": 0.4358974358974359,
+            "gold": 54,
+            "missed": 37,
+            "output_without_any_field_label": 1,
+            "precision": 0.7083333333333334,
+            "pred": 24,
+            "recall": 0.3148148148148148,
+            "unmatched_when_field_labeled": 6,
+            "wrong_or_unlabeled": 7
+          },
+          "unit": {
+            "correct": 3,
+            "f1": 0.3,
+            "gold": 17,
+            "missed": 14,
+            "output_without_any_field_label": 0,
+            "precision": 1.0,
+            "pred": 3,
+            "recall": 0.17647058823529413,
+            "unmatched_when_field_labeled": 0,
+            "wrong_or_unlabeled": 0
+          }
+        },
+        "macro_f1": 0.40362672791184145,
+        "record": {
+          "accepted_records": 12,
+          "error_upper95": 1.0,
+          "exact_record": 0,
+          "n": 24,
+          "wrong_record": 12
+        },
+        "tuple_metrics": {
+          "correct_pairs": 14,
+          "correct_tuples": 11,
+          "full_tuple_f1": 0.25,
+          "gold_pairs": 59,
+          "gold_tuples": 60,
+          "pair_f1": 0.345679012345679,
+          "pred_pairs": 22,
+          "pred_tuples": 28
+        }
+      },
+      "contrast": {
+        "fields": {
+          "name": {
+            "correct": 10,
+            "f1": 0.25316455696202533,
+            "gold": 59,
+            "missed": 49,
+            "output_without_any_field_label": 0,
+            "precision": 0.5,
+            "pred": 20,
+            "recall": 0.1694915254237288,
+            "unmatched_when_field_labeled": 10,
+            "wrong_or_unlabeled": 10
+          },
+          "price": {
+            "correct": 12,
+            "f1": 0.32,
+            "gold": 60,
+            "missed": 48,
+            "output_without_any_field_label": 0,
+            "precision": 0.8,
+            "pred": 15,
+            "recall": 0.2,
+            "unmatched_when_field_labeled": 3,
+            "wrong_or_unlabeled": 3
+          },
+          "qty": {
+            "correct": 11,
+            "f1": 0.3283582089552239,
+            "gold": 54,
+            "missed": 43,
+            "output_without_any_field_label": 1,
+            "precision": 0.8461538461538461,
+            "pred": 13,
+            "recall": 0.2037037037037037,
+            "unmatched_when_field_labeled": 1,
+            "wrong_or_unlabeled": 2
+          },
+          "unit": {
+            "correct": 3,
+            "f1": 0.2857142857142857,
+            "gold": 17,
+            "missed": 14,
+            "output_without_any_field_label": 0,
+            "precision": 0.75,
+            "pred": 4,
+            "recall": 0.17647058823529413,
+            "unmatched_when_field_labeled": 1,
+            "wrong_or_unlabeled": 1
+          }
+        },
+        "macro_f1": 0.29680926290788373,
+        "record": {
+          "accepted_records": 11,
+          "error_upper95": 0.9953478282678027,
+          "exact_record": 1,
+          "n": 24,
+          "wrong_record": 10
+        },
+        "tuple_metrics": {
+          "correct_pairs": 7,
+          "correct_tuples": 5,
+          "full_tuple_f1": 0.125,
+          "gold_pairs": 59,
+          "gold_tuples": 60,
+          "pair_f1": 0.1891891891891892,
+          "pred_pairs": 15,
+          "pred_tuples": 20
+        }
+      },
+      "contrast:0": {
+        "fields": {
+          "name": {
+            "correct": 26,
+            "f1": 0.48598130841121495,
+            "gold": 59,
+            "missed": 33,
+            "output_without_any_field_label": 1,
+            "precision": 0.5416666666666666,
+            "pred": 48,
+            "recall": 0.4406779661016949,
+            "unmatched_when_field_labeled": 21,
+            "wrong_or_unlabeled": 22
+          },
+          "price": {
+            "correct": 28,
+            "f1": 0.5656565656565656,
+            "gold": 60,
+            "missed": 32,
+            "output_without_any_field_label": 0,
+            "precision": 0.717948717948718,
+            "pred": 39,
+            "recall": 0.4666666666666667,
+            "unmatched_when_field_labeled": 11,
+            "wrong_or_unlabeled": 11
+          },
+          "qty": {
+            "correct": 21,
+            "f1": 0.5316455696202531,
+            "gold": 54,
+            "missed": 33,
+            "output_without_any_field_label": 1,
+            "precision": 0.84,
+            "pred": 25,
+            "recall": 0.3888888888888889,
+            "unmatched_when_field_labeled": 3,
+            "wrong_or_unlabeled": 4
+          },
+          "unit": {
+            "correct": 4,
+            "f1": 0.36363636363636365,
+            "gold": 17,
+            "missed": 13,
+            "output_without_any_field_label": 0,
+            "precision": 0.8,
+            "pred": 5,
+            "recall": 0.23529411764705882,
+            "unmatched_when_field_labeled": 1,
+            "wrong_or_unlabeled": 1
+          }
+        },
+        "macro_f1": 0.48672995183109935,
+        "record": {
+          "accepted_records": 20,
+          "error_upper95": 0.9819347969145814,
+          "exact_record": 2,
+          "n": 24,
+          "wrong_record": 18
+        },
+        "tuple_metrics": {
+          "correct_pairs": 19,
+          "correct_tuples": 12,
+          "full_tuple_f1": 0.2222222222222222,
+          "gold_pairs": 59,
+          "gold_tuples": 60,
+          "pair_f1": 0.3877551020408163,
+          "pred_pairs": 39,
+          "pred_tuples": 48
+        }
+      },
+      "contrast:0.05": {
+        "fields": {
+          "name": {
+            "correct": 25,
+            "f1": 0.4672897196261682,
+            "gold": 59,
+            "missed": 34,
+            "output_without_any_field_label": 1,
+            "precision": 0.5208333333333334,
+            "pred": 48,
+            "recall": 0.423728813559322,
+            "unmatched_when_field_labeled": 22,
+            "wrong_or_unlabeled": 23
+          },
+          "price": {
+            "correct": 28,
+            "f1": 0.5714285714285714,
+            "gold": 60,
+            "missed": 32,
+            "output_without_any_field_label": 0,
+            "precision": 0.7368421052631579,
+            "pred": 38,
+            "recall": 0.4666666666666667,
+            "unmatched_when_field_labeled": 10,
+            "wrong_or_unlabeled": 10
+          },
+          "qty": {
+            "correct": 21,
+            "f1": 0.525,
+            "gold": 54,
+            "missed": 33,
+            "output_without_any_field_label": 1,
+            "precision": 0.8076923076923077,
+            "pred": 26,
+            "recall": 0.3888888888888889,
+            "unmatched_when_field_labeled": 4,
+            "wrong_or_unlabeled": 5
+          },
+          "unit": {
+            "correct": 3,
+            "f1": 0.3,
+            "gold": 17,
+            "missed": 14,
+            "output_without_any_field_label": 0,
+            "precision": 1.0,
+            "pred": 3,
+            "recall": 0.17647058823529413,
+            "unmatched_when_field_labeled": 0,
+            "wrong_or_unlabeled": 0
+          }
+        },
+        "macro_f1": 0.4659295727636849,
+        "record": {
+          "accepted_records": 20,
+          "error_upper95": 0.9974386212234697,
+          "exact_record": 1,
+          "n": 24,
+          "wrong_record": 19
+        },
+        "tuple_metrics": {
+          "correct_pairs": 18,
+          "correct_tuples": 10,
+          "full_tuple_f1": 0.18518518518518517,
+          "gold_pairs": 59,
+          "gold_tuples": 60,
+          "pair_f1": 0.3711340206185567,
+          "pred_pairs": 38,
+          "pred_tuples": 48
+        }
+      },
+      "contrast:0.1": {
+        "fields": {
+          "name": {
+            "correct": 24,
+            "f1": 0.44036697247706424,
+            "gold": 59,
+            "missed": 35,
+            "output_without_any_field_label": 1,
+            "precision": 0.48,
+            "pred": 50,
+            "recall": 0.4067796610169492,
+            "unmatched_when_field_labeled": 25,
+            "wrong_or_unlabeled": 26
+          },
+          "price": {
+            "correct": 28,
+            "f1": 0.5656565656565656,
+            "gold": 60,
+            "missed": 32,
+            "output_without_any_field_label": 0,
+            "precision": 0.717948717948718,
+            "pred": 39,
+            "recall": 0.4666666666666667,
+            "unmatched_when_field_labeled": 11,
+            "wrong_or_unlabeled": 11
+          },
+          "qty": {
+            "correct": 21,
+            "f1": 0.5185185185185185,
+            "gold": 54,
+            "missed": 33,
+            "output_without_any_field_label": 1,
+            "precision": 0.7777777777777778,
+            "pred": 27,
+            "recall": 0.3888888888888889,
+            "unmatched_when_field_labeled": 5,
+            "wrong_or_unlabeled": 6
+          },
+          "unit": {
+            "correct": 3,
+            "f1": 0.3,
+            "gold": 17,
+            "missed": 14,
+            "output_without_any_field_label": 0,
+            "precision": 1.0,
+            "pred": 3,
+            "recall": 0.17647058823529413,
+            "unmatched_when_field_labeled": 0,
+            "wrong_or_unlabeled": 0
+          }
+        },
+        "macro_f1": 0.4561355141630371,
+        "record": {
+          "accepted_records": 20,
+          "error_upper95": 0.9974386212234697,
+          "exact_record": 1,
+          "n": 24,
+          "wrong_record": 19
+        },
+        "tuple_metrics": {
+          "correct_pairs": 17,
+          "correct_tuples": 10,
+          "full_tuple_f1": 0.18181818181818182,
+          "gold_pairs": 59,
+          "gold_tuples": 60,
+          "pair_f1": 0.3469387755102041,
+          "pred_pairs": 39,
+          "pred_tuples": 50
+        }
+      },
+      "contrast:0.2": {
+        "fields": {
+          "name": {
+            "correct": 24,
+            "f1": 0.44036697247706424,
+            "gold": 59,
+            "missed": 35,
+            "output_without_any_field_label": 1,
+            "precision": 0.48,
+            "pred": 50,
+            "recall": 0.4067796610169492,
+            "unmatched_when_field_labeled": 25,
+            "wrong_or_unlabeled": 26
+          },
+          "price": {
+            "correct": 28,
+            "f1": 0.5656565656565656,
+            "gold": 60,
+            "missed": 32,
+            "output_without_any_field_label": 0,
+            "precision": 0.717948717948718,
+            "pred": 39,
+            "recall": 0.4666666666666667,
+            "unmatched_when_field_labeled": 11,
+            "wrong_or_unlabeled": 11
+          },
+          "qty": {
+            "correct": 21,
+            "f1": 0.5185185185185185,
+            "gold": 54,
+            "missed": 33,
+            "output_without_any_field_label": 1,
+            "precision": 0.7777777777777778,
+            "pred": 27,
+            "recall": 0.3888888888888889,
+            "unmatched_when_field_labeled": 5,
+            "wrong_or_unlabeled": 6
+          },
+          "unit": {
+            "correct": 3,
+            "f1": 0.3,
+            "gold": 17,
+            "missed": 14,
+            "output_without_any_field_label": 0,
+            "precision": 1.0,
+            "pred": 3,
+            "recall": 0.17647058823529413,
+            "unmatched_when_field_labeled": 0,
+            "wrong_or_unlabeled": 0
+          }
+        },
+        "macro_f1": 0.4561355141630371,
+        "record": {
+          "accepted_records": 20,
+          "error_upper95": 0.9974386212234697,
+          "exact_record": 1,
+          "n": 24,
+          "wrong_record": 19
+        },
+        "tuple_metrics": {
+          "correct_pairs": 17,
+          "correct_tuples": 10,
+          "full_tuple_f1": 0.18181818181818182,
+          "gold_pairs": 59,
+          "gold_tuples": 60,
+          "pair_f1": 0.3469387755102041,
+          "pred_pairs": 39,
+          "pred_tuples": 50
+        }
+      },
+      "reread": {
+        "fields": {
+          "name": {
+            "correct": 10,
+            "f1": 0.21505376344086022,
+            "gold": 59,
+            "missed": 49,
+            "output_without_any_field_label": 0,
+            "precision": 0.29411764705882354,
+            "pred": 34,
+            "recall": 0.1694915254237288,
+            "unmatched_when_field_labeled": 24,
+            "wrong_or_unlabeled": 24
+          },
+          "price": {
+            "correct": 20,
+            "f1": 0.4819277108433735,
+            "gold": 60,
+            "missed": 40,
+            "output_without_any_field_label": 0,
+            "precision": 0.8695652173913043,
+            "pred": 23,
+            "recall": 0.3333333333333333,
+            "unmatched_when_field_labeled": 3,
+            "wrong_or_unlabeled": 3
+          },
+          "qty": {
+            "correct": 12,
+            "f1": 0.3116883116883117,
+            "gold": 54,
+            "missed": 42,
+            "output_without_any_field_label": 2,
+            "precision": 0.5217391304347826,
+            "pred": 23,
+            "recall": 0.2222222222222222,
+            "unmatched_when_field_labeled": 9,
+            "wrong_or_unlabeled": 11
+          },
+          "unit": {
+            "correct": 3,
+            "f1": 0.2727272727272727,
+            "gold": 17,
+            "missed": 14,
+            "output_without_any_field_label": 0,
+            "precision": 0.6,
+            "pred": 5,
+            "recall": 0.17647058823529413,
+            "unmatched_when_field_labeled": 2,
+            "wrong_or_unlabeled": 2
+          }
+        },
+        "macro_f1": 0.3203492646749545,
+        "record": {
+          "accepted_records": 18,
+          "error_upper95": 0.9798893241238683,
+          "exact_record": 2,
+          "n": 24,
+          "wrong_record": 16
+        },
+        "tuple_metrics": {
+          "correct_pairs": 9,
+          "correct_tuples": 9,
+          "full_tuple_f1": 0.19148936170212766,
+          "gold_pairs": 59,
+          "gold_tuples": 60,
+          "pair_f1": 0.21951219512195122,
+          "pred_pairs": 23,
+          "pred_tuples": 34
+        }
+      },
+      "reread:0": {
+        "fields": {
+          "name": {
+            "correct": 22,
+            "f1": 0.3963963963963964,
+            "gold": 59,
+            "missed": 37,
+            "output_without_any_field_label": 1,
+            "precision": 0.4230769230769231,
+            "pred": 52,
+            "recall": 0.3728813559322034,
+            "unmatched_when_field_labeled": 29,
+            "wrong_or_unlabeled": 30
+          },
+          "price": {
+            "correct": 29,
+            "f1": 0.58,
+            "gold": 60,
+            "missed": 31,
+            "output_without_any_field_label": 0,
+            "precision": 0.725,
+            "pred": 40,
+            "recall": 0.48333333333333334,
+            "unmatched_when_field_labeled": 11,
+            "wrong_or_unlabeled": 11
+          },
+          "qty": {
+            "correct": 19,
+            "f1": 0.4470588235294118,
+            "gold": 54,
+            "missed": 35,
+            "output_without_any_field_label": 2,
+            "precision": 0.6129032258064516,
+            "pred": 31,
+            "recall": 0.35185185185185186,
+            "unmatched_when_field_labeled": 10,
+            "wrong_or_unlabeled": 12
+          },
+          "unit": {
+            "correct": 4,
+            "f1": 0.36363636363636365,
+            "gold": 17,
+            "missed": 13,
+            "output_without_any_field_label": 0,
+            "precision": 0.8,
+            "pred": 5,
+            "recall": 0.23529411764705882,
+            "unmatched_when_field_labeled": 1,
+            "wrong_or_unlabeled": 1
+          }
+        },
+        "macro_f1": 0.4467728958905429,
+        "record": {
+          "accepted_records": 22,
+          "error_upper95": 0.9836024836865158,
+          "exact_record": 2,
+          "n": 24,
+          "wrong_record": 20
+        },
+        "tuple_metrics": {
+          "correct_pairs": 17,
+          "correct_tuples": 12,
+          "full_tuple_f1": 0.21428571428571427,
+          "gold_pairs": 59,
+          "gold_tuples": 60,
+          "pair_f1": 0.3434343434343434,
+          "pred_pairs": 40,
+          "pred_tuples": 52
+        }
+      },
+      "reread:0.05": {
+        "fields": {
+          "name": {
+            "correct": 21,
+            "f1": 0.3783783783783784,
+            "gold": 59,
+            "missed": 38,
+            "output_without_any_field_label": 1,
+            "precision": 0.40384615384615385,
+            "pred": 52,
+            "recall": 0.3559322033898305,
+            "unmatched_when_field_labeled": 30,
+            "wrong_or_unlabeled": 31
+          },
+          "price": {
+            "correct": 29,
+            "f1": 0.58,
+            "gold": 60,
+            "missed": 31,
+            "output_without_any_field_label": 0,
+            "precision": 0.725,
+            "pred": 40,
+            "recall": 0.48333333333333334,
+            "unmatched_when_field_labeled": 11,
+            "wrong_or_unlabeled": 11
+          },
+          "qty": {
+            "correct": 19,
+            "f1": 0.4470588235294118,
+            "gold": 54,
+            "missed": 35,
+            "output_without_any_field_label": 2,
+            "precision": 0.6129032258064516,
+            "pred": 31,
+            "recall": 0.35185185185185186,
+            "unmatched_when_field_labeled": 10,
+            "wrong_or_unlabeled": 12
+          },
+          "unit": {
+            "correct": 3,
+            "f1": 0.2857142857142857,
+            "gold": 17,
+            "missed": 14,
+            "output_without_any_field_label": 0,
+            "precision": 0.75,
+            "pred": 4,
+            "recall": 0.17647058823529413,
+            "unmatched_when_field_labeled": 1,
+            "wrong_or_unlabeled": 1
+          }
+        },
+        "macro_f1": 0.42278787190551903,
+        "record": {
+          "accepted_records": 22,
+          "error_upper95": 0.9976712024849683,
+          "exact_record": 1,
+          "n": 24,
+          "wrong_record": 21
+        },
+        "tuple_metrics": {
+          "correct_pairs": 16,
+          "correct_tuples": 10,
+          "full_tuple_f1": 0.17857142857142858,
+          "gold_pairs": 59,
+          "gold_tuples": 60,
+          "pair_f1": 0.32323232323232326,
+          "pred_pairs": 40,
+          "pred_tuples": 52
+        }
+      },
+      "reread:0.1": {
+        "fields": {
+          "name": {
+            "correct": 22,
+            "f1": 0.39285714285714285,
+            "gold": 59,
+            "missed": 37,
+            "output_without_any_field_label": 1,
+            "precision": 0.41509433962264153,
+            "pred": 53,
+            "recall": 0.3728813559322034,
+            "unmatched_when_field_labeled": 30,
+            "wrong_or_unlabeled": 31
+          },
+          "price": {
+            "correct": 29,
+            "f1": 0.5742574257425742,
+            "gold": 60,
+            "missed": 31,
+            "output_without_any_field_label": 0,
+            "precision": 0.7073170731707317,
+            "pred": 41,
+            "recall": 0.48333333333333334,
+            "unmatched_when_field_labeled": 12,
+            "wrong_or_unlabeled": 12
+          },
+          "qty": {
+            "correct": 19,
+            "f1": 0.4634146341463415,
+            "gold": 54,
+            "missed": 35,
+            "output_without_any_field_label": 2,
+            "precision": 0.6785714285714286,
+            "pred": 28,
+            "recall": 0.35185185185185186,
+            "unmatched_when_field_labeled": 7,
+            "wrong_or_unlabeled": 9
+          },
+          "unit": {
+            "correct": 3,
+            "f1": 0.2857142857142857,
+            "gold": 17,
+            "missed": 14,
+            "output_without_any_field_label": 0,
+            "precision": 0.75,
+            "pred": 4,
+            "recall": 0.17647058823529413,
+            "unmatched_when_field_labeled": 1,
+            "wrong_or_unlabeled": 1
+          }
+        },
+        "macro_f1": 0.42906087211508603,
+        "record": {
+          "accepted_records": 22,
+          "error_upper95": 0.9976712024849683,
+          "exact_record": 1,
+          "n": 24,
+          "wrong_record": 21
+        },
+        "tuple_metrics": {
+          "correct_pairs": 17,
+          "correct_tuples": 10,
+          "full_tuple_f1": 0.17699115044247787,
+          "gold_pairs": 59,
+          "gold_tuples": 60,
+          "pair_f1": 0.34,
+          "pred_pairs": 41,
+          "pred_tuples": 53
+        }
+      },
+      "reread:0.2": {
+        "fields": {
+          "name": {
+            "correct": 22,
+            "f1": 0.39285714285714285,
+            "gold": 59,
+            "missed": 37,
+            "output_without_any_field_label": 1,
+            "precision": 0.41509433962264153,
+            "pred": 53,
+            "recall": 0.3728813559322034,
+            "unmatched_when_field_labeled": 30,
+            "wrong_or_unlabeled": 31
+          },
+          "price": {
+            "correct": 29,
+            "f1": 0.5742574257425742,
+            "gold": 60,
+            "missed": 31,
+            "output_without_any_field_label": 0,
+            "precision": 0.7073170731707317,
+            "pred": 41,
+            "recall": 0.48333333333333334,
+            "unmatched_when_field_labeled": 12,
+            "wrong_or_unlabeled": 12
+          },
+          "qty": {
+            "correct": 19,
+            "f1": 0.4634146341463415,
+            "gold": 54,
+            "missed": 35,
+            "output_without_any_field_label": 2,
+            "precision": 0.6785714285714286,
+            "pred": 28,
+            "recall": 0.35185185185185186,
+            "unmatched_when_field_labeled": 7,
+            "wrong_or_unlabeled": 9
+          },
+          "unit": {
+            "correct": 3,
+            "f1": 0.2857142857142857,
+            "gold": 17,
+            "missed": 14,
+            "output_without_any_field_label": 0,
+            "precision": 0.75,
+            "pred": 4,
+            "recall": 0.17647058823529413,
+            "unmatched_when_field_labeled": 1,
+            "wrong_or_unlabeled": 1
+          }
+        },
+        "macro_f1": 0.42906087211508603,
+        "record": {
+          "accepted_records": 22,
+          "error_upper95": 0.9976712024849683,
+          "exact_record": 1,
+          "n": 24,
+          "wrong_record": 21
+        },
+        "tuple_metrics": {
+          "correct_pairs": 17,
+          "correct_tuples": 10,
+          "full_tuple_f1": 0.17699115044247787,
+          "gold_pairs": 59,
+          "gold_tuples": 60,
+          "pair_f1": 0.34,
+          "pred_pairs": 41,
+          "pred_tuples": 53
+        }
+      },
+      "sparse": {
+        "fields": {
+          "name": {
+            "correct": 19,
+            "f1": 0.37254901960784315,
+            "gold": 59,
+            "missed": 40,
+            "output_without_any_field_label": 1,
+            "precision": 0.4418604651162791,
+            "pred": 43,
+            "recall": 0.3220338983050847,
+            "unmatched_when_field_labeled": 23,
+            "wrong_or_unlabeled": 24
+          },
+          "price": {
+            "correct": 25,
+            "f1": 0.5263157894736842,
+            "gold": 60,
+            "missed": 35,
+            "output_without_any_field_label": 0,
+            "precision": 0.7142857142857143,
+            "pred": 35,
+            "recall": 0.4166666666666667,
+            "unmatched_when_field_labeled": 10,
+            "wrong_or_unlabeled": 10
+          },
+          "qty": {
+            "correct": 16,
+            "f1": 0.4266666666666667,
+            "gold": 54,
+            "missed": 38,
+            "output_without_any_field_label": 1,
+            "precision": 0.7619047619047619,
+            "pred": 21,
+            "recall": 0.2962962962962963,
+            "unmatched_when_field_labeled": 4,
+            "wrong_or_unlabeled": 5
+          },
+          "unit": {
+            "correct": 3,
+            "f1": 0.3,
+            "gold": 17,
+            "missed": 14,
+            "output_without_any_field_label": 0,
+            "precision": 1.0,
+            "pred": 3,
+            "recall": 0.17647058823529413,
+            "unmatched_when_field_labeled": 0,
+            "wrong_or_unlabeled": 0
+          }
+        },
+        "macro_f1": 0.40638286893704856,
+        "record": {
+          "accepted_records": 17,
+          "error_upper95": 0.9969872947209941,
+          "exact_record": 1,
+          "n": 24,
+          "wrong_record": 16
+        },
+        "tuple_metrics": {
+          "correct_pairs": 15,
+          "correct_tuples": 8,
+          "full_tuple_f1": 0.1553398058252427,
+          "gold_pairs": 59,
+          "gold_tuples": 60,
+          "pair_f1": 0.3191489361702128,
+          "pred_pairs": 35,
+          "pred_tuples": 43
+        }
+      }
+    }
+  },
+  "reach": {
+    "block+sparse": {
+      "name": {
+        "gold": 100,
+        "reachable": 47
+      },
+      "price": {
+        "gold": 102,
+        "reachable": 59
+      },
+      "qty": {
+        "gold": 81,
+        "reachable": 64
+      },
+      "unit": {
+        "gold": 18,
+        "reachable": 11
+      }
+    },
+    "block+sparse+contrast": {
+      "name": {
+        "gold": 100,
+        "reachable": 56
+      },
+      "price": {
+        "gold": 102,
+        "reachable": 65
+      },
+      "qty": {
+        "gold": 81,
+        "reachable": 66
+      },
+      "unit": {
+        "gold": 18,
+        "reachable": 14
+      }
+    },
+    "block+sparse+contrast+reread": {
+      "name": {
+        "gold": 100,
+        "reachable": 56
+      },
+      "price": {
+        "gold": 102,
+        "reachable": 66
+      },
+      "qty": {
+        "gold": 81,
+        "reachable": 67
+      },
+      "unit": {
+        "gold": 18,
+        "reachable": 14
+      }
+    }
+  },
+  "record_gate": {
+    "0.0": {
+      "accepted_records": 36,
+      "error_upper95": 0.9611450506193311,
+      "exact_record": 4,
+      "n": 40,
+      "wrong_record": 32
+    },
+    "0.4": {
+      "accepted_records": 34,
+      "error_upper95": 0.9588004705521037,
+      "exact_record": 4,
+      "n": 40,
+      "wrong_record": 30
+    },
+    "0.6": {
+      "accepted_records": 23,
+      "error_upper95": 0.9977723416875942,
+      "exact_record": 1,
+      "n": 40,
+      "wrong_record": 22
+    },
+    "0.8": {
+      "accepted_records": 16,
+      "error_upper95": 0.9967993022898115,
+      "exact_record": 1,
+      "n": 40,
+      "wrong_record": 15
+    },
+    "0.95": {
+      "accepted_records": 1,
+      "error_upper95": 0.95,
+      "exact_record": 1,
+      "n": 40,
+      "wrong_record": 0
+    }
+  },
+  "seal": {
+    "counts": {
+      "dev": 24,
+      "test": 40
+    },
+    "labels": {
+      "dev": "a36a3ca9cf3368c24b88c626b995d3feda95e8faaeffd85bdc88dba6805adce8",
+      "test": "9f2422546825f27d6dfdb72518e9522a6559cad12eceed9f10dcd121e85eb2b2"
+    },
+    "previous": {
+      "dev": "30cffc8b88b6daea8dd858aa6a11864b468cd950994738a764f2c837fa63d28a",
+      "test": "9c443f6fe964ed4c4a6b97e0aa8479abfa6532c18ae43adf74fa6ac68a5cb4cd",
+      "train": "5fb08d4d970ab914ba478131757040a26d13154b2401ec4d4ef4be73bc51c81f"
+    },
+    "remaining_after": 132,
+    "remaining_before": 196,
+    "seed": "receipt-m9-acquisition-v1",
+    "selection": {
+      "dev": "cd26b329e7f2a59d7bbe5788986b753d9fc1e8089ed957358c7a2aec359e4d80",
+      "test": "58eb8986f104711c5e81edd19f908c66cc7f21ff00c312797177ab7a8aff0398"
+    },
+    "source_sha": {
+      "train-00002-of-00004-688fe1305a55e5cc.parquet": "591e2db8fe8b1d364b054f46e8c375b7f00e72578914ba46a573b6858162cab2",
+      "train-00003-of-00004-2d0cd200555ed7fd.parquet": "1ffd9de8d6fbcee7630fd4cdfedff05b9b7fabc0fae4fc17557c5fe7cf178748"
+    }
+  },
+  "test": {
+    "block": {
+      "fields": {
+        "name": {
+          "correct": 21,
+          "f1": 0.22826086956521738,
+          "gold": 100,
+          "missed": 79,
+          "output_without_any_field_label": 1,
+          "precision": 0.25,
+          "pred": 84,
+          "recall": 0.21,
+          "unmatched_when_field_labeled": 62,
+          "wrong_or_unlabeled": 63
+        },
+        "price": {
+          "correct": 28,
+          "f1": 0.36129032258064514,
+          "gold": 102,
+          "missed": 74,
+          "output_without_any_field_label": 0,
+          "precision": 0.5283018867924528,
+          "pred": 53,
+          "recall": 0.27450980392156865,
+          "unmatched_when_field_labeled": 25,
+          "wrong_or_unlabeled": 25
+        },
+        "qty": {
+          "correct": 40,
+          "f1": 0.5673758865248227,
+          "gold": 81,
+          "missed": 41,
+          "output_without_any_field_label": 0,
+          "precision": 0.6666666666666666,
+          "pred": 60,
+          "recall": 0.49382716049382713,
+          "unmatched_when_field_labeled": 20,
+          "wrong_or_unlabeled": 20
+        },
+        "unit": {
+          "correct": 4,
+          "f1": 0.3076923076923077,
+          "gold": 18,
+          "missed": 14,
+          "output_without_any_field_label": 3,
+          "precision": 0.5,
+          "pred": 8,
+          "recall": 0.2222222222222222,
+          "unmatched_when_field_labeled": 1,
+          "wrong_or_unlabeled": 4
+        }
+      },
+      "macro_f1": 0.36615484659074826,
+      "record": {
+        "accepted_records": 32,
+        "error_upper95": 0.998398368533228,
+        "exact_record": 1,
+        "n": 40,
+        "wrong_record": 31
+      },
+      "tuple_metrics": {
+        "correct_pairs": 13,
+        "correct_tuples": 10,
+        "full_tuple_f1": 0.10752688172043011,
+        "gold_pairs": 100,
+        "gold_tuples": 102,
+        "pair_f1": 0.16993464052287582,
+        "pred_pairs": 53,
+        "pred_tuples": 84
+      }
+    },
+    "contrast": {
+      "fields": {
+        "name": {
+          "correct": 27,
+          "f1": 0.32335329341317365,
+          "gold": 100,
+          "missed": 73,
+          "output_without_any_field_label": 1,
+          "precision": 0.40298507462686567,
+          "pred": 67,
+          "recall": 0.27,
+          "unmatched_when_field_labeled": 39,
+          "wrong_or_unlabeled": 40
+        },
+        "price": {
+          "correct": 29,
+          "f1": 0.3972602739726027,
+          "gold": 102,
+          "missed": 73,
+          "output_without_any_field_label": 0,
+          "precision": 0.6590909090909091,
+          "pred": 44,
+          "recall": 0.28431372549019607,
+          "unmatched_when_field_labeled": 15,
+          "wrong_or_unlabeled": 15
+        },
+        "qty": {
+          "correct": 32,
+          "f1": 0.5079365079365079,
+          "gold": 81,
+          "missed": 49,
+          "output_without_any_field_label": 0,
+          "precision": 0.7111111111111111,
+          "pred": 45,
+          "recall": 0.3950617283950617,
+          "unmatched_when_field_labeled": 13,
+          "wrong_or_unlabeled": 13
+        },
+        "unit": {
+          "correct": 4,
+          "f1": 0.2962962962962963,
+          "gold": 18,
+          "missed": 14,
+          "output_without_any_field_label": 4,
+          "precision": 0.4444444444444444,
+          "pred": 9,
+          "recall": 0.2222222222222222,
+          "unmatched_when_field_labeled": 1,
+          "wrong_or_unlabeled": 5
+        }
+      },
+      "macro_f1": 0.3812115929046452,
+      "record": {
+        "accepted_records": 31,
+        "error_upper95": 0.9730998803088509,
+        "exact_record": 3,
+        "n": 40,
+        "wrong_record": 28
+      },
+      "tuple_metrics": {
+        "correct_pairs": 18,
+        "correct_tuples": 13,
+        "full_tuple_f1": 0.15384615384615385,
+        "gold_pairs": 100,
+        "gold_tuples": 102,
+        "pair_f1": 0.25,
+        "pred_pairs": 44,
+        "pred_tuples": 67
+      }
+    },
+    "contrast:0": {
+      "fields": {
+        "name": {
+          "correct": 33,
+          "f1": 0.3384615384615385,
+          "gold": 100,
+          "missed": 67,
+          "output_without_any_field_label": 1,
+          "precision": 0.3473684210526316,
+          "pred": 95,
+          "recall": 0.33,
+          "unmatched_when_field_labeled": 61,
+          "wrong_or_unlabeled": 62
+        },
+        "price": {
+          "correct": 34,
+          "f1": 0.425,
+          "gold": 102,
+          "missed": 68,
+          "output_without_any_field_label": 0,
+          "precision": 0.5862068965517241,
+          "pred": 58,
+          "recall": 0.3333333333333333,
+          "unmatched_when_field_labeled": 24,
+          "wrong_or_unlabeled": 24
+        },
+        "qty": {
+          "correct": 38,
+          "f1": 0.5314685314685315,
+          "gold": 81,
+          "missed": 43,
+          "output_without_any_field_label": 0,
+          "precision": 0.6129032258064516,
+          "pred": 62,
+          "recall": 0.4691358024691358,
+          "unmatched_when_field_labeled": 24,
+          "wrong_or_unlabeled": 24
+        },
+        "unit": {
+          "correct": 7,
+          "f1": 0.4117647058823529,
+          "gold": 18,
+          "missed": 11,
+          "output_without_any_field_label": 4,
+          "precision": 0.4375,
+          "pred": 16,
+          "recall": 0.3888888888888889,
+          "unmatched_when_field_labeled": 5,
+          "wrong_or_unlabeled": 9
+        }
+      },
+      "macro_f1": 0.4266736939531057,
+      "record": {
+        "accepted_records": 36,
+        "error_upper95": 0.9611450506193311,
+        "exact_record": 4,
+        "n": 40,
+        "wrong_record": 32
+      },
+      "tuple_metrics": {
+        "correct_pairs": 21,
+        "correct_tuples": 14,
+        "full_tuple_f1": 0.14213197969543148,
+        "gold_pairs": 100,
+        "gold_tuples": 102,
+        "pair_f1": 0.26582278481012656,
+        "pred_pairs": 58,
+        "pred_tuples": 95
+      }
+    },
+    "contrast:0.05": {
+      "fields": {
+        "name": {
+          "correct": 33,
+          "f1": 0.3384615384615385,
+          "gold": 100,
+          "missed": 67,
+          "output_without_any_field_label": 1,
+          "precision": 0.3473684210526316,
+          "pred": 95,
+          "recall": 0.33,
+          "unmatched_when_field_labeled": 61,
+          "wrong_or_unlabeled": 62
+        },
+        "price": {
+          "correct": 33,
+          "f1": 0.40993788819875776,
+          "gold": 102,
+          "missed": 69,
+          "output_without_any_field_label": 0,
+          "precision": 0.559322033898305,
+          "pred": 59,
+          "recall": 0.3235294117647059,
+          "unmatched_when_field_labeled": 26,
+          "wrong_or_unlabeled": 26
+        },
+        "qty": {
+          "correct": 37,
+          "f1": 0.5211267605633803,
+          "gold": 81,
+          "missed": 44,
+          "output_without_any_field_label": 0,
+          "precision": 0.6065573770491803,
+          "pred": 61,
+          "recall": 0.4567901234567901,
+          "unmatched_when_field_labeled": 24,
+          "wrong_or_unlabeled": 24
+        },
+        "unit": {
+          "correct": 6,
+          "f1": 0.36363636363636365,
+          "gold": 18,
+          "missed": 12,
+          "output_without_any_field_label": 4,
+          "precision": 0.4,
+          "pred": 15,
+          "recall": 0.3333333333333333,
+          "unmatched_when_field_labeled": 5,
+          "wrong_or_unlabeled": 9
+        }
+      },
+      "macro_f1": 0.40829063771501006,
+      "record": {
+        "accepted_records": 36,
+        "error_upper95": 0.9769006957513319,
+        "exact_record": 3,
+        "n": 40,
+        "wrong_record": 33
+      },
+      "tuple_metrics": {
+        "correct_pairs": 20,
+        "correct_tuples": 13,
+        "full_tuple_f1": 0.1319796954314721,
+        "gold_pairs": 100,
+        "gold_tuples": 102,
+        "pair_f1": 0.25157232704402516,
+        "pred_pairs": 59,
+        "pred_tuples": 95
+      }
+    },
+    "contrast:0.1": {
+      "fields": {
+        "name": {
+          "correct": 30,
+          "f1": 0.30612244897959184,
+          "gold": 100,
+          "missed": 70,
+          "output_without_any_field_label": 1,
+          "precision": 0.3125,
+          "pred": 96,
+          "recall": 0.3,
+          "unmatched_when_field_labeled": 65,
+          "wrong_or_unlabeled": 66
+        },
+        "price": {
+          "correct": 31,
+          "f1": 0.38271604938271603,
+          "gold": 102,
+          "missed": 71,
+          "output_without_any_field_label": 0,
+          "precision": 0.5166666666666667,
+          "pred": 60,
+          "recall": 0.30392156862745096,
+          "unmatched_when_field_labeled": 29,
+          "wrong_or_unlabeled": 29
+        },
+        "qty": {
+          "correct": 37,
+          "f1": 0.5211267605633803,
+          "gold": 81,
+          "missed": 44,
+          "output_without_any_field_label": 0,
+          "precision": 0.6065573770491803,
+          "pred": 61,
+          "recall": 0.4567901234567901,
+          "unmatched_when_field_labeled": 24,
+          "wrong_or_unlabeled": 24
+        },
+        "unit": {
+          "correct": 6,
+          "f1": 0.36363636363636365,
+          "gold": 18,
+          "missed": 12,
+          "output_without_any_field_label": 4,
+          "precision": 0.4,
+          "pred": 15,
+          "recall": 0.3333333333333333,
+          "unmatched_when_field_labeled": 5,
+          "wrong_or_unlabeled": 9
+        }
+      },
+      "macro_f1": 0.39340040564051293,
+      "record": {
+        "accepted_records": 36,
+        "error_upper95": 0.9900386521251632,
+        "exact_record": 2,
+        "n": 40,
+        "wrong_record": 34
+      },
+      "tuple_metrics": {
+        "correct_pairs": 18,
+        "correct_tuples": 11,
+        "full_tuple_f1": 0.1111111111111111,
+        "gold_pairs": 100,
+        "gold_tuples": 102,
+        "pair_f1": 0.225,
+        "pred_pairs": 60,
+        "pred_tuples": 96
+      }
+    },
+    "contrast:0.2": {
+      "fields": {
+        "name": {
+          "correct": 29,
+          "f1": 0.29743589743589743,
+          "gold": 100,
+          "missed": 71,
+          "output_without_any_field_label": 1,
+          "precision": 0.30526315789473685,
+          "pred": 95,
+          "recall": 0.29,
+          "unmatched_when_field_labeled": 65,
+          "wrong_or_unlabeled": 66
+        },
+        "price": {
+          "correct": 31,
+          "f1": 0.38271604938271603,
+          "gold": 102,
+          "missed": 71,
+          "output_without_any_field_label": 0,
+          "precision": 0.5166666666666667,
+          "pred": 60,
+          "recall": 0.30392156862745096,
+          "unmatched_when_field_labeled": 29,
+          "wrong_or_unlabeled": 29
+        },
+        "qty": {
+          "correct": 37,
+          "f1": 0.524822695035461,
+          "gold": 81,
+          "missed": 44,
+          "output_without_any_field_label": 0,
+          "precision": 0.6166666666666667,
+          "pred": 60,
+          "recall": 0.4567901234567901,
+          "unmatched_when_field_labeled": 23,
+          "wrong_or_unlabeled": 23
+        },
+        "unit": {
+          "correct": 6,
+          "f1": 0.36363636363636365,
+          "gold": 18,
+          "missed": 12,
+          "output_without_any_field_label": 4,
+          "precision": 0.4,
+          "pred": 15,
+          "recall": 0.3333333333333333,
+          "unmatched_when_field_labeled": 5,
+          "wrong_or_unlabeled": 9
+        }
+      },
+      "macro_f1": 0.3921527513726095,
+      "record": {
+        "accepted_records": 36,
+        "error_upper95": 0.9900386521251632,
+        "exact_record": 2,
+        "n": 40,
+        "wrong_record": 34
+      },
+      "tuple_metrics": {
+        "correct_pairs": 18,
+        "correct_tuples": 11,
+        "full_tuple_f1": 0.1116751269035533,
+        "gold_pairs": 100,
+        "gold_tuples": 102,
+        "pair_f1": 0.225,
+        "pred_pairs": 60,
+        "pred_tuples": 95
+      }
+    },
+    "reread": {
+      "fields": {
+        "name": {
+          "correct": 18,
+          "f1": 0.21428571428571427,
+          "gold": 100,
+          "missed": 82,
+          "output_without_any_field_label": 1,
+          "precision": 0.2647058823529412,
+          "pred": 68,
+          "recall": 0.18,
+          "unmatched_when_field_labeled": 49,
+          "wrong_or_unlabeled": 50
+        },
+        "price": {
+          "correct": 31,
+          "f1": 0.40789473684210525,
+          "gold": 102,
+          "missed": 71,
+          "output_without_any_field_label": 0,
+          "precision": 0.62,
+          "pred": 50,
+          "recall": 0.30392156862745096,
+          "unmatched_when_field_labeled": 19,
+          "wrong_or_unlabeled": 19
+        },
+        "qty": {
+          "correct": 33,
+          "f1": 0.5116279069767442,
+          "gold": 81,
+          "missed": 48,
+          "output_without_any_field_label": 0,
+          "precision": 0.6875,
+          "pred": 48,
+          "recall": 0.4074074074074074,
+          "unmatched_when_field_labeled": 15,
+          "wrong_or_unlabeled": 15
+        },
+        "unit": {
+          "correct": 8,
+          "f1": 0.5,
+          "gold": 18,
+          "missed": 10,
+          "output_without_any_field_label": 5,
+          "precision": 0.5714285714285714,
+          "pred": 14,
+          "recall": 0.4444444444444444,
+          "unmatched_when_field_labeled": 1,
+          "wrong_or_unlabeled": 6
+        }
+      },
+      "macro_f1": 0.408452089526141,
+      "record": {
+        "accepted_records": 32,
+        "error_upper95": 0.9887805056361199,
+        "exact_record": 2,
+        "n": 40,
+        "wrong_record": 30
+      },
+      "tuple_metrics": {
+        "correct_pairs": 11,
+        "correct_tuples": 9,
+        "full_tuple_f1": 0.10588235294117647,
+        "gold_pairs": 100,
+        "gold_tuples": 102,
+        "pair_f1": 0.14666666666666667,
+        "pred_pairs": 50,
+        "pred_tuples": 68
+      }
+    },
+    "reread:0": {
+      "fields": {
+        "name": {
+          "correct": 26,
+          "f1": 0.2708333333333333,
+          "gold": 100,
+          "missed": 74,
+          "output_without_any_field_label": 1,
+          "precision": 0.2826086956521739,
+          "pred": 92,
+          "recall": 0.26,
+          "unmatched_when_field_labeled": 65,
+          "wrong_or_unlabeled": 66
+        },
+        "price": {
+          "correct": 34,
+          "f1": 0.422360248447205,
+          "gold": 102,
+          "missed": 68,
+          "output_without_any_field_label": 0,
+          "precision": 0.576271186440678,
+          "pred": 59,
+          "recall": 0.3333333333333333,
+          "unmatched_when_field_labeled": 25,
+          "wrong_or_unlabeled": 25
+        },
+        "qty": {
+          "correct": 40,
+          "f1": 0.547945205479452,
+          "gold": 81,
+          "missed": 41,
+          "output_without_any_field_label": 0,
+          "precision": 0.6153846153846154,
+          "pred": 65,
+          "recall": 0.49382716049382713,
+          "unmatched_when_field_labeled": 25,
+          "wrong_or_unlabeled": 25
+        },
+        "unit": {
+          "correct": 8,
+          "f1": 0.48484848484848486,
+          "gold": 18,
+          "missed": 10,
+          "output_without_any_field_label": 4,
+          "precision": 0.5333333333333333,
+          "pred": 15,
+          "recall": 0.4444444444444444,
+          "unmatched_when_field_labeled": 3,
+          "wrong_or_unlabeled": 7
+        }
+      },
+      "macro_f1": 0.4314968180271188,
+      "record": {
+        "accepted_records": 36,
+        "error_upper95": 0.9769006957513319,
+        "exact_record": 3,
+        "n": 40,
+        "wrong_record": 33
+      },
+      "tuple_metrics": {
+        "correct_pairs": 15,
+        "correct_tuples": 10,
+        "full_tuple_f1": 0.10309278350515463,
+        "gold_pairs": 100,
+        "gold_tuples": 102,
+        "pair_f1": 0.18867924528301888,
+        "pred_pairs": 59,
+        "pred_tuples": 92
+      }
+    },
+    "reread:0.05": {
+      "fields": {
+        "name": {
+          "correct": 30,
+          "f1": 0.30927835051546393,
+          "gold": 100,
+          "missed": 70,
+          "output_without_any_field_label": 1,
+          "precision": 0.3191489361702128,
+          "pred": 94,
+          "recall": 0.3,
+          "unmatched_when_field_labeled": 63,
+          "wrong_or_unlabeled": 64
+        },
+        "price": {
+          "correct": 34,
+          "f1": 0.4171779141104294,
+          "gold": 102,
+          "missed": 68,
+          "output_without_any_field_label": 0,
+          "precision": 0.5573770491803278,
+          "pred": 61,
+          "recall": 0.3333333333333333,
+          "unmatched_when_field_labeled": 27,
+          "wrong_or_unlabeled": 27
+        },
+        "qty": {
+          "correct": 38,
+          "f1": 0.5314685314685315,
+          "gold": 81,
+          "missed": 43,
+          "output_without_any_field_label": 0,
+          "precision": 0.6129032258064516,
+          "pred": 62,
+          "recall": 0.4691358024691358,
+          "unmatched_when_field_labeled": 24,
+          "wrong_or_unlabeled": 24
+        },
+        "unit": {
+          "correct": 6,
+          "f1": 0.36363636363636365,
+          "gold": 18,
+          "missed": 12,
+          "output_without_any_field_label": 4,
+          "precision": 0.4,
+          "pred": 15,
+          "recall": 0.3333333333333333,
+          "unmatched_when_field_labeled": 5,
+          "wrong_or_unlabeled": 9
+        }
+      },
+      "macro_f1": 0.40539028993269716,
+      "record": {
+        "accepted_records": 36,
+        "error_upper95": 0.9900386521251632,
+        "exact_record": 2,
+        "n": 40,
+        "wrong_record": 34
+      },
+      "tuple_metrics": {
+        "correct_pairs": 17,
+        "correct_tuples": 10,
+        "full_tuple_f1": 0.10204081632653061,
+        "gold_pairs": 100,
+        "gold_tuples": 102,
+        "pair_f1": 0.2111801242236025,
+        "pred_pairs": 61,
+        "pred_tuples": 94
+      }
+    },
+    "reread:0.1": {
+      "fields": {
+        "name": {
+          "correct": 29,
+          "f1": 0.29743589743589743,
+          "gold": 100,
+          "missed": 71,
+          "output_without_any_field_label": 1,
+          "precision": 0.30526315789473685,
+          "pred": 95,
+          "recall": 0.29,
+          "unmatched_when_field_labeled": 65,
+          "wrong_or_unlabeled": 66
+        },
+        "price": {
+          "correct": 32,
+          "f1": 0.3950617283950617,
+          "gold": 102,
+          "missed": 70,
+          "output_without_any_field_label": 0,
+          "precision": 0.5333333333333333,
+          "pred": 60,
+          "recall": 0.3137254901960784,
+          "unmatched_when_field_labeled": 28,
+          "wrong_or_unlabeled": 28
+        },
+        "qty": {
+          "correct": 38,
+          "f1": 0.5314685314685315,
+          "gold": 81,
+          "missed": 43,
+          "output_without_any_field_label": 0,
+          "precision": 0.6129032258064516,
+          "pred": 62,
+          "recall": 0.4691358024691358,
+          "unmatched_when_field_labeled": 24,
+          "wrong_or_unlabeled": 24
+        },
+        "unit": {
+          "correct": 6,
+          "f1": 0.36363636363636365,
+          "gold": 18,
+          "missed": 12,
+          "output_without_any_field_label": 4,
+          "precision": 0.4,
+          "pred": 15,
+          "recall": 0.3333333333333333,
+          "unmatched_when_field_labeled": 5,
+          "wrong_or_unlabeled": 9
+        }
+      },
+      "macro_f1": 0.3969006302339636,
+      "record": {
+        "accepted_records": 36,
+        "error_upper95": 0.9900386521251632,
+        "exact_record": 2,
+        "n": 40,
+        "wrong_record": 34
+      },
+      "tuple_metrics": {
+        "correct_pairs": 18,
+        "correct_tuples": 11,
+        "full_tuple_f1": 0.1116751269035533,
+        "gold_pairs": 100,
+        "gold_tuples": 102,
+        "pair_f1": 0.225,
+        "pred_pairs": 60,
+        "pred_tuples": 95
+      }
+    },
+    "reread:0.2": {
+      "fields": {
+        "name": {
+          "correct": 28,
+          "f1": 0.28865979381443296,
+          "gold": 100,
+          "missed": 72,
+          "output_without_any_field_label": 1,
+          "precision": 0.2978723404255319,
+          "pred": 94,
+          "recall": 0.28,
+          "unmatched_when_field_labeled": 65,
+          "wrong_or_unlabeled": 66
+        },
+        "price": {
+          "correct": 32,
+          "f1": 0.3950617283950617,
+          "gold": 102,
+          "missed": 70,
+          "output_without_any_field_label": 0,
+          "precision": 0.5333333333333333,
+          "pred": 60,
+          "recall": 0.3137254901960784,
+          "unmatched_when_field_labeled": 28,
+          "wrong_or_unlabeled": 28
+        },
+        "qty": {
+          "correct": 38,
+          "f1": 0.5352112676056338,
+          "gold": 81,
+          "missed": 43,
+          "output_without_any_field_label": 0,
+          "precision": 0.6229508196721312,
+          "pred": 61,
+          "recall": 0.4691358024691358,
+          "unmatched_when_field_labeled": 23,
+          "wrong_or_unlabeled": 23
+        },
+        "unit": {
+          "correct": 6,
+          "f1": 0.36363636363636365,
+          "gold": 18,
+          "missed": 12,
+          "output_without_any_field_label": 4,
+          "precision": 0.4,
+          "pred": 15,
+          "recall": 0.3333333333333333,
+          "unmatched_when_field_labeled": 5,
+          "wrong_or_unlabeled": 9
+        }
+      },
+      "macro_f1": 0.395642288362873,
+      "record": {
+        "accepted_records": 36,
+        "error_upper95": 0.9900386521251632,
+        "exact_record": 2,
+        "n": 40,
+        "wrong_record": 34
+      },
+      "tuple_metrics": {
+        "correct_pairs": 18,
+        "correct_tuples": 11,
+        "full_tuple_f1": 0.11224489795918367,
+        "gold_pairs": 100,
+        "gold_tuples": 102,
+        "pair_f1": 0.225,
+        "pred_pairs": 60,
+        "pred_tuples": 94
+      }
+    },
+    "sparse": {
+      "fields": {
+        "name": {
+          "correct": 27,
+          "f1": 0.3050847457627119,
+          "gold": 100,
+          "missed": 73,
+          "output_without_any_field_label": 1,
+          "precision": 0.35064935064935066,
+          "pred": 77,
+          "recall": 0.27,
+          "unmatched_when_field_labeled": 49,
+          "wrong_or_unlabeled": 50
+        },
+        "price": {
+          "correct": 26,
+          "f1": 0.3443708609271523,
+          "gold": 102,
+          "missed": 76,
+          "output_without_any_field_label": 0,
+          "precision": 0.5306122448979592,
+          "pred": 49,
+          "recall": 0.2549019607843137,
+          "unmatched_when_field_labeled": 23,
+          "wrong_or_unlabeled": 23
+        },
+        "qty": {
+          "correct": 33,
+          "f1": 0.5116279069767442,
+          "gold": 81,
+          "missed": 48,
+          "output_without_any_field_label": 0,
+          "precision": 0.6875,
+          "pred": 48,
+          "recall": 0.4074074074074074,
+          "unmatched_when_field_labeled": 15,
+          "wrong_or_unlabeled": 15
+        },
+        "unit": {
+          "correct": 4,
+          "f1": 0.27586206896551724,
+          "gold": 18,
+          "missed": 14,
+          "output_without_any_field_label": 2,
+          "precision": 0.36363636363636365,
+          "pred": 11,
+          "recall": 0.2222222222222222,
+          "unmatched_when_field_labeled": 5,
+          "wrong_or_unlabeled": 7
+        }
+      },
+      "macro_f1": 0.35923639565803145,
+      "record": {
+        "accepted_records": 32,
+        "error_upper95": 0.9739569539514824,
+        "exact_record": 3,
+        "n": 40,
+        "wrong_record": 29
+      },
+      "tuple_metrics": {
+        "correct_pairs": 16,
+        "correct_tuples": 9,
+        "full_tuple_f1": 0.1005586592178771,
+        "gold_pairs": 100,
+        "gold_tuples": 102,
+        "pair_f1": 0.21476510067114093,
+        "pred_pairs": 49,
+        "pred_tuples": 77
+      }
+    }
+  }
+}
