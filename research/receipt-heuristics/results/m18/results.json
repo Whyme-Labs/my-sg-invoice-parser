@@ -1,0 +1,216 @@
+{
+  "receiptbench": {
+    "metrics": {
+      "anchor_total": {
+        "accepted": 30,
+        "combined_reach": 14,
+        "correct": 7,
+        "f1": 0.22950819672131148,
+        "n": 31,
+        "reach": 4,
+        "wrong": 23
+      },
+      "base_seller": {
+        "accepted": 28,
+        "combined_reach": 10,
+        "correct": 3,
+        "f1": 0.1016949152542373,
+        "n": 31,
+        "reach": 10,
+        "wrong": 25
+      },
+      "base_total": {
+        "accepted": 30,
+        "combined_reach": 14,
+        "correct": 8,
+        "f1": 0.26229508196721313,
+        "n": 31,
+        "reach": 14,
+        "wrong": 22
+      },
+      "coherent_seller": {
+        "accepted": 29,
+        "combined_reach": 12,
+        "correct": 5,
+        "f1": 0.16666666666666666,
+        "n": 31,
+        "reach": 7,
+        "wrong": 24
+      }
+    },
+    "paired": {
+      "seller": {
+        "both_reach_wrong": 1,
+        "lost_candidate": 5,
+        "n": 31,
+        "new_candidate": 2,
+        "regressions": 0,
+        "rescues": 2
+      },
+      "total": {
+        "both_reach_wrong": 0,
+        "lost_candidate": 10,
+        "n": 31,
+        "new_candidate": 0,
+        "regressions": 1,
+        "rescues": 0
+      }
+    },
+    "quarantined": 9,
+    "scored": 31,
+    "seal": {
+      "exact_sroie_seller_match_rows": 158,
+      "excluded_prior": 132,
+      "new_eligible_after_prior": 1520,
+      "new_eligible_total": 1652,
+      "quarantine": {
+        "cross_receiptqa": 62,
+        "cross_sroie": 418,
+        "decode_failures": 21,
+        "direct_cross_visual_rows": 239,
+        "eligible_components": 1652,
+        "exact_pairs": 657,
+        "label_groups": 3993,
+        "near_pairs": 1731,
+        "quarantined_components": 196,
+        "quarantined_rows": 1627,
+        "visual_label_groups": 3792
+      },
+      "remaining_after": 1480,
+      "same_group_old_eligible": 1740,
+      "seed": "receiptbench-m18-2027-01-02",
+      "selection": "73f7d61bf2d04e0d9efff50f58d8cb34a96f1a831adccd7664a7d3ae2946be61",
+      "types": {
+        "bus": 6,
+        "hotel": 6,
+        "other": 8,
+        "plane": 6,
+        "ship": 4,
+        "taxi": 5,
+        "train": 5
+      }
+    }
+  },
+  "source_sha": {
+    "test": "04f8f31b45944cc6e6459a7a95c851a721fc93ffec0a5c29ece9ded734a684c2",
+    "train": "b18c16b4d8481e5e4537a1700e4616907fe4acd92d6362a7e430b0e866213887"
+  },
+  "sroie": {
+    "actual": {
+      "anchor_total": {
+        "accepted": 38,
+        "combined_reach": 34,
+        "correct": 20,
+        "f1": 0.5128205128205128,
+        "n": 40,
+        "reach": 27,
+        "wrong": 18
+      },
+      "base_seller": {
+        "accepted": 38,
+        "combined_reach": 24,
+        "correct": 5,
+        "f1": 0.1282051282051282,
+        "n": 40,
+        "reach": 24,
+        "wrong": 33
+      },
+      "base_total": {
+        "accepted": 38,
+        "combined_reach": 34,
+        "correct": 20,
+        "f1": 0.5128205128205128,
+        "n": 40,
+        "reach": 34,
+        "wrong": 18
+      },
+      "coherent_seller": {
+        "accepted": 39,
+        "combined_reach": 27,
+        "correct": 18,
+        "f1": 0.45569620253164556,
+        "n": 40,
+        "reach": 24,
+        "wrong": 21
+      }
+    },
+    "actual_paired": {
+      "seller": {
+        "both_reach_wrong": 5,
+        "lost_candidate": 3,
+        "n": 40,
+        "new_candidate": 3,
+        "regressions": 0,
+        "rescues": 13
+      },
+      "total": {
+        "both_reach_wrong": 5,
+        "lost_candidate": 7,
+        "n": 40,
+        "new_candidate": 0,
+        "regressions": 3,
+        "rescues": 3
+      }
+    },
+    "limitations": "Same exposed SROIE test source, not independent or new held claims. Reference OCR uses proportional subboxes, no actual per-field entity box. Privacy pattern screening local only.",
+    "reference": {
+      "anchor_total": {
+        "accepted": 40,
+        "combined_reach": 40,
+        "correct": 32,
+        "f1": 0.8,
+        "n": 40,
+        "reach": 35,
+        "wrong": 8
+      },
+      "base_seller": {
+        "accepted": 39,
+        "combined_reach": 35,
+        "correct": 16,
+        "f1": 0.4050632911392405,
+        "n": 40,
+        "reach": 35,
+        "wrong": 23
+      },
+      "base_total": {
+        "accepted": 40,
+        "combined_reach": 40,
+        "correct": 29,
+        "f1": 0.725,
+        "n": 40,
+        "reach": 40,
+        "wrong": 11
+      },
+      "coherent_seller": {
+        "accepted": 40,
+        "combined_reach": 36,
+        "correct": 28,
+        "f1": 0.7,
+        "n": 40,
+        "reach": 32,
+        "wrong": 12
+      }
+    },
+    "reference_paired": {
+      "seller": {
+        "both_reach_wrong": 3,
+        "lost_candidate": 4,
+        "n": 40,
+        "new_candidate": 1,
+        "regressions": 1,
+        "rescues": 13
+      },
+      "total": {
+        "both_reach_wrong": 1,
+        "lost_candidate": 5,
+        "n": 40,
+        "new_candidate": 0,
+        "regressions": 3,
+        "rescues": 6
+      }
+    },
+    "scored": 40,
+    "seal": "497e71959559e3c01f941c33abd416cd9cc2d775843a88573af671d82cf841f2",
+    "selected": 40
+  }
+}
