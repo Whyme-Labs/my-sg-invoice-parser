@@ -1,0 +1,50 @@
+{
+  "authored_compositional": 96,
+  "authored_controls": 8,
+  "cases": 104,
+  "note": "Designed grammar coverage, not independent naturalistic evidence. Brand hypotheses and dataset defaults are deliberately not considered observed facts.",
+  "results": {
+    "naive": {
+      "all_exact": 0,
+      "cases": 104,
+      "field_errors": {
+        "Brand": 104,
+        "Number of units": 30,
+        "Pack": 27,
+        "Price": 104,
+        "T.Price": 97,
+        "Unit": 4,
+        "Weight": 3
+      },
+      "field_exact": 463,
+      "wrong_affirmative": 272
+    },
+    "role": {
+      "all_exact": 96,
+      "cases": 104,
+      "field_errors": {
+        "Brand": 8
+      },
+      "field_exact": 824,
+      "wrong_affirmative": 8
+    },
+    "role_default": {
+      "all_exact": 96,
+      "cases": 104,
+      "field_errors": {
+        "Brand": 8,
+        "Number of units": 5,
+        "Pack": 7
+      },
+      "field_exact": 812,
+      "wrong_affirmative": 20
+    },
+    "strict": {
+      "all_exact": 104,
+      "cases": 104,
+      "field_errors": {},
+      "field_exact": 832,
+      "wrong_affirmative": 0
+    }
+  }
+}
