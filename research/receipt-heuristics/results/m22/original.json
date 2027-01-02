@@ -1,0 +1,71 @@
+{
+  "audit": {
+    "privacy_exclude": 1,
+    "same_blob": 0,
+    "scored": 18,
+    "selected": 19
+  },
+  "geometry": {
+    "changed": 7,
+    "contrast": 4,
+    "deskew": 3,
+    "perspective": 1
+  },
+  "limitation": "Retrospective same M22 documents, same source label and no field box transfer. Original and field bytes differ; not verified geometric correspondence, no fresh held claim or production change.",
+  "metrics": {
+    "field_base": {
+      "company": {
+        "accepted": 15,
+        "correct": 1,
+        "f1": 0.06060606060606061,
+        "n": 18,
+        "reach": 3,
+        "wrong": 14
+      },
+      "total_amount": {
+        "accepted": 12,
+        "correct": 6,
+        "f1": 0.4,
+        "n": 18,
+        "reach": 8,
+        "wrong": 6
+      }
+    },
+    "original_base": {
+      "company": {
+        "accepted": 17,
+        "correct": 1,
+        "f1": 0.05714285714285714,
+        "n": 18,
+        "reach": 1,
+        "wrong": 16
+      },
+      "total_amount": {
+        "accepted": 9,
+        "correct": 2,
+        "f1": 0.14814814814814814,
+        "n": 18,
+        "reach": 3,
+        "wrong": 7
+      }
+    },
+    "original_rectified": {
+      "company": {
+        "accepted": 17,
+        "correct": 1,
+        "f1": 0.05714285714285714,
+        "n": 18,
+        "reach": 1,
+        "wrong": 16
+      },
+      "total_amount": {
+        "accepted": 8,
+        "correct": 2,
+        "f1": 0.15384615384615385,
+        "n": 18,
+        "reach": 3,
+        "wrong": 6
+      }
+    }
+  }
+}
