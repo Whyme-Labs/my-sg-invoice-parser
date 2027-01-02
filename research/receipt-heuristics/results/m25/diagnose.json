@@ -1,0 +1,79 @@
+{
+  "field_error_counts": {
+    "Brand": {
+      "always_null_correct": 264,
+      "both_correct": 680,
+      "both_wrong": 587,
+      "n": 1291,
+      "naive_only_correct": 0,
+      "role_only_correct": 24
+    },
+    "Number of units": {
+      "always_null_correct": 2,
+      "both_correct": 37,
+      "both_wrong": 1065,
+      "defaults": 1229,
+      "defaults_correct": 1131,
+      "n": 1291,
+      "naive_only_correct": 171,
+      "role_only_correct": 18
+    },
+    "Pack": {
+      "always_null_correct": 51,
+      "both_correct": 143,
+      "both_wrong": 1144,
+      "defaults": 1135,
+      "defaults_correct": 570,
+      "n": 1291,
+      "naive_only_correct": 0,
+      "role_only_correct": 4
+    },
+    "Price": {
+      "always_null_correct": 1208,
+      "both_correct": 317,
+      "both_wrong": 37,
+      "n": 1291,
+      "naive_only_correct": 46,
+      "role_only_correct": 891
+    },
+    "Size of units": {
+      "always_null_correct": 1280,
+      "both_correct": 1264,
+      "both_wrong": 27,
+      "n": 1291,
+      "naive_only_correct": 0,
+      "role_only_correct": 0
+    },
+    "T.Price": {
+      "always_null_correct": 1209,
+      "both_correct": 1209,
+      "both_wrong": 82,
+      "n": 1291,
+      "naive_only_correct": 0,
+      "role_only_correct": 0
+    },
+    "Unit": {
+      "always_null_correct": 455,
+      "both_correct": 1112,
+      "both_wrong": 117,
+      "n": 1291,
+      "naive_only_correct": 59,
+      "role_only_correct": 3
+    },
+    "Weight": {
+      "always_null_correct": 454,
+      "both_correct": 1098,
+      "both_wrong": 134,
+      "n": 1291,
+      "naive_only_correct": 56,
+      "role_only_correct": 3
+    }
+  },
+  "note": "Always-null is a missing-label accuracy baseline only, not positive F1. Paired correctness includes jointly absent fields.",
+  "rows": 1291,
+  "weight_naive_only_cause": {
+    "ambiguous_shorthand": 55,
+    "conflicting_weights": 1,
+    "naive_correct_role_wrong_present": 56
+  }
+}
