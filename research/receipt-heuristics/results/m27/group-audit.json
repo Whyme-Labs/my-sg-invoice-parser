@@ -1,0 +1,29 @@
+{
+  "cal": {
+    "UPCs": 44,
+    "brands": 38,
+    "descriptions": 29,
+    "groups": 20,
+    "largest": 12,
+    "owners": 34,
+    "rows": 44
+  },
+  "test": {
+    "UPCs": 301,
+    "brands": 200,
+    "descriptions": 124,
+    "groups": 22,
+    "largest": 257,
+    "owners": 151,
+    "rows": 301
+  },
+  "train": {
+    "UPCs": 119,
+    "brands": 100,
+    "descriptions": 100,
+    "groups": 76,
+    "largest": 7,
+    "owners": 97,
+    "rows": 119
+  }
+}
