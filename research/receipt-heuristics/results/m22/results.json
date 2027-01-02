@@ -1,0 +1,156 @@
+{
+  "audit": {
+    "components": 38,
+    "cross_fingerprint": 0,
+    "cross_label": 16,
+    "label_privacy_or_decode": 0,
+    "ocr_privacy_pattern": 8,
+    "quarantined_component_rows": 16,
+    "scored": 19
+  },
+  "calls": {
+    "base_calls": 38,
+    "base_fail": 0,
+    "base_seconds": 41.187961366005766,
+    "extra_calls": 10,
+    "extra_fail": 0,
+    "extra_seconds": 7.9782122719989275
+  },
+  "geometry": {
+    "changed": 5,
+    "contrast": 3,
+    "deskew": 2,
+    "deskew:accepted": 2,
+    "deskew:weak_angle": 17,
+    "perspective": 2,
+    "quad:accepted": 2,
+    "quad:component_area": 1,
+    "quad:contrast_low": 2,
+    "quad:edge_clipped": 12,
+    "quad:near_rectangular": 2,
+    "unchanged": 14
+  },
+  "metrics": {
+    "base": {
+      "company": {
+        "accepted": 16,
+        "changed_correct": 0,
+        "changed_n": 5,
+        "correct": 1,
+        "f1": 0.05714285714285714,
+        "n": 19,
+        "reach": 3,
+        "wrong": 15
+      },
+      "total_amount": {
+        "accepted": 13,
+        "changed_correct": 1,
+        "changed_n": 5,
+        "correct": 6,
+        "f1": 0.375,
+        "n": 19,
+        "reach": 9,
+        "wrong": 7
+      }
+    },
+    "rectified": {
+      "company": {
+        "accepted": 16,
+        "changed_correct": 0,
+        "changed_n": 5,
+        "correct": 1,
+        "f1": 0.05714285714285714,
+        "n": 19,
+        "reach": 2,
+        "wrong": 15
+      },
+      "total_amount": {
+        "accepted": 13,
+        "changed_correct": 0,
+        "changed_n": 5,
+        "correct": 5,
+        "f1": 0.3125,
+        "n": 19,
+        "reach": 8,
+        "wrong": 8
+      }
+    },
+    "union_preserve": {
+      "company": {
+        "accepted": 17,
+        "changed_correct": 0,
+        "changed_n": 5,
+        "correct": 1,
+        "f1": 0.05555555555555555,
+        "n": 19,
+        "reach": 3,
+        "wrong": 16
+      },
+      "total_amount": {
+        "accepted": 14,
+        "changed_correct": 1,
+        "changed_n": 5,
+        "correct": 6,
+        "f1": 0.36363636363636365,
+        "n": 19,
+        "reach": 9,
+        "wrong": 8
+      }
+    }
+  },
+  "paired": {
+    "company": {
+      "lost_reach": 1,
+      "new_reach": 0,
+      "regressions": 0,
+      "rescues": 0,
+      "union_rescue": 0
+    },
+    "total_amount": {
+      "lost_reach": 1,
+      "new_reach": 0,
+      "regressions": 1,
+      "rescues": 0,
+      "union_rescue": 0
+    }
+  },
+  "seal": {
+    "eligible": 95,
+    "excluded": 92,
+    "pin": "f88a3cbf8c04be5e86460b7f19c5e11fa14df305",
+    "previous": "f0ae265bce259a6cf7a520c53c22316d4b9aa4dde4f1a6852aba20b945ebd495",
+    "remaining": 47,
+    "selected": 48,
+    "selection": "99b328029e2dabf3a8eba116bb9849b1f65a26a96102e3d3260a5bc321d8c5d3"
+  },
+  "source_box_diagnostic": {
+    "base": {
+      "company": {
+        "agreement_correct": 2,
+        "any_local_correct": 3,
+        "any_local_emitted": 14,
+        "n": 19
+      },
+      "total_amount": {
+        "agreement_correct": 2,
+        "any_local_correct": 5,
+        "any_local_emitted": 5,
+        "n": 19
+      }
+    },
+    "rectified": {
+      "company": {
+        "agreement_correct": 2,
+        "any_local_correct": 2,
+        "any_local_emitted": 15,
+        "n": 19
+      },
+      "total_amount": {
+        "agreement_correct": 2,
+        "any_local_correct": 5,
+        "any_local_emitted": 5,
+        "n": 19
+      }
+    }
+  }
+}
