@@ -1,0 +1,939 @@
+{
+  "ae-110k": {
+    "all": {
+      "descriptive_bootstrap_exact": {
+        "lex_vs_shape": {
+          "delta": 0.015306122448979591,
+          "hi": 0.041681338028169,
+          "lo": -0.010698077756901285
+        },
+        "new_vs_M26": {
+          "delta": -0.12755102040816327,
+          "hi": -0.012266220487079387,
+          "lo": -0.2256872037914692
+        }
+      },
+      "families": 118,
+      "gates": {
+        "1.01": {
+          "accepted": 0,
+          "families": 0,
+          "wrong": 0,
+          "wrong_families": 0,
+          "zero_error_upper": null
+        }
+      },
+      "results": {
+        "M26": {
+          "exact": 54,
+          "f1": 0.2975206611570248,
+          "n": 196,
+          "positive": 167,
+          "precision": 0.2755102040816326,
+          "pred": 196,
+          "recall": 0.32335329341317365,
+          "tp": 54,
+          "wrong": 142
+        },
+        "M26_oracle": {
+          "exact": 195,
+          "f1": 0.996996996996997,
+          "n": 196,
+          "positive": 167,
+          "precision": 1.0,
+          "pred": 166,
+          "recall": 0.9940119760479041,
+          "tp": 166,
+          "wrong": 0
+        },
+        "M27_lex": {
+          "exact": 29,
+          "f1": 0.0,
+          "n": 196,
+          "positive": 167,
+          "precision": 0.0,
+          "pred": 0,
+          "recall": 0.0,
+          "tp": 0,
+          "wrong": 0
+        },
+        "M27_oracle": {
+          "exact": 196,
+          "f1": 1.0,
+          "n": 196,
+          "positive": 167,
+          "precision": 1.0,
+          "pred": 167,
+          "recall": 1.0,
+          "tp": 167,
+          "wrong": 0
+        },
+        "M27_shape": {
+          "exact": 26,
+          "f1": 0.022222222222222223,
+          "n": 196,
+          "positive": 167,
+          "precision": 0.15384615384615385,
+          "pred": 13,
+          "recall": 0.011976047904191617,
+          "tp": 2,
+          "wrong": 11
+        },
+        "first_word": {
+          "exact": 137,
+          "f1": 0.7548209366391184,
+          "n": 196,
+          "positive": 167,
+          "precision": 0.6989795918367347,
+          "pred": 196,
+          "recall": 0.8203592814371258,
+          "tp": 137,
+          "wrong": 59
+        },
+        "role": {
+          "exact": 139,
+          "f1": 0.7590027700831025,
+          "n": 196,
+          "positive": 167,
+          "precision": 0.7061855670103093,
+          "pred": 194,
+          "recall": 0.8203592814371258,
+          "tp": 137,
+          "wrong": 57
+        }
+      },
+      "rows": 196
+    },
+    "audit": {
+      "duplicate_rows": 0,
+      "missing_label": 328,
+      "retained": 196,
+      "strict": 196
+    },
+    "unseen_USDA_fit_brand": {
+      "descriptive_bootstrap_exact": {
+        "lex_vs_shape": {
+          "delta": 0.015306122448979591,
+          "hi": 0.041681338028169,
+          "lo": -0.010698077756901285
+        },
+        "new_vs_M26": {
+          "delta": -0.12755102040816327,
+          "hi": -0.012266220487079387,
+          "lo": -0.2256872037914692
+        }
+      },
+      "families": 118,
+      "gates": {
+        "1.01": {
+          "accepted": 0,
+          "families": 0,
+          "wrong": 0,
+          "wrong_families": 0,
+          "zero_error_upper": null
+        }
+      },
+      "results": {
+        "M26": {
+          "exact": 54,
+          "f1": 0.2975206611570248,
+          "n": 196,
+          "positive": 167,
+          "precision": 0.2755102040816326,
+          "pred": 196,
+          "recall": 0.32335329341317365,
+          "tp": 54,
+          "wrong": 142
+        },
+        "M26_oracle": {
+          "exact": 195,
+          "f1": 0.996996996996997,
+          "n": 196,
+          "positive": 167,
+          "precision": 1.0,
+          "pred": 166,
+          "recall": 0.9940119760479041,
+          "tp": 166,
+          "wrong": 0
+        },
+        "M27_lex": {
+          "exact": 29,
+          "f1": 0.0,
+          "n": 196,
+          "positive": 167,
+          "precision": 0.0,
+          "pred": 0,
+          "recall": 0.0,
+          "tp": 0,
+          "wrong": 0
+        },
+        "M27_oracle": {
+          "exact": 196,
+          "f1": 1.0,
+          "n": 196,
+          "positive": 167,
+          "precision": 1.0,
+          "pred": 167,
+          "recall": 1.0,
+          "tp": 167,
+          "wrong": 0
+        },
+        "M27_shape": {
+          "exact": 26,
+          "f1": 0.022222222222222223,
+          "n": 196,
+          "positive": 167,
+          "precision": 0.15384615384615385,
+          "pred": 13,
+          "recall": 0.011976047904191617,
+          "tp": 2,
+          "wrong": 11
+        },
+        "first_word": {
+          "exact": 137,
+          "f1": 0.7548209366391184,
+          "n": 196,
+          "positive": 167,
+          "precision": 0.6989795918367347,
+          "pred": 196,
+          "recall": 0.8203592814371258,
+          "tp": 137,
+          "wrong": 59
+        },
+        "role": {
+          "exact": 139,
+          "f1": 0.7590027700831025,
+          "n": 196,
+          "positive": 167,
+          "precision": 0.7061855670103093,
+          "pred": 194,
+          "recall": 0.8203592814371258,
+          "tp": 137,
+          "wrong": 57
+        }
+      },
+      "rows": 196
+    }
+  },
+  "calibration": {
+    "descriptive_bootstrap_exact": {
+      "lex_vs_shape": {
+        "delta": 0.09090909090909091,
+        "hi": 0.20316051136363633,
+        "lo": -0.011370243128964059
+      },
+      "new_vs_M26": {
+        "delta": 0.07954545454545454,
+        "hi": 0.19054383116883108,
+        "lo": -0.012751210653753025
+      }
+    },
+    "families": 20,
+    "gates": {
+      "0.5": {
+        "accepted": 14,
+        "families": 4,
+        "wrong": 3,
+        "wrong_families": 2,
+        "zero_error_upper": null
+      },
+      "0.75": {
+        "accepted": 7,
+        "families": 3,
+        "wrong": 1,
+        "wrong_families": 1,
+        "zero_error_upper": null
+      },
+      "0.85": {
+        "accepted": 6,
+        "families": 3,
+        "wrong": 1,
+        "wrong_families": 1,
+        "zero_error_upper": null
+      },
+      "0.9": {
+        "accepted": 5,
+        "families": 3,
+        "wrong": 1,
+        "wrong_families": 1,
+        "zero_error_upper": null
+      },
+      "0.95": {
+        "accepted": 4,
+        "families": 3,
+        "wrong": 1,
+        "wrong_families": 1,
+        "zero_error_upper": null
+      },
+      "0.98": {
+        "accepted": 1,
+        "families": 1,
+        "wrong": 0,
+        "wrong_families": 0,
+        "zero_error_upper": 0.95
+      },
+      "0.99": {
+        "accepted": 1,
+        "families": 1,
+        "wrong": 0,
+        "wrong_families": 0,
+        "zero_error_upper": 0.95
+      },
+      "1.01": {
+        "accepted": 0,
+        "families": 0,
+        "wrong": 0,
+        "wrong_families": 0,
+        "zero_error_upper": null
+      }
+    },
+    "results": {
+      "M26": {
+        "exact": 41,
+        "f1": 0.2662337662337662,
+        "n": 176,
+        "positive": 132,
+        "precision": 0.23295454545454544,
+        "pred": 176,
+        "recall": 0.3106060606060606,
+        "tp": 41,
+        "wrong": 135
+      },
+      "M26_oracle": {
+        "exact": 167,
+        "f1": 0.9647058823529412,
+        "n": 176,
+        "positive": 132,
+        "precision": 1.0,
+        "pred": 123,
+        "recall": 0.9318181818181818,
+        "tp": 123,
+        "wrong": 0
+      },
+      "M27_lex": {
+        "exact": 55,
+        "f1": 0.1506849315068493,
+        "n": 176,
+        "positive": 132,
+        "precision": 0.7857142857142857,
+        "pred": 14,
+        "recall": 0.08333333333333333,
+        "tp": 11,
+        "wrong": 3
+      },
+      "M27_oracle": {
+        "exact": 176,
+        "f1": 1.0,
+        "n": 176,
+        "positive": 132,
+        "precision": 1.0,
+        "pred": 132,
+        "recall": 1.0,
+        "tp": 132,
+        "wrong": 0
+      },
+      "M27_shape": {
+        "exact": 39,
+        "f1": 0.2356902356902357,
+        "n": 176,
+        "positive": 132,
+        "precision": 0.21212121212121213,
+        "pred": 165,
+        "recall": 0.26515151515151514,
+        "tp": 35,
+        "wrong": 130
+      },
+      "first_word": {
+        "exact": 13,
+        "f1": 0.08441558441558442,
+        "n": 176,
+        "positive": 132,
+        "precision": 0.07386363636363637,
+        "pred": 176,
+        "recall": 0.09848484848484848,
+        "tp": 13,
+        "wrong": 163
+      },
+      "role": {
+        "exact": 57,
+        "f1": 0.37012987012987014,
+        "n": 176,
+        "positive": 132,
+        "precision": 0.32386363636363635,
+        "pred": 176,
+        "recall": 0.4318181818181818,
+        "tp": 57,
+        "wrong": 119
+      }
+    },
+    "rows": 176
+  },
+  "catalog_audit": {
+    "brand_already_in_description": 72,
+    "dedup_rows": 464,
+    "eligible_raw": 557,
+    "families": 118,
+    "max_family_rows": 257,
+    "missing_identity": 71,
+    "source_rows": 700
+  },
+  "catalog_hashes": {
+    "biscuits": "3874b4dd0c89467cadcc9a99e1452e15de8beace073a9e4703feec2266a1c4b5",
+    "cereal": "6e91f77e069c7fedfbe9562a24a3589ef8f36da40f243a54395bf796b91260b4",
+    "crackers": "a7ebaf2178c3377ba557d60bcf1bf532d51baa9dc24fb646ff74199401cb3e91",
+    "juice": "631e6b9450a5bc280f9b986db5eaa3c46394e54f752f011c7a3fad4cb8b6dc16",
+    "pasta": "58ec07d650acc346fc0451faa0807d1cf342ab8651ef01106a76a50b2914fa98",
+    "sauce": "93640052631633f56abc0f368823da16840dab910ea3e011d1beb0785e2ac891",
+    "tea": "2e20756af532952f712c54801a5acffb919809a8e6134a9c3e0ec66e97d8de76"
+  },
+  "ext_hashes": {
+    "ae-110k-test.jsonl": "2172561fc99390619b5b7455c3d1aa866dd648a2c01eab4ae53ae0c054e8eb2a",
+    "ae-110k-train.jsonl": "17b3cf2e9bd31a21426b8889a55b5c76173c14a92480f970566d657ca53cce95",
+    "oa-mine-test.jsonl": "36fa25fae436de9b36e41203aca1162e0b062d8da489045e60459877deb74f29",
+    "oa-mine-train.jsonl": "df04c9ac98e7a15776fa37aff1c486cba4a299d510e0d597d88a3e3df862279e"
+  },
+  "ext_pin": "3f96461b28bd3f0c8ac7c479d595969a9b77d0ab",
+  "families": {
+    "cal": 20,
+    "test": 22,
+    "train": 76
+  },
+  "numeric_coeff_bytes": 376,
+  "oa-mine": {
+    "all": {
+      "descriptive_bootstrap_exact": {
+        "lex_vs_shape": {
+          "delta": -0.11231101511879049,
+          "hi": -0.07777210884353743,
+          "lo": -0.1497753456221198
+        },
+        "new_vs_M26": {
+          "delta": -0.19654427645788336,
+          "hi": -0.15707422349470762,
+          "lo": -0.24427249321382594
+        }
+      },
+      "families": 343,
+      "gates": {
+        "1.01": {
+          "accepted": 0,
+          "families": 0,
+          "wrong": 0,
+          "wrong_families": 0,
+          "zero_error_upper": null
+        }
+      },
+      "results": {
+        "M26": {
+          "exact": 96,
+          "f1": 0.20734341252699784,
+          "n": 463,
+          "positive": 463,
+          "precision": 0.20734341252699784,
+          "pred": 463,
+          "recall": 0.20734341252699784,
+          "tp": 96,
+          "wrong": 367
+        },
+        "M26_oracle": {
+          "exact": 421,
+          "f1": 0.9524886877828054,
+          "n": 463,
+          "positive": 463,
+          "precision": 1.0,
+          "pred": 421,
+          "recall": 0.9092872570194385,
+          "tp": 421,
+          "wrong": 0
+        },
+        "M27_lex": {
+          "exact": 5,
+          "f1": 0.02012072434607646,
+          "n": 463,
+          "positive": 463,
+          "precision": 0.14705882352941177,
+          "pred": 34,
+          "recall": 0.01079913606911447,
+          "tp": 5,
+          "wrong": 29
+        },
+        "M27_oracle": {
+          "exact": 451,
+          "f1": 0.986870897155361,
+          "n": 463,
+          "positive": 463,
+          "precision": 1.0,
+          "pred": 451,
+          "recall": 0.9740820734341252,
+          "tp": 451,
+          "wrong": 0
+        },
+        "M27_shape": {
+          "exact": 57,
+          "f1": 0.1565934065934066,
+          "n": 463,
+          "positive": 463,
+          "precision": 0.21509433962264152,
+          "pred": 265,
+          "recall": 0.12311015118790497,
+          "tp": 57,
+          "wrong": 208
+        },
+        "first_word": {
+          "exact": 155,
+          "f1": 0.3347732181425486,
+          "n": 463,
+          "positive": 463,
+          "precision": 0.3347732181425486,
+          "pred": 463,
+          "recall": 0.3347732181425486,
+          "tp": 155,
+          "wrong": 308
+        },
+        "role": {
+          "exact": 156,
+          "f1": 0.3380281690140845,
+          "n": 463,
+          "positive": 463,
+          "precision": 0.3391304347826087,
+          "pred": 460,
+          "recall": 0.3369330453563715,
+          "tp": 156,
+          "wrong": 304
+        }
+      },
+      "rows": 463
+    },
+    "audit": {
+      "USDA_fit_brand_overlap": 7,
+      "duplicate_rows": 0,
+      "missing_label": 18,
+      "retained": 463,
+      "strict": 456,
+      "train_title_overlap": 10
+    },
+    "unseen_USDA_fit_brand": {
+      "descriptive_bootstrap_exact": {
+        "lex_vs_shape": {
+          "delta": -0.12280701754385964,
+          "hi": -0.09031170714026822,
+          "lo": -0.15859141411460823
+        },
+        "new_vs_M26": {
+          "delta": -0.20614035087719298,
+          "hi": -0.16557661095758214,
+          "lo": -0.2494889937106918
+        }
+      },
+      "families": 339,
+      "gates": {
+        "1.01": {
+          "accepted": 0,
+          "families": 0,
+          "wrong": 0,
+          "wrong_families": 0,
+          "zero_error_upper": null
+        }
+      },
+      "results": {
+        "M26": {
+          "exact": 95,
+          "f1": 0.20833333333333334,
+          "n": 456,
+          "positive": 456,
+          "precision": 0.20833333333333334,
+          "pred": 456,
+          "recall": 0.20833333333333334,
+          "tp": 95,
+          "wrong": 361
+        },
+        "M26_oracle": {
+          "exact": 414,
+          "f1": 0.9517241379310345,
+          "n": 456,
+          "positive": 456,
+          "precision": 1.0,
+          "pred": 414,
+          "recall": 0.9078947368421053,
+          "tp": 414,
+          "wrong": 0
+        },
+        "M27_lex": {
+          "exact": 1,
+          "f1": 0.00411522633744856,
+          "n": 456,
+          "positive": 456,
+          "precision": 0.03333333333333333,
+          "pred": 30,
+          "recall": 0.0021929824561403508,
+          "tp": 1,
+          "wrong": 29
+        },
+        "M27_oracle": {
+          "exact": 444,
+          "f1": 0.9866666666666667,
+          "n": 456,
+          "positive": 456,
+          "precision": 1.0,
+          "pred": 444,
+          "recall": 0.9736842105263158,
+          "tp": 444,
+          "wrong": 0
+        },
+        "M27_shape": {
+          "exact": 57,
+          "f1": 0.15833333333333333,
+          "n": 456,
+          "positive": 456,
+          "precision": 0.2159090909090909,
+          "pred": 264,
+          "recall": 0.125,
+          "tp": 57,
+          "wrong": 207
+        },
+        "first_word": {
+          "exact": 151,
+          "f1": 0.33114035087719296,
+          "n": 456,
+          "positive": 456,
+          "precision": 0.33114035087719296,
+          "pred": 456,
+          "recall": 0.33114035087719296,
+          "tp": 151,
+          "wrong": 305
+        },
+        "role": {
+          "exact": 152,
+          "f1": 0.33443344334433445,
+          "n": 456,
+          "positive": 456,
+          "precision": 0.3355408388520971,
+          "pred": 453,
+          "recall": 0.3333333333333333,
+          "tp": 152,
+          "wrong": 301
+        }
+      },
+      "rows": 456
+    }
+  },
+  "prior_CORU": {
+    "descriptive_bootstrap_exact": {
+      "lex_vs_shape": {
+        "delta": -0.000774593338497289,
+        "hi": 0.027885360185902403,
+        "lo": -0.027110766847405113
+      },
+      "new_vs_M26": {
+        "delta": -0.238574748257165,
+        "hi": -0.19907048799380325,
+        "lo": -0.2780983733539892
+      }
+    },
+    "families": 1291,
+    "gates": {
+      "1.01": {
+        "accepted": 0,
+        "families": 0,
+        "wrong": 0,
+        "wrong_families": 0,
+        "zero_error_upper": null
+      }
+    },
+    "results": {
+      "M26": {
+        "exact": 568,
+        "f1": 0.482358195623046,
+        "n": 1291,
+        "positive": 1027,
+        "precision": 0.44554455445544555,
+        "pred": 1212,
+        "recall": 0.5258033106134372,
+        "tp": 540,
+        "wrong": 672
+      },
+      "M26_oracle": {
+        "exact": 1275,
+        "f1": 0.9921491658488715,
+        "n": 1291,
+        "positive": 1027,
+        "precision": 1.0,
+        "pred": 1011,
+        "recall": 0.9844206426484907,
+        "tp": 1011,
+        "wrong": 0
+      },
+      "M27_lex": {
+        "exact": 260,
+        "f1": 0.005752636625119847,
+        "n": 1291,
+        "positive": 1027,
+        "precision": 0.1875,
+        "pred": 16,
+        "recall": 0.0029211295034079843,
+        "tp": 3,
+        "wrong": 13
+      },
+      "M27_oracle": {
+        "exact": 1279,
+        "f1": 0.9941234084231146,
+        "n": 1291,
+        "positive": 1027,
+        "precision": 1.0,
+        "pred": 1015,
+        "recall": 0.9883154819863681,
+        "tp": 1015,
+        "wrong": 0
+      },
+      "M27_shape": {
+        "exact": 261,
+        "f1": 0.1916243654822335,
+        "n": 1291,
+        "positive": 1027,
+        "precision": 0.2750455373406193,
+        "pred": 549,
+        "recall": 0.14703018500486856,
+        "tp": 151,
+        "wrong": 398
+      },
+      "first_word": {
+        "exact": 680,
+        "f1": 0.5867126833477135,
+        "n": 1291,
+        "positive": 1027,
+        "precision": 0.5267234701781565,
+        "pred": 1291,
+        "recall": 0.6621226874391432,
+        "tp": 680,
+        "wrong": 611
+      },
+      "role": {
+        "exact": 704,
+        "f1": 0.5951859956236324,
+        "n": 1291,
+        "positive": 1027,
+        "precision": 0.5405405405405406,
+        "pred": 1258,
+        "recall": 0.6621226874391432,
+        "tp": 680,
+        "wrong": 578
+      }
+    },
+    "rows": 1291
+  },
+  "prior_WDC": {
+    "descriptive_bootstrap_exact": {
+      "lex_vs_shape": {
+        "delta": -0.0425531914893617,
+        "hi": -0.010638297872340425,
+        "lo": -0.0851063829787234
+      },
+      "new_vs_M26": {
+        "delta": -0.2978723404255319,
+        "hi": -0.20212765957446807,
+        "lo": -0.39361702127659576
+      }
+    },
+    "families": 94,
+    "gates": {
+      "1.01": {
+        "accepted": 0,
+        "families": 0,
+        "wrong": 0,
+        "wrong_families": 0,
+        "zero_error_upper": null
+      }
+    },
+    "results": {
+      "M26": {
+        "exact": 28,
+        "f1": 0.2978723404255319,
+        "n": 94,
+        "positive": 94,
+        "precision": 0.2978723404255319,
+        "pred": 94,
+        "recall": 0.2978723404255319,
+        "tp": 28,
+        "wrong": 66
+      },
+      "M26_oracle": {
+        "exact": 91,
+        "f1": 0.9837837837837838,
+        "n": 94,
+        "positive": 94,
+        "precision": 1.0,
+        "pred": 91,
+        "recall": 0.9680851063829787,
+        "tp": 91,
+        "wrong": 0
+      },
+      "M27_lex": {
+        "exact": 0,
+        "f1": 0.0,
+        "n": 94,
+        "positive": 94,
+        "precision": 0.0,
+        "pred": 2,
+        "recall": 0.0,
+        "tp": 0,
+        "wrong": 2
+      },
+      "M27_oracle": {
+        "exact": 93,
+        "f1": 0.9946524064171123,
+        "n": 94,
+        "positive": 94,
+        "precision": 1.0,
+        "pred": 93,
+        "recall": 0.9893617021276596,
+        "tp": 93,
+        "wrong": 0
+      },
+      "M27_shape": {
+        "exact": 4,
+        "f1": 0.0547945205479452,
+        "n": 94,
+        "positive": 94,
+        "precision": 0.07692307692307693,
+        "pred": 52,
+        "recall": 0.0425531914893617,
+        "tp": 4,
+        "wrong": 48
+      },
+      "first_word": {
+        "exact": 42,
+        "f1": 0.44680851063829785,
+        "n": 94,
+        "positive": 94,
+        "precision": 0.44680851063829785,
+        "pred": 94,
+        "recall": 0.44680851063829785,
+        "tp": 42,
+        "wrong": 52
+      },
+      "role": {
+        "exact": 42,
+        "f1": 0.44680851063829785,
+        "n": 94,
+        "positive": 94,
+        "precision": 0.44680851063829785,
+        "pred": 94,
+        "recall": 0.44680851063829785,
+        "tp": 42,
+        "wrong": 52
+      }
+    },
+    "rows": 94
+  },
+  "rows": {
+    "cal": 176,
+    "test": 1806,
+    "train": 952
+  },
+  "seal": "c4b9b2aaa649e13b67b97fa28bfddc0b01c8dcf1e249e68e530b66dde52c75f9",
+  "synthetic_test": {
+    "descriptive_bootstrap_exact": {
+      "lex_vs_shape": {
+        "delta": 0.01107419712070875,
+        "hi": 0.08074994459219857,
+        "lo": -0.018518518518518517
+      },
+      "new_vs_M26": {
+        "delta": 0.07032115171650055,
+        "hi": 0.08845317196646099,
+        "lo": 0.009796918767507002
+      }
+    },
+    "families": 22,
+    "gates": {
+      "1.01": {
+        "accepted": 0,
+        "families": 0,
+        "wrong": 0,
+        "wrong_families": 0,
+        "zero_error_upper": null
+      }
+    },
+    "results": {
+      "M26": {
+        "exact": 571,
+        "f1": 0.32226832641770403,
+        "n": 1806,
+        "positive": 1204,
+        "precision": 0.27606635071090047,
+        "pred": 1688,
+        "recall": 0.38704318936877075,
+        "tp": 466,
+        "wrong": 1222
+      },
+      "M26_oracle": {
+        "exact": 1766,
+        "f1": 0.9831081081081081,
+        "n": 1806,
+        "positive": 1204,
+        "precision": 1.0,
+        "pred": 1164,
+        "recall": 0.9667774086378738,
+        "tp": 1164,
+        "wrong": 0
+      },
+      "M27_lex": {
+        "exact": 698,
+        "f1": 0.15250836120401337,
+        "n": 1806,
+        "positive": 1204,
+        "precision": 0.3917525773195876,
+        "pred": 291,
+        "recall": 0.0946843853820598,
+        "tp": 114,
+        "wrong": 177
+      },
+      "M27_oracle": {
+        "exact": 1786,
+        "f1": 0.9916247906197655,
+        "n": 1806,
+        "positive": 1204,
+        "precision": 1.0,
+        "pred": 1184,
+        "recall": 0.9833887043189369,
+        "tp": 1184,
+        "wrong": 0
+      },
+      "M27_shape": {
+        "exact": 678,
+        "f1": 0.36789027833803956,
+        "n": 1806,
+        "positive": 1204,
+        "precision": 0.35764705882352943,
+        "pred": 1275,
+        "recall": 0.3787375415282392,
+        "tp": 456,
+        "wrong": 819
+      },
+      "first_word": {
+        "exact": 130,
+        "f1": 0.08637873754152824,
+        "n": 1806,
+        "positive": 1204,
+        "precision": 0.07198228128460686,
+        "pred": 1806,
+        "recall": 0.1079734219269103,
+        "tp": 130,
+        "wrong": 1676
+      },
+      "role": {
+        "exact": 130,
+        "f1": 0.09597637504614248,
+        "n": 1806,
+        "positive": 1204,
+        "precision": 0.08637873754152824,
+        "pred": 1505,
+        "recall": 0.1079734219269103,
+        "tp": 130,
+        "wrong": 1375
+      }
+    },
+    "rows": 1806
+  },
+  "threshold": 1.01
+}
