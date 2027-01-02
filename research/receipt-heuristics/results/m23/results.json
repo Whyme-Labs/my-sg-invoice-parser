@@ -1,0 +1,687 @@
+{
+  "aggregate": {
+    "adaptive_mean_seconds": 0.54625,
+    "failure_counts": {
+      "clean_fast": 0,
+      "photo_best": 0,
+      "photo_fast": 0
+    },
+    "mean_seconds": {
+      "clean_fast": 0.5265,
+      "photo_best": 0.995375,
+      "photo_fast": 0.54625
+    },
+    "metrics": {
+      "adaptive": {
+        "amount_accuracy": 0.9505494505494505,
+        "amount_exact": 346,
+        "amount_located": 362,
+        "amount_words": 364,
+        "bag_exact": 2264,
+        "bag_word_recall": 0.9729265148259562,
+        "chars": 11001,
+        "edits": 93,
+        "exact": 2265,
+        "gold": 2327,
+        "located": 2318,
+        "ocr": 2345,
+        "spatial_char_error": 0.008453776929370058,
+        "spatial_word_accuracy": 0.9733562526858617,
+        "total_reachable": 39,
+        "unmatched_ocr": 26
+      },
+      "clean_fast": {
+        "amount_accuracy": 0.9917582417582418,
+        "amount_exact": 361,
+        "amount_located": 364,
+        "amount_words": 364,
+        "bag_exact": 2296,
+        "bag_word_recall": 0.9866781263429308,
+        "chars": 11001,
+        "edits": 40,
+        "exact": 2296,
+        "gold": 2327,
+        "located": 2324,
+        "ocr": 2325,
+        "spatial_char_error": 0.0036360330879011,
+        "spatial_word_accuracy": 0.9866781263429308,
+        "total_reachable": 39,
+        "unmatched_ocr": 1
+      },
+      "photo_best": {
+        "amount_accuracy": 0.9587912087912088,
+        "amount_exact": 349,
+        "amount_located": 362,
+        "amount_words": 364,
+        "bag_exact": 2287,
+        "bag_word_recall": 0.9828104856037817,
+        "chars": 11001,
+        "edits": 65,
+        "exact": 2290,
+        "gold": 2327,
+        "located": 2323,
+        "ocr": 2349,
+        "spatial_char_error": 0.005908553767839287,
+        "spatial_word_accuracy": 0.984099699183498,
+        "total_reachable": 39,
+        "unmatched_ocr": 22
+      },
+      "photo_fast": {
+        "amount_accuracy": 0.9505494505494505,
+        "amount_exact": 346,
+        "amount_located": 362,
+        "amount_words": 364,
+        "bag_exact": 2264,
+        "bag_word_recall": 0.9729265148259562,
+        "chars": 11001,
+        "edits": 93,
+        "exact": 2265,
+        "gold": 2327,
+        "located": 2318,
+        "ocr": 2345,
+        "spatial_char_error": 0.008453776929370058,
+        "spatial_word_accuracy": 0.9733562526858617,
+        "total_reachable": 39,
+        "unmatched_ocr": 26
+      }
+    },
+    "n": 40,
+    "oracle_crops": {
+      "clean_fast": {
+        "exact": 73,
+        "failed": 0,
+        "n": 80
+      },
+      "photo_best": {
+        "exact": 76,
+        "failed": 0,
+        "n": 80
+      },
+      "photo_fast": {
+        "exact": 71,
+        "failed": 0,
+        "n": 80
+      }
+    },
+    "paired": {
+      "total_regression": 1,
+      "total_rescue": 1,
+      "trigger": 0
+    }
+  },
+  "by_locale": {
+    "DE": {
+      "adaptive_mean_seconds": 0.48275,
+      "failure_counts": {
+        "clean_fast": 0,
+        "photo_best": 0,
+        "photo_fast": 0
+      },
+      "mean_seconds": {
+        "clean_fast": 0.469125,
+        "photo_best": 0.874125,
+        "photo_fast": 0.48275
+      },
+      "metrics": {
+        "adaptive": {
+          "amount_accuracy": 1.0,
+          "amount_exact": 62,
+          "amount_located": 62,
+          "amount_words": 62,
+          "bag_exact": 425,
+          "bag_word_recall": 0.9815242494226328,
+          "chars": 2087,
+          "edits": 9,
+          "exact": 425,
+          "gold": 433,
+          "located": 433,
+          "ocr": 435,
+          "spatial_char_error": 0.004312410158121706,
+          "spatial_word_accuracy": 0.9815242494226328,
+          "total_reachable": 8,
+          "unmatched_ocr": 2
+        },
+        "clean_fast": {
+          "amount_accuracy": 1.0,
+          "amount_exact": 62,
+          "amount_located": 62,
+          "amount_words": 62,
+          "bag_exact": 431,
+          "bag_word_recall": 0.9953810623556582,
+          "chars": 2087,
+          "edits": 2,
+          "exact": 431,
+          "gold": 433,
+          "located": 433,
+          "ocr": 433,
+          "spatial_char_error": 0.0009583133684714902,
+          "spatial_word_accuracy": 0.9953810623556582,
+          "total_reachable": 8,
+          "unmatched_ocr": 0
+        },
+        "photo_best": {
+          "amount_accuracy": 1.0,
+          "amount_exact": 62,
+          "amount_located": 62,
+          "amount_words": 62,
+          "bag_exact": 431,
+          "bag_word_recall": 0.9953810623556582,
+          "chars": 2087,
+          "edits": 3,
+          "exact": 431,
+          "gold": 433,
+          "located": 433,
+          "ocr": 435,
+          "spatial_char_error": 0.0014374700527072352,
+          "spatial_word_accuracy": 0.9953810623556582,
+          "total_reachable": 8,
+          "unmatched_ocr": 2
+        },
+        "photo_fast": {
+          "amount_accuracy": 1.0,
+          "amount_exact": 62,
+          "amount_located": 62,
+          "amount_words": 62,
+          "bag_exact": 425,
+          "bag_word_recall": 0.9815242494226328,
+          "chars": 2087,
+          "edits": 9,
+          "exact": 425,
+          "gold": 433,
+          "located": 433,
+          "ocr": 435,
+          "spatial_char_error": 0.004312410158121706,
+          "spatial_word_accuracy": 0.9815242494226328,
+          "total_reachable": 8,
+          "unmatched_ocr": 2
+        }
+      },
+      "n": 8,
+      "oracle_crops": {
+        "clean_fast": {
+          "exact": 14,
+          "failed": 0,
+          "n": 16
+        },
+        "photo_best": {
+          "exact": 16,
+          "failed": 0,
+          "n": 16
+        },
+        "photo_fast": {
+          "exact": 13,
+          "failed": 0,
+          "n": 16
+        }
+      },
+      "paired": {
+        "total_regression": 0,
+        "total_rescue": 0,
+        "trigger": 0
+      }
+    },
+    "FR": {
+      "adaptive_mean_seconds": 0.55975,
+      "failure_counts": {
+        "clean_fast": 0,
+        "photo_best": 0,
+        "photo_fast": 0
+      },
+      "mean_seconds": {
+        "clean_fast": 0.5445,
+        "photo_best": 0.905125,
+        "photo_fast": 0.55975
+      },
+      "metrics": {
+        "adaptive": {
+          "amount_accuracy": 0.9178082191780822,
+          "amount_exact": 67,
+          "amount_located": 73,
+          "amount_words": 73,
+          "bag_exact": 503,
+          "bag_word_recall": 0.971042471042471,
+          "chars": 2306,
+          "edits": 20,
+          "exact": 503,
+          "gold": 518,
+          "located": 518,
+          "ocr": 533,
+          "spatial_char_error": 0.008673026886383347,
+          "spatial_word_accuracy": 0.971042471042471,
+          "total_reachable": 7,
+          "unmatched_ocr": 15
+        },
+        "clean_fast": {
+          "amount_accuracy": 0.9863013698630136,
+          "amount_exact": 72,
+          "amount_located": 73,
+          "amount_words": 73,
+          "bag_exact": 509,
+          "bag_word_recall": 0.9826254826254827,
+          "chars": 2306,
+          "edits": 17,
+          "exact": 509,
+          "gold": 518,
+          "located": 518,
+          "ocr": 518,
+          "spatial_char_error": 0.007372072853425846,
+          "spatial_word_accuracy": 0.9826254826254827,
+          "total_reachable": 7,
+          "unmatched_ocr": 0
+        },
+        "photo_best": {
+          "amount_accuracy": 0.9452054794520548,
+          "amount_exact": 69,
+          "amount_located": 73,
+          "amount_words": 73,
+          "bag_exact": 509,
+          "bag_word_recall": 0.9826254826254827,
+          "chars": 2306,
+          "edits": 10,
+          "exact": 509,
+          "gold": 518,
+          "located": 518,
+          "ocr": 530,
+          "spatial_char_error": 0.004336513443191674,
+          "spatial_word_accuracy": 0.9826254826254827,
+          "total_reachable": 8,
+          "unmatched_ocr": 12
+        },
+        "photo_fast": {
+          "amount_accuracy": 0.9178082191780822,
+          "amount_exact": 67,
+          "amount_located": 73,
+          "amount_words": 73,
+          "bag_exact": 503,
+          "bag_word_recall": 0.971042471042471,
+          "chars": 2306,
+          "edits": 20,
+          "exact": 503,
+          "gold": 518,
+          "located": 518,
+          "ocr": 533,
+          "spatial_char_error": 0.008673026886383347,
+          "spatial_word_accuracy": 0.971042471042471,
+          "total_reachable": 7,
+          "unmatched_ocr": 15
+        }
+      },
+      "n": 8,
+      "oracle_crops": {
+        "clean_fast": {
+          "exact": 14,
+          "failed": 0,
+          "n": 16
+        },
+        "photo_best": {
+          "exact": 16,
+          "failed": 0,
+          "n": 16
+        },
+        "photo_fast": {
+          "exact": 14,
+          "failed": 0,
+          "n": 16
+        }
+      },
+      "paired": {
+        "total_regression": 0,
+        "total_rescue": 1,
+        "trigger": 0
+      }
+    },
+    "IT": {
+      "adaptive_mean_seconds": 0.538375,
+      "failure_counts": {
+        "clean_fast": 0,
+        "photo_best": 0,
+        "photo_fast": 0
+      },
+      "mean_seconds": {
+        "clean_fast": 0.5267499999999999,
+        "photo_best": 0.884875,
+        "photo_fast": 0.538375
+      },
+      "metrics": {
+        "adaptive": {
+          "amount_accuracy": 0.918918918918919,
+          "amount_exact": 68,
+          "amount_located": 74,
+          "amount_words": 74,
+          "bag_exact": 497,
+          "bag_word_recall": 0.9764243614931237,
+          "chars": 2344,
+          "edits": 16,
+          "exact": 497,
+          "gold": 509,
+          "located": 509,
+          "ocr": 509,
+          "spatial_char_error": 0.006825938566552901,
+          "spatial_word_accuracy": 0.9764243614931237,
+          "total_reachable": 8,
+          "unmatched_ocr": 0
+        },
+        "clean_fast": {
+          "amount_accuracy": 0.9864864864864865,
+          "amount_exact": 73,
+          "amount_located": 74,
+          "amount_words": 74,
+          "bag_exact": 504,
+          "bag_word_recall": 0.9901768172888016,
+          "chars": 2344,
+          "edits": 5,
+          "exact": 504,
+          "gold": 509,
+          "located": 509,
+          "ocr": 509,
+          "spatial_char_error": 0.0021331058020477816,
+          "spatial_word_accuracy": 0.9901768172888016,
+          "total_reachable": 8,
+          "unmatched_ocr": 0
+        },
+        "photo_best": {
+          "amount_accuracy": 0.8918918918918919,
+          "amount_exact": 66,
+          "amount_located": 74,
+          "amount_words": 74,
+          "bag_exact": 492,
+          "bag_word_recall": 0.9666011787819253,
+          "chars": 2344,
+          "edits": 23,
+          "exact": 494,
+          "gold": 509,
+          "located": 509,
+          "ocr": 512,
+          "spatial_char_error": 0.009812286689419795,
+          "spatial_word_accuracy": 0.9705304518664047,
+          "total_reachable": 7,
+          "unmatched_ocr": 0
+        },
+        "photo_fast": {
+          "amount_accuracy": 0.918918918918919,
+          "amount_exact": 68,
+          "amount_located": 74,
+          "amount_words": 74,
+          "bag_exact": 497,
+          "bag_word_recall": 0.9764243614931237,
+          "chars": 2344,
+          "edits": 16,
+          "exact": 497,
+          "gold": 509,
+          "located": 509,
+          "ocr": 509,
+          "spatial_char_error": 0.006825938566552901,
+          "spatial_word_accuracy": 0.9764243614931237,
+          "total_reachable": 8,
+          "unmatched_ocr": 0
+        }
+      },
+      "n": 8,
+      "oracle_crops": {
+        "clean_fast": {
+          "exact": 15,
+          "failed": 0,
+          "n": 16
+        },
+        "photo_best": {
+          "exact": 14,
+          "failed": 0,
+          "n": 16
+        },
+        "photo_fast": {
+          "exact": 14,
+          "failed": 0,
+          "n": 16
+        }
+      },
+      "paired": {
+        "total_regression": 1,
+        "total_rescue": 0,
+        "trigger": 0
+      }
+    },
+    "UK": {
+      "adaptive_mean_seconds": 0.532,
+      "failure_counts": {
+        "clean_fast": 0,
+        "photo_best": 0,
+        "photo_fast": 0
+      },
+      "mean_seconds": {
+        "clean_fast": 0.49324999999999997,
+        "photo_best": 1.116875,
+        "photo_fast": 0.532
+      },
+      "metrics": {
+        "adaptive": {
+          "amount_accuracy": 0.9354838709677419,
+          "amount_exact": 58,
+          "amount_located": 62,
+          "amount_words": 62,
+          "bag_exact": 384,
+          "bag_word_recall": 0.9696969696969697,
+          "chars": 1948,
+          "edits": 15,
+          "exact": 384,
+          "gold": 396,
+          "located": 395,
+          "ocr": 395,
+          "spatial_char_error": 0.0077002053388090345,
+          "spatial_word_accuracy": 0.9696969696969697,
+          "total_reachable": 8,
+          "unmatched_ocr": 0
+        },
+        "clean_fast": {
+          "amount_accuracy": 0.9838709677419355,
+          "amount_exact": 61,
+          "amount_located": 62,
+          "amount_words": 62,
+          "bag_exact": 387,
+          "bag_word_recall": 0.9772727272727273,
+          "chars": 1948,
+          "edits": 10,
+          "exact": 387,
+          "gold": 396,
+          "located": 396,
+          "ocr": 396,
+          "spatial_char_error": 0.00513347022587269,
+          "spatial_word_accuracy": 0.9772727272727273,
+          "total_reachable": 8,
+          "unmatched_ocr": 0
+        },
+        "photo_best": {
+          "amount_accuracy": 0.9838709677419355,
+          "amount_exact": 61,
+          "amount_located": 62,
+          "amount_words": 62,
+          "bag_exact": 394,
+          "bag_word_recall": 0.9949494949494949,
+          "chars": 1948,
+          "edits": 2,
+          "exact": 394,
+          "gold": 396,
+          "located": 396,
+          "ocr": 396,
+          "spatial_char_error": 0.001026694045174538,
+          "spatial_word_accuracy": 0.9949494949494949,
+          "total_reachable": 8,
+          "unmatched_ocr": 0
+        },
+        "photo_fast": {
+          "amount_accuracy": 0.9354838709677419,
+          "amount_exact": 58,
+          "amount_located": 62,
+          "amount_words": 62,
+          "bag_exact": 384,
+          "bag_word_recall": 0.9696969696969697,
+          "chars": 1948,
+          "edits": 15,
+          "exact": 384,
+          "gold": 396,
+          "located": 395,
+          "ocr": 395,
+          "spatial_char_error": 0.0077002053388090345,
+          "spatial_word_accuracy": 0.9696969696969697,
+          "total_reachable": 8,
+          "unmatched_ocr": 0
+        }
+      },
+      "n": 8,
+      "oracle_crops": {
+        "clean_fast": {
+          "exact": 14,
+          "failed": 0,
+          "n": 16
+        },
+        "photo_best": {
+          "exact": 14,
+          "failed": 0,
+          "n": 16
+        },
+        "photo_fast": {
+          "exact": 14,
+          "failed": 0,
+          "n": 16
+        }
+      },
+      "paired": {
+        "total_regression": 0,
+        "total_rescue": 0,
+        "trigger": 0
+      }
+    },
+    "US": {
+      "adaptive_mean_seconds": 0.618375,
+      "failure_counts": {
+        "clean_fast": 0,
+        "photo_best": 0,
+        "photo_fast": 0
+      },
+      "mean_seconds": {
+        "clean_fast": 0.598875,
+        "photo_best": 1.195875,
+        "photo_fast": 0.618375
+      },
+      "metrics": {
+        "adaptive": {
+          "amount_accuracy": 0.978494623655914,
+          "amount_exact": 91,
+          "amount_located": 91,
+          "amount_words": 93,
+          "bag_exact": 455,
+          "bag_word_recall": 0.9660297239915074,
+          "chars": 2316,
+          "edits": 33,
+          "exact": 456,
+          "gold": 471,
+          "located": 463,
+          "ocr": 473,
+          "spatial_char_error": 0.014248704663212436,
+          "spatial_word_accuracy": 0.9681528662420382,
+          "total_reachable": 8,
+          "unmatched_ocr": 9
+        },
+        "clean_fast": {
+          "amount_accuracy": 1.0,
+          "amount_exact": 93,
+          "amount_located": 93,
+          "amount_words": 93,
+          "bag_exact": 465,
+          "bag_word_recall": 0.9872611464968153,
+          "chars": 2316,
+          "edits": 6,
+          "exact": 465,
+          "gold": 471,
+          "located": 468,
+          "ocr": 469,
+          "spatial_char_error": 0.0025906735751295338,
+          "spatial_word_accuracy": 0.9872611464968153,
+          "total_reachable": 8,
+          "unmatched_ocr": 1
+        },
+        "photo_best": {
+          "amount_accuracy": 0.978494623655914,
+          "amount_exact": 91,
+          "amount_located": 91,
+          "amount_words": 93,
+          "bag_exact": 461,
+          "bag_word_recall": 0.9787685774946921,
+          "chars": 2316,
+          "edits": 27,
+          "exact": 462,
+          "gold": 471,
+          "located": 467,
+          "ocr": 476,
+          "spatial_char_error": 0.011658031088082901,
+          "spatial_word_accuracy": 0.9808917197452229,
+          "total_reachable": 8,
+          "unmatched_ocr": 8
+        },
+        "photo_fast": {
+          "amount_accuracy": 0.978494623655914,
+          "amount_exact": 91,
+          "amount_located": 91,
+          "amount_words": 93,
+          "bag_exact": 455,
+          "bag_word_recall": 0.9660297239915074,
+          "chars": 2316,
+          "edits": 33,
+          "exact": 456,
+          "gold": 471,
+          "located": 463,
+          "ocr": 473,
+          "spatial_char_error": 0.014248704663212436,
+          "spatial_word_accuracy": 0.9681528662420382,
+          "total_reachable": 8,
+          "unmatched_ocr": 9
+        }
+      },
+      "n": 8,
+      "oracle_crops": {
+        "clean_fast": {
+          "exact": 16,
+          "failed": 0,
+          "n": 16
+        },
+        "photo_best": {
+          "exact": 16,
+          "failed": 0,
+          "n": 16
+        },
+        "photo_fast": {
+          "exact": 16,
+          "failed": 0,
+          "n": 16
+        }
+      },
+      "paired": {
+        "total_regression": 0,
+        "total_rescue": 0,
+        "trigger": 0
+      }
+    }
+  },
+  "limitations": "Synthetic only, 40 distinct exact generated merchant names from one eval shard, no independent real receipts. Source font and vocabulary disjoint claim not independently verified. Spatial token matching may be distorted by perspective; bag word recall is separate. Total reach is not correct field prediction; oracle crop is not deployable. No new training.",
+  "seal": {
+    "by_locale": {
+      "DE": 8,
+      "FR": 8,
+      "IT": 8,
+      "UK": 8,
+      "US": 8
+    },
+    "labels": "d33a6c589a486280472fc67d5c086fe352ba0183ea8e9dfb441d311a85cccbc4",
+    "merchant_groups": 549,
+    "seed": "m23-paired-recognition-held-v1",
+    "selected": 40,
+    "selection": "071cf43cb7aa8e4c9d9d5afe757b0706211752206e332233ba5872f025b7c76d",
+    "source_best_pin": "62367fe704461011109aafb29855b0ebb74b6f3d",
+    "source_model_hashes": {
+      "best": "8280aed0782fe27257a68ea10fe7ef324ca0f8d85bd2fd145d1c2b560bcb66ba",
+      "fast": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2"
+    },
+    "source_pin": "ed46e02b9b1136f6b54847c1d4bce9e94d11e55c",
+    "source_rows": 1000,
+    "source_sha": "f18570249bbb827b0c7c80887daab1caaa64ec03e676e6f640944dbcdd40ba66"
+  }
+}

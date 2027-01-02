@@ -1,0 +1,111 @@
+{
+  "audit": {
+    "boxes": 4654,
+    "gold_total_single_word": 40,
+    "invalid_boxes": 0,
+    "words_photo_exact_same_order": 40
+  },
+  "limitations": "Bootstrap resamples distinct exact merchant-name groups from same synthetic generator. No independent real-domain significance claim. Total union is oracle candidate coverage, not accepted extraction.",
+  "paired": {
+    "adaptive_vs_fast": {
+      "amount_exact": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "delta": 0.0
+      },
+      "bag_exact": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "delta": 0.0
+      },
+      "edits": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "delta": 0.0
+      },
+      "exact": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "delta": 0.0
+      },
+      "total_regression": 0,
+      "total_rescue": 0,
+      "total_union_reach": 39
+    },
+    "best_vs_fast": {
+      "amount_exact": {
+        "ci95": [
+          -0.013812154696132617,
+          0.034482758620689724
+        ],
+        "delta": 0.008241758241758323
+      },
+      "bag_exact": {
+        "ci95": [
+          0.0016286644951140072,
+          0.019073569482288888
+        ],
+        "delta": 0.009883970777825546
+      },
+      "edits": {
+        "ci95": [
+          -0.005167037861915367,
+          -0.00018390804597701125
+        ],
+        "delta": -0.0025452231615307706
+      },
+      "exact": {
+        "ci95": [
+          0.0021159542953872457,
+          0.020189003436426045
+        ],
+        "delta": 0.010743446497636366
+      },
+      "total_regression": 1,
+      "total_rescue": 1,
+      "total_union_reach": 40
+    },
+    "photo_degradation": {
+      "amount_exact": {
+        "ci95": [
+          -0.06685236768802227,
+          -0.01547987616099078
+        ],
+        "delta": -0.041208791208791284
+      },
+      "bag_exact": {
+        "ci95": [
+          -0.022648083623693305,
+          -0.005838198498748892
+        ],
+        "delta": -0.013751611516974682
+      },
+      "edits": {
+        "ci95": [
+          0.001487265290946272,
+          0.009628476950009724
+        ],
+        "delta": 0.004817743841468958
+      },
+      "exact": {
+        "ci95": [
+          -0.02235343736819906,
+          -0.005008347245408995
+        ],
+        "delta": -0.013321873657069161
+      },
+      "total_regression": 0,
+      "total_rescue": 0,
+      "total_union_reach": 39
+    }
+  },
+  "selection": "071cf43cb7aa8e4c9d9d5afe757b0706211752206e332233ba5872f025b7c76d"
+}
