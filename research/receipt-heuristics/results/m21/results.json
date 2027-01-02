@@ -1,0 +1,156 @@
+{
+  "audit": {
+    "components": 39,
+    "cross_fingerprint": 0,
+    "cross_label": 18,
+    "label_privacy_or_decode": 0,
+    "ocr_privacy_pattern": 5,
+    "quarantined_component_rows": 18,
+    "scored": 21
+  },
+  "calls": {
+    "crop_calls": 71,
+    "crop_fail": 0,
+    "crop_seconds": 14.750459034985397,
+    "full_calls": 42,
+    "full_fail": 0,
+    "full_seconds": 48.79077324998798
+  },
+  "localization": {
+    "company": {
+      "any_iou_ge_25": 14,
+      "any_iou_ge_50": 8,
+      "calls": 42,
+      "covered_80_bounded": 13,
+      "max_iou_sum": 8.40417098540452,
+      "mean_max_iou": 0.4001986183525962,
+      "n": 21,
+      "proposed": 21,
+      "top_iou_ge_25": 7,
+      "top_iou_ge_50": 3
+    },
+    "total_amount": {
+      "any_iou_ge_25": 7,
+      "any_iou_ge_50": 5,
+      "calls": 29,
+      "covered_80_bounded": 7,
+      "max_iou_sum": 4.223070639257401,
+      "mean_max_iou": 0.20109860186940004,
+      "n": 21,
+      "proposed": 16,
+      "top_iou_ge_25": 6,
+      "top_iou_ge_50": 5
+    }
+  },
+  "metrics": {
+    "crop": {
+      "company": {
+        "accepted": 20,
+        "correct": 1,
+        "f1": 0.04878048780487805,
+        "n": 21,
+        "reach": 2,
+        "wrong": 19
+      },
+      "total_amount": {
+        "accepted": 8,
+        "correct": 4,
+        "f1": 0.27586206896551724,
+        "n": 21,
+        "reach": 5,
+        "wrong": 4
+      }
+    },
+    "full": {
+      "company": {
+        "accepted": 21,
+        "correct": 3,
+        "f1": 0.14285714285714285,
+        "n": 21,
+        "reach": 4,
+        "wrong": 18
+      },
+      "total_amount": {
+        "accepted": 14,
+        "correct": 7,
+        "f1": 0.4,
+        "n": 21,
+        "reach": 9,
+        "wrong": 7
+      }
+    },
+    "union_selective": {
+      "company": {
+        "accepted": 21,
+        "correct": 3,
+        "f1": 0.14285714285714285,
+        "n": 21,
+        "reach": 5,
+        "wrong": 18
+      },
+      "total_amount": {
+        "accepted": 14,
+        "correct": 7,
+        "f1": 0.4,
+        "n": 21,
+        "reach": 9,
+        "wrong": 7
+      }
+    }
+  },
+  "paired": {
+    "company": {
+      "crop_regression": 2,
+      "crop_rescue": 0,
+      "new_reachable": 1,
+      "union_regression": 0,
+      "union_rescue": 0
+    },
+    "total_amount": {
+      "crop_regression": 4,
+      "crop_rescue": 1,
+      "new_reachable": 0,
+      "union_regression": 0,
+      "union_rescue": 0
+    }
+  },
+  "seal": {
+    "eligible": 139,
+    "excluded": 48,
+    "pin": "f88a3cbf8c04be5e86460b7f19c5e11fa14df305",
+    "previous": "6292390386d956c00da79d638be202ce6b96d2040ccdc78f713c9be1178d6016",
+    "remaining": 95,
+    "selected": 44,
+    "selection": "f0ae265bce259a6cf7a520c53c22316d4b9aa4dde4f1a6852aba20b945ebd495"
+  },
+  "sources": {
+    "company:ocr_header": {
+      "correct_when_covered": 1,
+      "covered_80_bounded": 5,
+      "iou_ge_50": 3,
+      "proposals": 21,
+      "raw_crop_correct": 1
+    },
+    "company:pixel_header": {
+      "correct_when_covered": 1,
+      "covered_80_bounded": 9,
+      "iou_ge_50": 6,
+      "proposals": 21,
+      "raw_crop_correct": 1
+    },
+    "total_amount:amount_candidate": {
+      "correct_when_covered": 0,
+      "covered_80_bounded": 2,
+      "iou_ge_50": 1,
+      "proposals": 16,
+      "raw_crop_correct": 3
+    },
+    "total_amount:total_cue": {
+      "correct_when_covered": 2,
+      "covered_80_bounded": 5,
+      "iou_ge_50": 4,
+      "proposals": 13,
+      "raw_crop_correct": 2
+    }
+  }
+}
