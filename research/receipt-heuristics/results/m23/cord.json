@@ -1,0 +1,39 @@
+{
+  "limitations": "Prior exposed CORD M11 families, retrospective recognition-only transfer diagnostic. Gold valid-line words do not transcribe every printed token; extra OCR is not penalized. Narrow contact screening local; no raw text or images exported. Total is candidate availability, not KIE accuracy.",
+  "metrics": {
+    "best": {
+      "bag_exact": 83,
+      "bag_word_recall": 0.21727748691099477,
+      "chars": 1891,
+      "edits": 1297,
+      "exact": 83,
+      "failures": 0,
+      "gold": 382,
+      "located": 174,
+      "mean_seconds": 0.86225,
+      "spatial_char_error": 0.6858804865150714,
+      "spatial_word_accuracy": 0.21727748691099477,
+      "total_reachable": 7
+    },
+    "fast": {
+      "bag_exact": 75,
+      "bag_word_recall": 0.19633507853403143,
+      "chars": 1891,
+      "edits": 1396,
+      "exact": 75,
+      "failures": 0,
+      "gold": 382,
+      "located": 160,
+      "mean_seconds": 0.5648124999999999,
+      "spatial_char_error": 0.7382337387625595,
+      "spatial_word_accuracy": 0.19633507853403143,
+      "total_reachable": 7
+    }
+  },
+  "prior_seal": "1803d13e79b8784cddb2874ecfad1fd8206763a52ec6f444090409336e812ace",
+  "privacy_excluded": 0,
+  "scored": 16,
+  "selected": 16,
+  "selection": "9101f258ec7b58deac20d5c068dd2238ca75f869b38b5ecb3b70b8d1fe501888",
+  "total_known": 15
+}
