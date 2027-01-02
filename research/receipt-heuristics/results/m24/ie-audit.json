@@ -1,0 +1,194 @@
+{
+  "counts": {
+    "test": {
+      "blank_names": 0,
+      "field_nonempty": {
+        "Brand": 1191,
+        "Item_Name": 1500,
+        "Number of units": 1498,
+        "Pack": 1441,
+        "Price": 103,
+        "Size of units": 16,
+        "T.Price": 102,
+        "Unit": 975,
+        "Weight": 970,
+        "class": 1499
+      },
+      "rows": 1500,
+      "unique_names": 1473
+    },
+    "train": {
+      "blank_names": 0,
+      "field_nonempty": {
+        "Brand": 5629,
+        "Item_Name": 7000,
+        "Number of units": 6998,
+        "Pack": 6775,
+        "Price": 381,
+        "Size of units": 73,
+        "T.Price": 380,
+        "Unit": 4566,
+        "Weight": 4510,
+        "class": 6998
+      },
+      "rows": 7000,
+      "unique_names": 6548
+    },
+    "val": {
+      "blank_names": 0,
+      "field_nonempty": {
+        "Brand": 1225,
+        "Item_Name": 1500,
+        "Number of units": 1499,
+        "Pack": 1454,
+        "Price": 68,
+        "Size of units": 9,
+        "T.Price": 68,
+        "Unit": 966,
+        "Weight": 958,
+        "class": 1500
+      },
+      "rows": 1500,
+      "unique_names": 1460
+    }
+  },
+  "name_conflicting_attributes": 86,
+  "note": "Exact normalized names only; no parent receipt IDs or independently verified family split. No training or labels exported.",
+  "pin": "b032b74f26346da8c4c090d37079b51adbadcb6d",
+  "sha256": {
+    "test": "792513e8d20a00cb4b89c56550ff1cdae5ac1596200f4567f87d82f5b31a81b8",
+    "train": "e48ba80ff9cac0e024bf61fde9ff24ecf8b1e2fe3836065839df880af79c3bb9",
+    "val": "f2e118e5830f46984394a37dc1d75e5d3c9fc441aac2189f1c00a7039d1b32fb"
+  },
+  "test_prior_name_overlap": 180,
+  "test_rows_prior_name_overlap": 194,
+  "train_val_name_overlap": 152,
+  "visibility": {
+    "test": {
+      "Brand": {
+        "literal_token_span": 1146,
+        "nonempty": 1191,
+        "value_one": 0
+      },
+      "Number of units": {
+        "literal_token_span": 290,
+        "nonempty": 1498,
+        "value_one": 1329
+      },
+      "Pack": {
+        "literal_token_span": 134,
+        "nonempty": 1441,
+        "value_one": 0
+      },
+      "Price": {
+        "literal_token_span": 84,
+        "nonempty": 103,
+        "value_one": 0
+      },
+      "Size of units": {
+        "literal_token_span": 14,
+        "nonempty": 16,
+        "value_one": 0
+      },
+      "T.Price": {
+        "literal_token_span": 82,
+        "nonempty": 102,
+        "value_one": 0
+      },
+      "Unit": {
+        "literal_token_span": 448,
+        "nonempty": 975,
+        "value_one": 0
+      },
+      "Weight": {
+        "literal_token_span": 392,
+        "nonempty": 970,
+        "value_one": 0
+      }
+    },
+    "train": {
+      "Brand": {
+        "literal_token_span": 5449,
+        "nonempty": 5629,
+        "value_one": 0
+      },
+      "Number of units": {
+        "literal_token_span": 1191,
+        "nonempty": 6998,
+        "value_one": 6189
+      },
+      "Pack": {
+        "literal_token_span": 655,
+        "nonempty": 6775,
+        "value_one": 0
+      },
+      "Price": {
+        "literal_token_span": 308,
+        "nonempty": 381,
+        "value_one": 0
+      },
+      "Size of units": {
+        "literal_token_span": 72,
+        "nonempty": 73,
+        "value_one": 0
+      },
+      "T.Price": {
+        "literal_token_span": 314,
+        "nonempty": 380,
+        "value_one": 0
+      },
+      "Unit": {
+        "literal_token_span": 1937,
+        "nonempty": 4566,
+        "value_one": 0
+      },
+      "Weight": {
+        "literal_token_span": 1805,
+        "nonempty": 4510,
+        "value_one": 0
+      }
+    },
+    "val": {
+      "Brand": {
+        "literal_token_span": 1170,
+        "nonempty": 1225,
+        "value_one": 0
+      },
+      "Number of units": {
+        "literal_token_span": 246,
+        "nonempty": 1499,
+        "value_one": 1327
+      },
+      "Pack": {
+        "literal_token_span": 156,
+        "nonempty": 1454,
+        "value_one": 0
+      },
+      "Price": {
+        "literal_token_span": 52,
+        "nonempty": 68,
+        "value_one": 0
+      },
+      "Size of units": {
+        "literal_token_span": 9,
+        "nonempty": 9,
+        "value_one": 0
+      },
+      "T.Price": {
+        "literal_token_span": 53,
+        "nonempty": 68,
+        "value_one": 0
+      },
+      "Unit": {
+        "literal_token_span": 432,
+        "nonempty": 966,
+        "value_one": 0
+      },
+      "Weight": {
+        "literal_token_span": 356,
+        "nonempty": 958,
+        "value_one": 0
+      }
+    }
+  }
+}
