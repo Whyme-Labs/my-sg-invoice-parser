@@ -1,0 +1,213 @@
+{
+  "baseline": "fast_en_ar",
+  "comparisons": {
+    "best_ar_en": {
+      "cer": {
+        "delta": -0.053039,
+        "hi": -0.019183,
+        "lo": -0.090624
+      },
+      "exact": {
+        "delta": 0.046296,
+        "hi": 0.092593,
+        "lo": 0.0
+      },
+      "numeric_exact": {
+        "delta": -0.063492,
+        "hi": 0.029412,
+        "lo": -0.16129
+      },
+      "wer": {
+        "delta": -0.02071,
+        "hi": 0.028902,
+        "lo": -0.068279
+      }
+    },
+    "best_dual_conf": {
+      "cer": {
+        "delta": -0.043646,
+        "hi": -0.012183,
+        "lo": -0.078695
+      },
+      "exact": {
+        "delta": 0.046296,
+        "hi": 0.092593,
+        "lo": 0.0
+      },
+      "numeric_exact": {
+        "delta": -0.047619,
+        "hi": 0.033898,
+        "lo": -0.13821
+      },
+      "wer": {
+        "delta": -0.02071,
+        "hi": 0.028701,
+        "lo": -0.06902
+      }
+    },
+    "best_en_ar": {
+      "cer": {
+        "delta": -0.036464,
+        "hi": -0.014154,
+        "lo": -0.060745
+      },
+      "exact": {
+        "delta": 0.055556,
+        "hi": 0.101852,
+        "lo": 0.009259
+      },
+      "numeric_exact": {
+        "delta": -0.015873,
+        "hi": 0.067797,
+        "lo": -0.098361
+      },
+      "wer": {
+        "delta": -0.038462,
+        "hi": 0.005917,
+        "lo": -0.084959
+      }
+    },
+    "fast_ar": {
+      "cer": {
+        "delta": 0.298343,
+        "hi": 0.36576,
+        "lo": 0.233995
+      },
+      "exact": {
+        "delta": -0.157407,
+        "hi": -0.092593,
+        "lo": -0.222222
+      },
+      "numeric_exact": {
+        "delta": -0.31746,
+        "hi": -0.202899,
+        "lo": -0.431034
+      },
+      "wer": {
+        "delta": 0.316568,
+        "hi": 0.403322,
+        "lo": 0.233235
+      }
+    },
+    "fast_ar_en": {
+      "cer": {
+        "delta": -0.006077,
+        "hi": 0.00961,
+        "lo": -0.023723
+      },
+      "exact": {
+        "delta": 0.0,
+        "hi": 0.0,
+        "lo": 0.0
+      },
+      "numeric_exact": {
+        "delta": -0.047619,
+        "hi": 0.0,
+        "lo": -0.101695
+      },
+      "wer": {
+        "delta": -0.008876,
+        "hi": 0.005635,
+        "lo": -0.025308
+      }
+    },
+    "fast_dual_conf": {
+      "cer": {
+        "delta": -0.000552,
+        "hi": 0.01321,
+        "lo": -0.015916
+      },
+      "exact": {
+        "delta": 0.0,
+        "hi": 0.0,
+        "lo": 0.0
+      },
+      "numeric_exact": {
+        "delta": -0.015873,
+        "hi": 0.0,
+        "lo": -0.05
+      },
+      "wer": {
+        "delta": -0.011834,
+        "hi": 0.0,
+        "lo": -0.027697
+      }
+    },
+    "fast_en": {
+      "cer": {
+        "delta": 0.025967,
+        "hi": 0.063921,
+        "lo": -0.010028
+      },
+      "exact": {
+        "delta": 0.009259,
+        "hi": 0.027778,
+        "lo": 0.0
+      },
+      "numeric_exact": {
+        "delta": 0.015873,
+        "hi": 0.066667,
+        "lo": -0.032787
+      },
+      "wer": {
+        "delta": 0.008876,
+        "hi": 0.046758,
+        "lo": -0.0304
+      }
+    },
+    "fast_en_ar": {
+      "cer": {
+        "delta": 0.0,
+        "hi": 0.0,
+        "lo": 0.0
+      },
+      "exact": {
+        "delta": 0.0,
+        "hi": 0.0,
+        "lo": 0.0
+      },
+      "numeric_exact": {
+        "delta": 0.0,
+        "hi": 0.0,
+        "lo": 0.0
+      },
+      "wer": {
+        "delta": 0.0,
+        "hi": 0.0,
+        "lo": 0.0
+      }
+    },
+    "fast_height_conf": {
+      "cer": {
+        "delta": -0.00663,
+        "hi": -0.000533,
+        "lo": -0.015843
+      },
+      "exact": {
+        "delta": 0.0,
+        "hi": 0.0,
+        "lo": 0.0
+      },
+      "numeric_exact": {
+        "delta": 0.0,
+        "hi": 0.0,
+        "lo": 0.0
+      },
+      "wer": {
+        "delta": -0.005917,
+        "hi": 0.0,
+        "lo": -0.014994
+      }
+    }
+  },
+  "note": "Descriptive paired crop intervals, not population or verified receipt-family inference.",
+  "replicates": 2500,
+  "rows": 108,
+  "seed": 20270102,
+  "strata": [
+    26,
+    31,
+    26,
+    25
+  ]
+}

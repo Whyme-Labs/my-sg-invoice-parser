@@ -1,0 +1,82 @@
+{
+  "cf_gold": 0,
+  "cf_plain": 32,
+  "failed": 0,
+  "metrics": {
+    "plain": {
+      "bag_word_recall": 0.27,
+      "bag_words": 27,
+      "ced": 332,
+      "cer": 0.66004,
+      "chars": 503,
+      "empty": 6,
+      "exact": 0,
+      "has_num": 15,
+      "num_exact": 3,
+      "wed": 88,
+      "wer": 0.88,
+      "words": 100
+    },
+    "plain_reverse_words": {
+      "bag_word_recall": 0.36,
+      "bag_words": 36,
+      "ced": 360,
+      "cer": 0.715706,
+      "chars": 503,
+      "empty": 6,
+      "exact": 1,
+      "has_num": 15,
+      "num_exact": 2,
+      "wed": 89,
+      "wer": 0.89,
+      "words": 100
+    },
+    "plain_strip_cf": {
+      "bag_word_recall": 0.36,
+      "bag_words": 36,
+      "ced": 308,
+      "cer": 0.612326,
+      "chars": 503,
+      "empty": 6,
+      "exact": 1,
+      "has_num": 15,
+      "num_exact": 3,
+      "wed": 82,
+      "wer": 0.82,
+      "words": 100
+    },
+    "tsv": {
+      "bag_word_recall": 0.29,
+      "bag_words": 29,
+      "ced": 320,
+      "cer": 0.636183,
+      "chars": 503,
+      "empty": 6,
+      "exact": 0,
+      "has_num": 15,
+      "num_exact": 3,
+      "wed": 88,
+      "wer": 0.88,
+      "words": 100
+    },
+    "tsv_reverse_words": {
+      "bag_word_recall": 0.29,
+      "bag_words": 29,
+      "ced": 370,
+      "cer": 0.735586,
+      "chars": 503,
+      "empty": 6,
+      "exact": 1,
+      "has_num": 15,
+      "num_exact": 2,
+      "wed": 90,
+      "wer": 0.9,
+      "words": 100
+    }
+  },
+  "note": "Retrospective protocol sensitivity only, not an optimized output selector or independent cohort.",
+  "retained": 24,
+  "same_plain_tsv": 12,
+  "selected": 24,
+  "selection": "9e1b0afcd79dce4fba9378392ce36e9c9ff397b7af779dcd7f55de35da593a5f"
+}
